@@ -86,6 +86,14 @@ Spanish capture rate (Synertics 0.97 vs our 0.55) are open deviations.
 | 38 | Solar loses, batteries gain: in 28 of 37 zones, and about 1.3 MW of battery offsets 1 MW of solar | portfolio manager, battery investor | data ready (t78-t79) |
 | 39-44 | Cost of capital per country (39: data ready, t85), experience curve per country (43: data ready, t11 and t93), connection queues (42: Netherlands only, t89), subsidies per tonne (40), grid costs (41), hydrogen or heat versus batteries (44): the last three need a literature list first | follow-up | 39 and 43: data ready. 40: data ready (t94, PBL SDE++ 2026). 41: data ready (t96, Eurostat). 42: data ready (t95, ten countries, definitions differ). 44: experience curves ready (t98), cost per discharge duration still missing |
 
+### Second workbook: Solar and storage in the world
+The first workbook became slow with more than 40 dashboards, so new dashboards go into a second workbook from 29 November 2026.
+
+| # | Dashboard | Status |
+|---|---|---|
+| W1 | [Australia: batteries take over the evening](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/australia): battery output in the NEM grew from 0.4% to 2.7% of generation; South Australia runs on 77% wind and solar | published 29 Nov (17/20) |
+| W2 | [World investment](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/investment): the world invests 2.2 dollars in clean energy for every dollar in fossil fuels | published 29 Nov (17/20) |
+
 The research agenda behind the series is in the reference book (`reports/Naslagwerk_Zon_Opslag_Duurzame_Financiering.pdf`).
 
 ## Key findings from the investment model

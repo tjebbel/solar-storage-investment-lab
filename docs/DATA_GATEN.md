@@ -115,3 +115,8 @@ Let op:
 - 31 december 2025 ontbreekt (de einddatum van de aanvraag telt niet mee).
 - De prijs is een gemiddelde per netwerk, niet per regio. Dagwaarden tonen geen middagdip; daarvoor zijn uur- of 5-minutenwaarden nodig.
 - Licentie: niet-commercieel gebruik met bronvermelding "Open Electricity".
+
+## J. KPI-tabel tweede werkmap
+| Tabel | Bron | Inhoud |
+|---|---|---|
+| t122_kpi_world | eigen berekening uit t112, t120 en t121 (`eti.kpi_wereld`) | vier KPI's per dashboard (W1 Australia, W2 investment), zelfde opbouw als t50 met Engelse kolomnamen |

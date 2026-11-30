@@ -81,8 +81,30 @@ def wereld():
     ]
 
 
+def kapitaal():
+    w = [r for r in lees("t85_wacc_by_country.csv") if r["Technology"] == "Solar PV"]
+    wacc = {r["Country"]: float(r["WACC %"]) for r in w}
+    fin = {r["Country"]: float(r["Financing share of LCOE %"]) for r in w}
+    ig = sorted(float(r["WACC %"]) for r in w if r["Investment grade"] == "True")
+    nig = sorted(float(r["WACC %"]) for r in w if r["Investment grade"] == "False")
+    med = lambda v: (v[len(v) // 2] + v[(len(v) - 1) // 2]) / 2
+    hoog = max(w, key=lambda r: float(r["WACC %"]))
+    risico = {r["Country"]: float(r["Country risk premium pct"]) for r in lees("t108_country_risk.csv")}
+    afrika = sorted(float(r["Country risk premium pct"]) for r in lees("t108_country_risk.csv") if r["Region"] == "Africa")
+    return [
+        kpi("W3", 1, "Solar WACC Netherlands", wacc["Netherlands"], f"{wacc['Netherlands']:.1f}%",
+            f"capital {fin['Netherlands']:.0f}% of LCOE", "IRENA cost of capital 2024", "neutral"),
+        kpi("W3", 2, "Solar WACC India", wacc["India"], f"{wacc['India']:.1f}%",
+            f"capital {fin['India']:.0f}% of LCOE", f"{wacc['India'] / wacc['Netherlands']:.1f}x the Netherlands", "bad"),
+        kpi("W3", 3, "Below investment grade", med(nig), f"{med(nig):.1f}%",
+            f"investment grade: {med(ig):.1f}%", f"median of {len(nig)} and {len(ig)} countries", "bad"),
+        kpi("W3", 4, "Country risk premium Africa", med(afrika), f"{med(afrika):.1f}%",
+            f"Netherlands: {risico['Netherlands']:.1f}%", f"median of {len(afrika)} countries · Damodaran 2026", "bad"),
+    ]
+
+
 def main():
-    rijen = australie() + wereld()
+    rijen = australie() + wereld() + kapitaal()
     for r in rijen:
         assert all("," not in str(v) for v in r), r
     for map_ in UIT:

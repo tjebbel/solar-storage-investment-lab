@@ -7,3 +7,7 @@ W2,1,Clean energy investment,2242.0,2 242 bn USD,2015: 1 175,2026 · IEA estimat
 W2,2,Clean per fossil dollar,2.2198,2.2,2015: 0.9,2026,good
 W2,3,Battery storage investment,106.0,106 bn USD,2020: 4.7,2026,good
 W2,4,Solar investment,366.0,366 bn USD,2024 peak: 436,lower module prices,bad
+W3,1,Solar WACC Netherlands,2.454,2.5%,capital 16% of LCOE,IRENA cost of capital 2024,neutral
+W3,2,Solar WACC India,7.473,7.5%,capital 44% of LCOE,3.0x the Netherlands,bad
+W3,3,Below investment grade,9.7309,9.7%,investment grade: 5.3%,median of 24 and 40 countries,bad
+W3,4,Country risk premium Africa,8.41,8.4%,Netherlands: 0.0%,median of 30 countries · Damodaran 2026,bad
