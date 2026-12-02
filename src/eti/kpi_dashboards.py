@@ -595,7 +595,7 @@ def dashboard24():
     ]
 
 
-def dashboard12():
+def dashboard12():  # vervallen 2 december 2026: t99 (NGFS) staat niet op GitHub
     p = D / "t99_ngfs_regions.csv"
     if not p.exists():
         return []
@@ -609,7 +609,7 @@ def dashboard12():
     ]
 
 
-ENGELS = (dashboard5, dashboard6, dashboard7, dashboard8, dashboard9, dashboard10, dashboard11, dashboard13, dashboard14, dashboard15, dashboard16, dashboard17, dashboard18, dashboard19, dashboard20, dashboard25, dashboard26, dashboard27, dashboard28, dashboard29, dashboard30, dashboard12, dashboard21, dashboard22, dashboard23, dashboard24, dashboard32, dashboard36, dashboard38, dashboard39, dashboard40, dashboard41, dashboard42, dashboard43)
+ENGELS = (dashboard5, dashboard6, dashboard7, dashboard8, dashboard9, dashboard10, dashboard11, dashboard13, dashboard14, dashboard15, dashboard16, dashboard17, dashboard18, dashboard19, dashboard20, dashboard25, dashboard26, dashboard27, dashboard28, dashboard29, dashboard30, dashboard21, dashboard22, dashboard23, dashboard24, dashboard32, dashboard36, dashboard38, dashboard39, dashboard40, dashboard41, dashboard42, dashboard43)
 
 
 def main():
