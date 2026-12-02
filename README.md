@@ -221,6 +221,7 @@ Energy-Charts API / ENTSO-E XML / synthetic → SQLite star schema → market an
 * [`docs/exercises.md`](docs/exercises.md): 30 exercises; tested solutions in `exercises/solutions.py`.
 * [`docs/methodology.md`](docs/methodology.md): method and limitations · [`docs/powerbi.md`](docs/powerbi.md): Power BI / Fabric.
 * [`docs/backlog.csv`](docs/backlog.csv): the Jira-importable backlog used to build the project.
+* [`docs/LINKEDIN_AUTOMATION.md`](docs/LINKEDIN_AUTOMATION.md): set up weekday posting from the existing draft plan.
 
 ## About
 
