@@ -1,0 +1,210 @@
+ISO3,Country,Region,Irradiation kWh per m2 per year,Yield kWh per kWp per year,LCOE 2018 USD per MWh,Seasonality index,Rank,Is NL
+NAM,Namibia,Sub-Saharan Africa,2338,1963,79.1,1.17,1,Other
+CHL,Chile,Latin America and Caribbean,2102,1958,68.4,1.76,2,Other
+JOR,Jordan,Middle East and North Africa,2196,1940,80.0,1.41,3,Other
+EGY,Arab Republic of Egypt,Middle East and North Africa,2285,1915,81.0,1.31,4,Other
+YEM,Republic of Yemen,Middle East and North Africa,2361,1903,81.8,1.41,5,Other
+OMN,Oman,Middle East and North Africa,2291,1886,82.2,1.34,6,Other
+SAU,Saudi Arabia,Middle East and North Africa,2266,1883,85.9,1.21,7,Other
+LSO,Lesotho,Sub-Saharan Africa,2023,1874,83.6,1.17,8,Other
+LBY,Libya,Middle East and North Africa,2239,1870,83.0,1.33,9,Other
+BWA,Botswana,Sub-Saharan Africa,2215,1864,83.3,1.21,10,Other
+ISR,Israel,High income,2100,1853,70.6,1.53,11,Other
+AFG,Afghanistan,South Asia,2004,1831,85.1,1.67,12,Other
+MAR,Morocco,Middle East and North Africa,2031,1827,85.1,1.31,13,Other
+ARE,United Arab Emirates,Middle East and North Africa,2207,1827,84.8,1.18,14,Other
+ZAF,South Africa,Sub-Saharan Africa,2055,1826,114.6,1.23,15,Other
+ABW,Aruba,High income,2230,1812,85.3,1.18,16,Other
+SDN,Sudan,Sub-Saharan Africa,2308,1804,86.0,1.42,17,Other
+BOL,Bolivia,Latin America and Caribbean,1980,1804,88.4,1.26,18,Other
+PSE,West Bank and Gaza,Middle East and North Africa,2047,1801,85.8,1.63,19,Other
+MEX,Mexico,Latin America and Caribbean,2091,1797,90.2,1.33,20,Other
+QAT,Qatar,Middle East and North Africa,2153,1795,86.3,1.23,21,Other
+DZA,Algeria,Middle East and North Africa,2162,1795,86.7,1.35,22,Other
+IRN,Islamic Republic of Iran,Middle East and North Africa,2016,1794,86.8,1.51,23,Other
+PER,Peru,Latin America and Caribbean,1878,1789,88.4,1.36,24,Other
+ERI,Eritrea,Sub-Saharan Africa,2216,1787,87.0,1.43,25,Other
+BHR,Bahrain,Middle East and North Africa,2099,1777,86.9,1.3,26,Other
+SXM,Sint Maarten,High income,2131,1777,78.8,1.21,27,Other
+ZWE,Zimbabwe,Sub-Saharan Africa,2110,1774,87.5,1.27,28,Other
+VGB,British Virgin Islands (U.K.),High income,2101,1772,87.7,1.22,29,Other
+SYR,Syrian Arab Republic,Middle East and North Africa,1990,1772,87.6,1.77,30,Other
+TCD,Chad,Sub-Saharan Africa,2286,1766,88.0,1.38,31,Other
+NER,Niger,Sub-Saharan Africa,2287,1766,87.9,1.24,32,Other
+CUW,Curaçao,High income,2177,1764,87.9,1.18,33,Other
+LBN,Lebanon,Middle East and North Africa,1955,1763,88.1,1.97,34,Other
+ZMB,Zambia,Sub-Saharan Africa,2147,1762,88.0,1.39,35,Other
+SLV,El Salvador,Latin America and Caribbean,2159,1762,88.0,1.33,36,Other
+KIR,Kiribati,East Asia and Pacific,2236,1760,86.5,1.19,37,Other
+KWT,Kuwait,Middle East and North Africa,2072,1758,88.2,1.31,38,Other
+DJI,Djibouti,Middle East and North Africa,2211,1751,88.6,1.36,39,Other
+ATG,Antigua and Barbuda,Latin America and Caribbean,2100,1741,89.0,1.19,40,Other
+SOM,Somalia,Sub-Saharan Africa,2200,1738,89.7,1.5,41,Other
+MDG,Madagascar,Sub-Saharan Africa,2053,1737,89.9,1.31,42,Other
+MNG,Mongolia,East Asia and Pacific,1577,1736,89.8,1.86,43,Other
+VIR,United States Virgin Islands (U.S.),High income,2076,1734,75.1,1.21,44,Other
+MRT,Mauritania,Sub-Saharan Africa,2204,1733,89.5,1.2,45,Other
+TUN,Tunisia,Middle East and North Africa,1935,1732,89.8,1.48,46,Other
+TCA,Turks and Caicos Islands (U.K.),High income,2044,1724,89.8,1.23,47,Other
+BRB,Barbados,Latin America and Caribbean,2107,1721,90.1,1.17,48,Other
+PAK,Pakistan,South Asia,1950,1720,90.6,1.37,49,Other
+AUS,Australia,High income,2102,1718,94.9,1.47,50,Other
+CYP,Cyprus,Europe and Central Asia,1902,1715,90.5,1.86,51,Other
+ETH,Ethiopia,Sub-Saharan Africa,2135,1714,90.8,1.58,52,Other
+CPV,Cabo Verde,Sub-Saharan Africa,2057,1709,90.7,1.34,53,Other
+IRQ,Iraq,Middle East and North Africa,1995,1708,90.9,1.56,54,Other
+HTI,Haiti,Latin America and Caribbean,2021,1707,91.1,1.15,55,Other
+MLI,Mali,Sub-Saharan Africa,2196,1707,90.9,1.24,56,Other
+AGO,Angola,Sub-Saharan Africa,2098,1700,91.9,1.32,57,Other
+MNP,Northern Mariana Islands (U.S.),High income,2030,1699,91.4,1.32,58,Other
+NRU,Nauru,East Asia and Pacific,2146,1698,91.3,1.18,59,Other
+KNA,Saint Kitts and Nevis,Latin America and Caribbean,2036,1696,91.8,1.23,60,Other
+CYM,Cayman Islands (U.K.),High income,2031,1689,91.9,1.3,61,Other
+MWI,Malawi,Sub-Saharan Africa,2042,1679,92.4,1.38,62,Other
+ARG,Argentina,Latin America and Caribbean,1870,1679,108.4,1.62,63,Other
+SEN,Senegal,Sub-Saharan Africa,2116,1673,92.7,1.28,64,Other
+BFA,Burkina Faso,Sub-Saharan Africa,2120,1668,93.0,1.26,65,Other
+DOM,Dominican Republic,Latin America and Caribbean,1978,1668,93.2,1.19,66,Other
+GMB,The Gambia,Sub-Saharan Africa,2098,1668,93.0,1.34,67,Other
+MLT,Malta,Middle East and North Africa,1828,1665,93.0,2.03,68,Other
+BHS,The Bahamas,Latin America and Caribbean,1957,1660,93.6,1.29,69,Other
+CUB,Cuba,High income,1976,1657,93.7,1.25,70,Other
+GUM,Guam (U.S.),High income,2034,1654,93.8,1.31,71,Other
+LCA,Saint Lucia,Latin America and Caribbean,1970,1651,94.3,1.18,72,Other
+TZA,Tanzania,Sub-Saharan Africa,2065,1645,94.7,1.31,73,Other
+KEN,Kenya,Sub-Saharan Africa,2110,1644,94.6,1.38,74,Other
+CAF,Central African Republic,Sub-Saharan Africa,2079,1630,95.2,1.41,75,Other
+UGA,Uganda,Sub-Saharan Africa,2060,1628,95.5,1.24,76,Other
+GNB,Guinea-Bissau,Sub-Saharan Africa,2046,1627,95.3,1.39,77,Other
+SSD,South Sudan,Sub-Saharan Africa,2073,1627,95.4,1.4,78,Other
+GRD,Grenada,Latin America and Caribbean,1976,1625,97.2,1.22,79,Other
+MDV,Maldives,South Asia,2042,1621,95.8,1.34,80,Other
+GIN,Guinea,Sub-Saharan Africa,2034,1620,95.8,1.38,81,Other
+MOZ,Mozambique,Sub-Saharan Africa,1964,1619,95.8,1.23,82,Other
+ESP,Spain,High income,1670,1611,81.0,1.93,83,Other
+BRA,Brazil,Latin America and Caribbean,1926,1608,118.9,1.34,84,Other
+PRI,Puerto Rico (U.S.),High income,1923,1605,96.9,1.18,85,Other
+PYF,French Polynesia (Fr.),High income,1918,1604,74.5,1.24,86,Other
+JAM,Jamaica,Latin America and Caribbean,1902,1601,97.1,1.18,87,Other
+GTM,Guatemala,Latin America and Caribbean,1917,1601,97.4,1.37,88,Other
+TKM,Turkmenistan,Europe and Central Asia,1723,1594,97.3,2.09,89,Other
+USA,United States of America,High income,1642,1591,102.8,1.88,90,Other
+VEN,R. B. de Venezuela,Latin America and Caribbean,1953,1589,97.7,1.26,91,Other
+TTO,Trinidad and Tobago,Latin America and Caribbean,1965,1587,97.8,1.19,92,Other
+SYC,Seychelles,Sub-Saharan Africa,2054,1587,98.0,1.22,93,Other
+TJK,Tajikistan,Europe and Central Asia,1647,1584,98.4,2.46,94,Other
+TLS,Timor-Leste,East Asia and Pacific,1941,1584,98.2,1.54,95,Other
+TUR,Turkey,Europe and Central Asia,1678,1578,82.4,2.41,96,Other
+IND,India,South Asia,1861,1578,68.2,1.75,97,Other
+SWZ,Eswatini,Sub-Saharan Africa,1770,1576,98.9,1.16,98,Other
+PRT,Portugal,High income,1666,1575,82.6,2.07,99,Other
+URY,Uruguay,Latin America and Caribbean,1748,1571,98.8,1.65,100,Other
+NGA,Nigeria,Sub-Saharan Africa,1984,1569,99.7,1.4,101,Other
+COM,Comoros,Sub-Saharan Africa,1845,1564,100.1,1.2,102,Other
+PRY,Paraguay,Latin America and Caribbean,1853,1563,99.3,1.45,103,Other
+CMR,Cameroon,Sub-Saharan Africa,1933,1561,100.0,1.44,104,Other
+VCT,Saint Vincent and the Grenadines,Latin America and Caribbean,1893,1560,102.5,1.24,105,Other
+SUR,Suriname,Latin America and Caribbean,1963,1558,99.3,1.33,106,Other
+UZB,Uzbekistan,Europe and Central Asia,1647,1558,99.7,2.48,107,Other
+TUV,Tuvalu,East Asia and Pacific,1948,1557,100.0,1.23,108,Other
+HND,Honduras,Latin America and Caribbean,1885,1556,100.0,1.36,109,Other
+COD,Democratic Republic of Congo,Sub-Saharan Africa,1894,1553,100.2,1.3,110,Other
+MHL,Marshall Islands,East Asia and Pacific,1962,1547,102.9,1.2,111,Other
+MUS,Mauritius,Sub-Saharan Africa,1830,1538,101.5,1.36,112,Other
+LKA,Sri Lanka,South Asia,1926,1537,101.0,1.43,113,Other
+AND,Andorra,High income,1478,1533,98.6,2.15,114,Other
+BEN,Benin,Sub-Saharan Africa,1944,1532,101.5,1.41,115,Other
+GUY,Guyana,Latin America and Caribbean,1902,1532,101.4,1.29,116,Other
+BMU,Bermuda (U.K.),High income,1726,1527,101.5,1.78,117,Other
+BLZ,Belize,Latin America and Caribbean,1843,1525,101.8,1.34,118,Other
+BDI,Burundi,Sub-Saharan Africa,1894,1523,101.9,1.32,119,Other
+GRC,Greece,High income,1624,1512,86.1,2.37,120,Other
+MMR,Myanmar,East Asia and Pacific,1713,1512,102.6,1.83,121,Other
+KHM,Cambodia,East Asia and Pacific,1858,1506,103.0,1.36,122,Other
+TGO,Togo,Sub-Saharan Africa,1905,1505,103.1,1.41,123,Other
+KGZ,Kyrgyz Republic,Europe and Central Asia,1502,1502,103.6,2.65,124,Other
+NIC,Nicaragua,Latin America and Caribbean,1840,1500,104.0,1.36,125,Other
+ARM,Armenia,Europe and Central Asia,1542,1499,103.8,2.41,126,Other
+RWA,Rwanda,Sub-Saharan Africa,1853,1497,103.7,1.22,127,Other
+CRI,Costa Rica,Latin America and Caribbean,1785,1494,104.8,1.44,128,Other
+SLE,Sierra Leone,Sub-Saharan Africa,1868,1491,104.0,1.46,129,Other
+THA,Thailand,East Asia and Pacific,1801,1484,104.6,1.48,130,Other
+WSM,Samoa,East Asia and Pacific,1745,1479,106.4,1.25,131,Other
+COL,Colombia,Latin America and Caribbean,1776,1478,105.9,1.28,132,Other
+ALB,Albania,Europe and Central Asia,1531,1476,105.1,2.33,133,Other
+GHA,Ghana,Sub-Saharan Africa,1860,1467,106.0,1.39,134,Other
+TON,Tonga,East Asia and Pacific,1754,1463,106.5,1.43,135,Other
+PLW,Palau,East Asia and Pacific,1817,1462,106.3,1.3,136,Other
+CIV,Côte d'Ivoire,Sub-Saharan Africa,1845,1460,106.6,1.41,137,Other
+NPL,Nepal,South Asia,1655,1459,106.4,1.59,138,Other
+ITA,Italy,High income,1486,1458,67.3,2.36,139,Other
+ASM,American Samoa (U.S.),High income,1794,1454,108.2,1.3,140,Other
+NCL,New Caledonia (Fr.),High income,1669,1451,107.6,1.37,141,Other
+DMA,Dominica,Latin America and Caribbean,1804,1449,107.7,1.3,142,Other
+PAN,Panama,Latin America and Caribbean,1732,1447,107.7,1.42,143,Other
+PHL,Philippines,East Asia and Pacific,1727,1435,108.5,1.49,144,Other
+BTN,Bhutan,South Asia,1438,1429,107.8,1.61,145,Other
+PRK,D. P. R. of Korea,High income,1408,1429,108.4,1.46,146,Other
+BRN,Brunei Darussalam,High income,1767,1424,109.2,1.2,147,Other
+FSM,Federated States of Micronesia,East Asia and Pacific,1733,1419,114.8,1.22,148,Other
+LBR,Liberia,Sub-Saharan Africa,1780,1417,109.5,1.41,149,Other
+CHN,China,East Asia and Pacific,1506,1417,72.7,1.67,150,Other
+MKD,North Macedonia,Europe and Central Asia,1478,1417,109.5,2.47,151,Other
+BGD,Bangladesh,South Asia,1677,1416,109.0,1.47,152,Other
+LAO,Lao People's Democratic Republic,East Asia and Pacific,1637,1413,110.0,1.62,153,Other
+AZE,Azerbaijan,Europe and Central Asia,1475,1393,111.6,2.1,154,Other
+MNE,Montenegro,Europe and Central Asia,1409,1393,111.6,2.32,155,Other
+KOR,Republic of Korea,East Asia and Pacific,1455,1393,101.1,1.42,156,Other
+CAN,Canada,High income,1187,1393,176.7,3.09,157,Other
+FJI,Fiji,East Asia and Pacific,1575,1393,112.3,1.17,158,Other
+IDN,Indonesia,East Asia and Pacific,1688,1375,112.0,1.32,159,Other
+COG,Congo,Sub-Saharan Africa,1774,1375,113.2,1.28,160,Other
+SMR,San Marino,High income,1436,1372,101.8,2.6,161,Other
+MYS,Malaysia,East Asia and Pacific,1718,1365,113.8,1.32,162,Other
+GEO,Georgia,Europe and Central Asia,1359,1354,115.0,2.24,163,Other
+BGR,Bulgaria,Europe and Central Asia,1414,1352,114.7,2.64,164,Other
+XKO,Kosovo,Europe and Central Asia,1407,1349,115.0,2.7,165,Other
+PNG,Papua New Guinea,East Asia and Pacific,1636,1348,115.9,1.36,166,Other
+SLB,Solomon Islands,East Asia and Pacific,1607,1347,117.0,1.28,167,Other
+KAZ,Kazakhstan,Europe and Central Asia,1395,1345,116.3,4.63,168,Other
+NZL,New Zealand,High income,1292,1342,97.0,1.84,169,Other
+GNQ,Equatorial Guinea,Sub-Saharan Africa,1679,1338,116.0,1.37,170,Other
+HRV,Croatia,Europe and Central Asia,1364,1325,117.6,2.91,171,Other
+GAB,Gabon,Sub-Saharan Africa,1659,1315,118.1,1.39,172,Other
+BIH,Bosnia and Herzegovina,Europe and Central Asia,1336,1303,119.5,2.73,173,Other
+VNM,Vietnam,East Asia and Pacific,1552,1297,121.9,1.74,174,Other
+SGP,Singapore,High income,1640,1296,120.5,1.26,175,Other
+VUT,Vanuatu,East Asia and Pacific,1571,1289,124.5,1.46,176,Other
+ROU,Romania,Europe and Central Asia,1305,1286,120.7,3.07,177,Other
+SRB,Serbia,Europe and Central Asia,1342,1285,120.7,2.99,178,Other
+STP,São Tomé and Príncipe,Sub-Saharan Africa,1569,1266,124.0,1.36,179,Other
+MDA,Moldova,Europe and Central Asia,1296,1259,123.2,3.52,180,Other
+JPN,Japan,High income,1319,1258,171.2,2.05,181,Other
+HUN,Hungary,Europe and Central Asia,1286,1256,103.5,3.48,182,Other
+SVN,Slovenia,Europe and Central Asia,1260,1254,104.0,2.87,183,Other
+MAC,Macau SAR,East Asia and Pacific,1492,1242,104.7,1.57,184,Other
+ECU,Ecuador,Latin America and Caribbean,1571,1242,127.3,1.37,185,Other
+FRA,France,High income,1271,1236,95.4,2.97,186,Other
+CHE,Switzerland,High income,1225,1228,106.0,3.27,187,Other
+RUS,Russian Federation,Europe and Central Asia,1138,1225,232.2,6.7,188,Other
+UKR,Ukraine,Europe and Central Asia,1223,1203,129.5,4.55,189,Other
+HKG,Hong Kong SAR,East Asia and Pacific,1425,1194,130.1,1.47,190,Other
+SVK,Slovakia,Europe and Central Asia,1187,1192,109.0,3.57,191,Other
+AUT,Austria,High income,1173,1189,109.4,3.19,192,Other
+LIE,Liechtenstein,High income,1157,1185,127.7,3.15,193,Other
+CZE,Czech Republic,Europe and Central Asia,1125,1113,116.7,3.9,194,Other
+POL,Poland,Europe and Central Asia,1087,1089,119.2,4.9,195,Other
+DEU,Germany,High income,1087,1081,111.9,4.37,196,Other
+BLR,Belarus,Europe and Central Asia,1072,1076,144.6,6.49,197,Other
+LUX,Luxembourg,High income,1101,1076,120.2,4.39,198,Other
+BEL,Belgium,High income,1074,1064,121.9,3.98,199,Other
+LTU,Lithuania,Europe and Central Asia,1031,1048,124.1,7.69,200,Other
+NLD,Netherlands,High income,1046,1046,124.1,4.33,201,Netherlands
+LVA,Latvia,Europe and Central Asia,1012,1041,125.2,8.8,202,Other
+DNK,Denmark,High income,1010,1038,125.2,6.32,203,Other
+SWE,Sweden,High income,981,1036,125.6,7.85,204,Other
+EST,Estonia,Europe and Central Asia,991,1035,126.0,11.19,205,Other
+IMN,Isle of Man (U.K.),High income,993,1009,128.7,6.05,206,Other
+NOR,Norway,High income,943,1008,129.2,14.97,207,Other
+GBR,United Kingdom,High income,946,954,152.1,5.13,208,Other
+IRL,Ireland,High income,925,917,141.8,4.49,209,Other

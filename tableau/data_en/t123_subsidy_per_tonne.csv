@@ -1,0 +1,24 @@
+Category,Technology,Subsidy EUR per tonne CO2,Base amount EUR per kWh,Long-term price EUR per kWh,Capped,Versus ETS,EU ETS EUR per tonne
+Solar ground-mounted over 20 MWp,Solar,62.0,0.078,0.073,no,below ETS,78.4
+Solar ground-mounted 1 to 20 MWp,Solar,176.0,0.0889,0.073,no,above ETS,78.4
+Solar rooftop over 1 MWp,Solar,105.0,0.0861,0.073,no,above ETS,78.4
+Solar rooftop 15 kWp to 1 MWp,Solar,93.0,0.0945,0.073,no,above ETS,78.4
+Solar floating over 1 MWp,Solar,216.0,0.0925,0.073,no,above ETS,78.4
+Onshore wind 8.0 m/s or more,Wind,52.0,0.0652,0.0594,no,below ETS,78.4
+Onshore wind 7.5 to 8.0 m/s,Wind,106.0,0.0711,0.0594,no,above ETS,78.4
+Onshore wind 7.0 to 7.5 m/s,Wind,161.0,0.0772,0.0594,no,above ETS,78.4
+Onshore wind below 6.75 m/s,Wind,251.0,0.0872,0.0594,no,above ETS,78.4
+Deep geothermal 20 MWth or more,Heat,73.0,0.0627,0.031,no,below ETS,78.4
+Deep geothermal below 12 MWth,Heat,112.0,0.0799,0.031,no,above ETS,78.4
+Solar thermal for heat network,Heat,283.0,0.0946,0.031,no,above ETS,78.4
+Industrial heat pump 8000 hours,Electrification,56.0,0.0609,0.0504,no,below ETS,78.4
+Industrial heat pump 3000 hours,Electrification,383.0,0.1223,0.0504,no,above ETS,78.4
+Electric boiler industry,Electrification,62.0,0.0699,0.056,no,below ETS,78.4
+Electric boiler district heating,Electrification,130.0,0.0699,0.0406,no,above ETS,78.4
+Hydrogen electrolysis direct line wind,Hydrogen,780.0,0.248,0.1614,yes (400),above ETS,78.4
+Hydrogen electrolysis direct line solar,Hydrogen,1275.0,0.361,0.1614,yes (400),above ETS,78.4
+Hydrogen electrolysis grid with offshore wind,Hydrogen,1040.0,0.3074,0.1614,yes (400),above ETS,78.4
+Biogas from digestion,Green gas,273.0,0.1027,0.056,no,above ETS,78.4
+CCS existing capture installation,CCS,11.0,,,no,below ETS,78.4
+CCS post-combustion existing industry,CCS,110.0,,,no,above ETS,78.4
+Direct air capture,CCS,451.0,,,yes (300),above ETS,78.4

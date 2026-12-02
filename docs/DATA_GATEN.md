@@ -119,4 +119,17 @@ Let op:
 ## J. KPI-tabel tweede werkmap
 | Tabel | Bron | Inhoud |
 |---|---|---|
-| t122_kpi_world | eigen berekening uit t112, t120 en t121 (`eti.kpi_wereld`) | vier KPI's per dashboard (W1 Australia, W2 investment), zelfde opbouw als t50 met Engelse kolomnamen |
+| t122_kpi_world | eigen berekening (`eti.kpi_wereld`) | vier KPI's per dashboard W1 tot en met W17 (zonder W15), zelfde opbouw als t50 met Engelse kolomnamen |
+
+## K. Tabellen voor W9 tot en met W17 (1 en 2 december 2026)
+| Tabel | Bron | Inhoud | Script |
+|---|---|---|---|
+| t123_subsidy_per_tonne | PBL SDE++ 2026 (t94), EU ETS uit t109 | Engelse versie van t94 met ETS-vergelijking (78 EUR/t) | `eti.wereld_vertaal` |
+| t124_us_solar_cost | LBNL Utility-Scale Solar 2025 (t114) | LCOE met en zonder tax credits en installatiekosten per jaar, 2007-2025 | `eti.wereld_vertaal` |
+| t125_solar_potential | Solargis / World Bank (t115) | jaaropbrengst, instraling, LCOE 2018, seizoensindex en rang voor 209 landen | `eti.wereld_vertaal` |
+| t126_gem_pipeline | Global Energy Monitor (t118) | zon en wind per land en fase (Operating tot Retired) met groep Pipeline/Operating/Stopped | `eti.wereld_vertaal` |
+| t127_crossborder_hour | Energy-Charts /cbet (cache `data/raw/cbet_nl_*.json`) | gemiddelde netto-uitwisseling per jaar, uur (Amsterdam) en buurland, GW | `eti.grensstromen` |
+| t128_crossborder_year | idem | import, export en netto per jaar en buurland, TWh; controle 2025: 13,6 TWh netto-export (TenneT ongeveer 14) | `eti.grensstromen` |
+| t129_rise_2023 | World Bank RISE (t116) + t125 | beleidsscore hernieuwbaar en efficiency 2023 en 2010, zone, opbrengst; Finland zonder Solargis | `eti.wereld_vertaal` |
+
+W15 (NGFS, t99) is vervallen: de licentie beperkt herverspreiding en Tableau Public maakt data downloadbaar.

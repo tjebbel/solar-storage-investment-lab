@@ -1,0 +1,961 @@
+Year,Hour,Neighbour,Net import GW
+2019,0,Belgium,-0.04
+2019,0,Denmark,-0.016
+2019,0,Germany,0.711
+2019,0,Norway,-0.079
+2019,0,United Kingdom,-0.747
+2019,1,Belgium,0.204
+2019,1,Denmark,-0.025
+2019,1,Germany,0.511
+2019,1,Norway,-0.17
+2019,1,United Kingdom,-0.657
+2019,2,Belgium,0.284
+2019,2,Denmark,-0.033
+2019,2,Germany,0.42
+2019,2,Norway,-0.207
+2019,2,United Kingdom,-0.61
+2019,3,Belgium,0.389
+2019,3,Denmark,-0.058
+2019,3,Germany,0.342
+2019,3,Norway,-0.241
+2019,3,United Kingdom,-0.554
+2019,4,Belgium,0.424
+2019,4,Denmark,-0.064
+2019,4,Germany,0.209
+2019,4,Norway,-0.251
+2019,4,United Kingdom,-0.484
+2019,5,Belgium,0.335
+2019,5,Denmark,-0.066
+2019,5,Germany,0.042
+2019,5,Norway,-0.193
+2019,5,United Kingdom,-0.42
+2019,6,Belgium,0.18
+2019,6,Denmark,-0.059
+2019,6,Germany,-0.128
+2019,6,Norway,0.06
+2019,6,United Kingdom,-0.281
+2019,7,Belgium,0.221
+2019,7,Denmark,-0.015
+2019,7,Germany,0.194
+2019,7,Norway,0.217
+2019,7,United Kingdom,-0.326
+2019,8,Belgium,0.214
+2019,8,Denmark,0.013
+2019,8,Germany,0.517
+2019,8,Norway,0.28
+2019,8,United Kingdom,-0.428
+2019,9,Belgium,0.148
+2019,9,Denmark,0.063
+2019,9,Germany,0.758
+2019,9,Norway,0.3
+2019,9,United Kingdom,-0.697
+2019,10,Belgium,0.073
+2019,10,Denmark,0.051
+2019,10,Germany,0.695
+2019,10,Norway,0.243
+2019,10,United Kingdom,-0.745
+2019,11,Belgium,0.003
+2019,11,Denmark,0.016
+2019,11,Germany,0.6
+2019,11,Norway,0.179
+2019,11,United Kingdom,-0.75
+2019,12,Belgium,-0.025
+2019,12,Denmark,-0.019
+2019,12,Germany,0.604
+2019,12,Norway,0.091
+2019,12,United Kingdom,-0.786
+2019,13,Belgium,0.143
+2019,13,Denmark,-0.041
+2019,13,Germany,0.513
+2019,13,Norway,0.052
+2019,13,United Kingdom,-0.753
+2019,14,Belgium,0.2
+2019,14,Denmark,-0.041
+2019,14,Germany,0.472
+2019,14,Norway,0.054
+2019,14,United Kingdom,-0.723
+2019,15,Belgium,0.4
+2019,15,Denmark,-0.013
+2019,15,Germany,0.297
+2019,15,Norway,0.066
+2019,15,United Kingdom,-0.664
+2019,16,Belgium,0.524
+2019,16,Denmark,0.025
+2019,16,Germany,0.316
+2019,16,Norway,0.133
+2019,16,United Kingdom,-0.629
+2019,17,Belgium,0.451
+2019,17,Denmark,0.064
+2019,17,Germany,0.508
+2019,17,Norway,0.302
+2019,17,United Kingdom,-0.697
+2019,18,Belgium,0.165
+2019,18,Denmark,0.038
+2019,18,Germany,0.403
+2019,18,Norway,0.402
+2019,18,United Kingdom,-0.788
+2019,19,Belgium,0.03
+2019,19,Denmark,0.054
+2019,19,Germany,0.472
+2019,19,Norway,0.444
+2019,19,United Kingdom,-0.787
+2019,20,Belgium,0.044
+2019,20,Denmark,0.035
+2019,20,Germany,0.576
+2019,20,Norway,0.378
+2019,20,United Kingdom,-0.843
+2019,21,Belgium,0.107
+2019,21,Denmark,0.006
+2019,21,Germany,0.542
+2019,21,Norway,0.277
+2019,21,United Kingdom,-0.85
+2019,22,Belgium,-0.104
+2019,22,Denmark,-0.032
+2019,22,Germany,0.66
+2019,22,Norway,0.208
+2019,22,United Kingdom,-0.874
+2019,23,Belgium,-0.23
+2019,23,Denmark,-0.05
+2019,23,Germany,0.779
+2019,23,Norway,0.038
+2019,23,United Kingdom,-0.795
+2020,0,Belgium,-0.59
+2020,0,Denmark,0.221
+2020,0,Germany,0.07
+2020,0,Norway,0.55
+2020,0,United Kingdom,-0.513
+2020,1,Belgium,-0.524
+2020,1,Denmark,0.225
+2020,1,Germany,-0.084
+2020,1,Norway,0.532
+2020,1,United Kingdom,-0.403
+2020,2,Belgium,-0.435
+2020,2,Denmark,0.219
+2020,2,Germany,-0.162
+2020,2,Norway,0.511
+2020,2,United Kingdom,-0.385
+2020,3,Belgium,-0.265
+2020,3,Denmark,0.204
+2020,3,Germany,-0.307
+2020,3,Norway,0.485
+2020,3,United Kingdom,-0.329
+2020,4,Belgium,-0.176
+2020,4,Denmark,0.186
+2020,4,Germany,-0.451
+2020,4,Norway,0.473
+2020,4,United Kingdom,-0.256
+2020,5,Belgium,-0.157
+2020,5,Denmark,0.153
+2020,5,Germany,-0.575
+2020,5,Norway,0.499
+2020,5,United Kingdom,-0.175
+2020,6,Belgium,-0.093
+2020,6,Denmark,0.092
+2020,6,Germany,-0.663
+2020,6,Norway,0.527
+2020,6,United Kingdom,-0.082
+2020,7,Belgium,-0.131
+2020,7,Denmark,0.052
+2020,7,Germany,-0.325
+2020,7,Norway,0.52
+2020,7,United Kingdom,-0.122
+2020,8,Belgium,-0.116
+2020,8,Denmark,0.062
+2020,8,Germany,-0.106
+2020,8,Norway,0.526
+2020,8,United Kingdom,-0.253
+2020,9,Belgium,-0.23
+2020,9,Denmark,0.071
+2020,9,Germany,0.048
+2020,9,Norway,0.522
+2020,9,United Kingdom,-0.452
+2020,10,Belgium,-0.255
+2020,10,Denmark,0.039
+2020,10,Germany,-0.105
+2020,10,Norway,0.512
+2020,10,United Kingdom,-0.556
+2020,11,Belgium,-0.34
+2020,11,Denmark,0.031
+2020,11,Germany,-0.305
+2020,11,Norway,0.504
+2020,11,United Kingdom,-0.567
+2020,12,Belgium,-0.39
+2020,12,Denmark,0.033
+2020,12,Germany,-0.346
+2020,12,Norway,0.49
+2020,12,United Kingdom,-0.624
+2020,13,Belgium,-0.321
+2020,13,Denmark,0.033
+2020,13,Germany,-0.34
+2020,13,Norway,0.477
+2020,13,United Kingdom,-0.619
+2020,14,Belgium,-0.201
+2020,14,Denmark,0.045
+2020,14,Germany,-0.407
+2020,14,Norway,0.464
+2020,14,United Kingdom,-0.612
+2020,15,Belgium,-0.079
+2020,15,Denmark,0.061
+2020,15,Germany,-0.428
+2020,15,Norway,0.465
+2020,15,United Kingdom,-0.563
+2020,16,Belgium,0.099
+2020,16,Denmark,0.085
+2020,16,Germany,-0.422
+2020,16,Norway,0.488
+2020,16,United Kingdom,-0.505
+2020,17,Belgium,0.157
+2020,17,Denmark,0.099
+2020,17,Germany,-0.126
+2020,17,Norway,0.528
+2020,17,United Kingdom,-0.557
+2020,18,Belgium,-0.211
+2020,18,Denmark,0.107
+2020,18,Germany,-0.033
+2020,18,Norway,0.559
+2020,18,United Kingdom,-0.682
+2020,19,Belgium,-0.363
+2020,19,Denmark,0.158
+2020,19,Germany,0.071
+2020,19,Norway,0.565
+2020,19,United Kingdom,-0.698
+2020,20,Belgium,-0.365
+2020,20,Denmark,0.174
+2020,20,Germany,0.133
+2020,20,Norway,0.566
+2020,20,United Kingdom,-0.697
+2020,21,Belgium,-0.352
+2020,21,Denmark,0.173
+2020,21,Germany,0.136
+2020,21,Norway,0.566
+2020,21,United Kingdom,-0.679
+2020,22,Belgium,-0.603
+2020,22,Denmark,0.209
+2020,22,Germany,0.169
+2020,22,Norway,0.565
+2020,22,United Kingdom,-0.66
+2020,23,Belgium,-0.759
+2020,23,Denmark,0.227
+2020,23,Germany,0.184
+2020,23,Norway,0.558
+2020,23,United Kingdom,-0.57
+2021,0,Belgium,-0.364
+2021,0,Denmark,0.404
+2021,0,Germany,0.599
+2021,0,Norway,0.41
+2021,0,United Kingdom,-0.485
+2021,1,Belgium,-0.164
+2021,1,Denmark,0.413
+2021,1,Germany,0.562
+2021,1,Norway,0.377
+2021,1,United Kingdom,-0.469
+2021,2,Belgium,-0.052
+2021,2,Denmark,0.399
+2021,2,Germany,0.519
+2021,2,Norway,0.358
+2021,2,United Kingdom,-0.464
+2021,3,Belgium,0.12
+2021,3,Denmark,0.354
+2021,3,Germany,0.436
+2021,3,Norway,0.324
+2021,3,United Kingdom,-0.438
+2021,4,Belgium,0.174
+2021,4,Denmark,0.318
+2021,4,Germany,0.326
+2021,4,Norway,0.322
+2021,4,United Kingdom,-0.41
+2021,5,Belgium,0.087
+2021,5,Denmark,0.276
+2021,5,Germany,0.221
+2021,5,Norway,0.347
+2021,5,United Kingdom,-0.377
+2021,6,Belgium,-0.043
+2021,6,Denmark,0.196
+2021,6,Germany,0.044
+2021,6,Norway,0.376
+2021,6,United Kingdom,-0.299
+2021,7,Belgium,-0.101
+2021,7,Denmark,0.178
+2021,7,Germany,0.16
+2021,7,Norway,0.38
+2021,7,United Kingdom,-0.306
+2021,8,Belgium,-0.185
+2021,8,Denmark,0.219
+2021,8,Germany,0.322
+2021,8,Norway,0.394
+2021,8,United Kingdom,-0.416
+2021,9,Belgium,-0.393
+2021,9,Denmark,0.206
+2021,9,Germany,0.325
+2021,9,Norway,0.383
+2021,9,United Kingdom,-0.516
+2021,10,Belgium,-0.508
+2021,10,Denmark,0.133
+2021,10,Germany,0.132
+2021,10,Norway,0.347
+2021,10,United Kingdom,-0.542
+2021,11,Belgium,-0.598
+2021,11,Denmark,0.113
+2021,11,Germany,-0.079
+2021,11,Norway,0.326
+2021,11,United Kingdom,-0.539
+2021,12,Belgium,-0.675
+2021,12,Denmark,0.113
+2021,12,Germany,-0.111
+2021,12,Norway,0.299
+2021,12,United Kingdom,-0.552
+2021,13,Belgium,-0.536
+2021,13,Denmark,0.115
+2021,13,Germany,-0.14
+2021,13,Norway,0.265
+2021,13,United Kingdom,-0.556
+2021,14,Belgium,-0.397
+2021,14,Denmark,0.131
+2021,14,Germany,-0.192
+2021,14,Norway,0.249
+2021,14,United Kingdom,-0.544
+2021,15,Belgium,-0.171
+2021,15,Denmark,0.15
+2021,15,Germany,-0.256
+2021,15,Norway,0.272
+2021,15,United Kingdom,-0.526
+2021,16,Belgium,0.011
+2021,16,Denmark,0.197
+2021,16,Germany,-0.229
+2021,16,Norway,0.316
+2021,16,United Kingdom,-0.512
+2021,17,Belgium,0.055
+2021,17,Denmark,0.232
+2021,17,Germany,0.006
+2021,17,Norway,0.387
+2021,17,United Kingdom,-0.527
+2021,18,Belgium,-0.188
+2021,18,Denmark,0.255
+2021,18,Germany,-0.009
+2021,18,Norway,0.435
+2021,18,United Kingdom,-0.574
+2021,19,Belgium,-0.318
+2021,19,Denmark,0.291
+2021,19,Germany,0.124
+2021,19,Norway,0.465
+2021,19,United Kingdom,-0.572
+2021,20,Belgium,-0.336
+2021,20,Denmark,0.316
+2021,20,Germany,0.276
+2021,20,Norway,0.469
+2021,20,United Kingdom,-0.58
+2021,21,Belgium,-0.34
+2021,21,Denmark,0.33
+2021,21,Germany,0.372
+2021,21,Norway,0.477
+2021,21,United Kingdom,-0.575
+2021,22,Belgium,-0.492
+2021,22,Denmark,0.358
+2021,22,Germany,0.449
+2021,22,Norway,0.469
+2021,22,United Kingdom,-0.568
+2021,23,Belgium,-0.626
+2021,23,Denmark,0.393
+2021,23,Germany,0.598
+2021,23,Norway,0.444
+2021,23,United Kingdom,-0.547
+2022,0,Belgium,-0.62
+2022,0,Denmark,0.325
+2022,0,Germany,0.271
+2022,0,Norway,0.177
+2022,0,United Kingdom,0.042
+2022,1,Belgium,-0.508
+2022,1,Denmark,0.33
+2022,1,Germany,0.329
+2022,1,Norway,0.151
+2022,1,United Kingdom,0.083
+2022,2,Belgium,-0.486
+2022,2,Denmark,0.307
+2022,2,Germany,0.296
+2022,2,Norway,0.127
+2022,2,United Kingdom,0.101
+2022,3,Belgium,-0.352
+2022,3,Denmark,0.266
+2022,3,Germany,0.203
+2022,3,Norway,0.105
+2022,3,United Kingdom,0.129
+2022,4,Belgium,-0.289
+2022,4,Denmark,0.247
+2022,4,Germany,0.041
+2022,4,Norway,0.105
+2022,4,United Kingdom,0.211
+2022,5,Belgium,-0.324
+2022,5,Denmark,0.223
+2022,5,Germany,-0.224
+2022,5,Norway,0.143
+2022,5,United Kingdom,0.299
+2022,6,Belgium,-0.417
+2022,6,Denmark,0.183
+2022,6,Germany,-0.501
+2022,6,Norway,0.177
+2022,6,United Kingdom,0.338
+2022,7,Belgium,-0.439
+2022,7,Denmark,0.146
+2022,7,Germany,-0.355
+2022,7,Norway,0.186
+2022,7,United Kingdom,0.233
+2022,8,Belgium,-0.591
+2022,8,Denmark,0.141
+2022,8,Germany,-0.072
+2022,8,Norway,0.191
+2022,8,United Kingdom,-0.024
+2022,9,Belgium,-0.767
+2022,9,Denmark,0.136
+2022,9,Germany,0.031
+2022,9,Norway,0.181
+2022,9,United Kingdom,-0.342
+2022,10,Belgium,-0.871
+2022,10,Denmark,0.089
+2022,10,Germany,0.069
+2022,10,Norway,0.146
+2022,10,United Kingdom,-0.532
+2022,11,Belgium,-0.966
+2022,11,Denmark,0.01
+2022,11,Germany,-0.002
+2022,11,Norway,0.105
+2022,11,United Kingdom,-0.559
+2022,12,Belgium,-0.976
+2022,12,Denmark,-0.023
+2022,12,Germany,-0.059
+2022,12,Norway,0.072
+2022,12,United Kingdom,-0.598
+2022,13,Belgium,-0.899
+2022,13,Denmark,-0.026
+2022,13,Germany,-0.089
+2022,13,Norway,0.068
+2022,13,United Kingdom,-0.602
+2022,14,Belgium,-0.797
+2022,14,Denmark,0.004
+2022,14,Germany,-0.135
+2022,14,Norway,0.093
+2022,14,United Kingdom,-0.537
+2022,15,Belgium,-0.612
+2022,15,Denmark,0.042
+2022,15,Germany,-0.125
+2022,15,Norway,0.128
+2022,15,United Kingdom,-0.475
+2022,16,Belgium,-0.42
+2022,16,Denmark,0.089
+2022,16,Germany,-0.201
+2022,16,Norway,0.16
+2022,16,United Kingdom,-0.339
+2022,17,Belgium,-0.326
+2022,17,Denmark,0.154
+2022,17,Germany,-0.189
+2022,17,Norway,0.209
+2022,17,United Kingdom,-0.285
+2022,18,Belgium,-0.512
+2022,18,Denmark,0.209
+2022,18,Germany,-0.272
+2022,18,Norway,0.244
+2022,18,United Kingdom,-0.314
+2022,19,Belgium,-0.632
+2022,19,Denmark,0.246
+2022,19,Germany,-0.24
+2022,19,Norway,0.249
+2022,19,United Kingdom,-0.283
+2022,20,Belgium,-0.563
+2022,20,Denmark,0.27
+2022,20,Germany,-0.127
+2022,20,Norway,0.247
+2022,20,United Kingdom,-0.264
+2022,21,Belgium,-0.564
+2022,21,Denmark,0.28
+2022,21,Germany,-0.016
+2022,21,Norway,0.249
+2022,21,United Kingdom,-0.224
+2022,22,Belgium,-0.716
+2022,22,Denmark,0.289
+2022,22,Germany,0.098
+2022,22,Norway,0.239
+2022,22,United Kingdom,-0.184
+2022,23,Belgium,-0.82
+2022,23,Denmark,0.272
+2022,23,Germany,0.256
+2022,23,Norway,0.214
+2022,23,United Kingdom,-0.086
+2023,0,Belgium,-0.455
+2023,0,Denmark,0.237
+2023,0,Germany,0.093
+2023,0,Norway,0.349
+2023,0,United Kingdom,-0.186
+2023,1,Belgium,-0.356
+2023,1,Denmark,0.177
+2023,1,Germany,0.023
+2023,1,Norway,0.312
+2023,1,United Kingdom,-0.117
+2023,2,Belgium,-0.313
+2023,2,Denmark,0.124
+2023,2,Germany,-0.015
+2023,2,Norway,0.284
+2023,2,United Kingdom,-0.092
+2023,3,Belgium,-0.201
+2023,3,Denmark,0.075
+2023,3,Germany,-0.103
+2023,3,Norway,0.257
+2023,3,United Kingdom,-0.034
+2023,4,Belgium,-0.146
+2023,4,Denmark,0.056
+2023,4,Germany,-0.241
+2023,4,Norway,0.253
+2023,4,United Kingdom,0.058
+2023,5,Belgium,-0.159
+2023,5,Denmark,0.041
+2023,5,Germany,-0.42
+2023,5,Norway,0.27
+2023,5,United Kingdom,0.168
+2023,6,Belgium,-0.236
+2023,6,Denmark,0.028
+2023,6,Germany,-0.515
+2023,6,Norway,0.322
+2023,6,United Kingdom,0.233
+2023,7,Belgium,-0.275
+2023,7,Denmark,0.073
+2023,7,Germany,-0.311
+2023,7,Norway,0.347
+2023,7,United Kingdom,0.149
+2023,8,Belgium,-0.358
+2023,8,Denmark,0.131
+2023,8,Germany,-0.077
+2023,8,Norway,0.341
+2023,8,United Kingdom,-0.162
+2023,9,Belgium,-0.66
+2023,9,Denmark,0.147
+2023,9,Germany,0.009
+2023,9,Norway,0.297
+2023,9,United Kingdom,-0.522
+2023,10,Belgium,-0.779
+2023,10,Denmark,0.094
+2023,10,Germany,-0.17
+2023,10,Norway,0.207
+2023,10,United Kingdom,-0.698
+2023,11,Belgium,-0.87
+2023,11,Denmark,0.019
+2023,11,Germany,-0.413
+2023,11,Norway,0.113
+2023,11,United Kingdom,-0.737
+2023,12,Belgium,-0.924
+2023,12,Denmark,-0.013
+2023,12,Germany,-0.552
+2023,12,Norway,0.041
+2023,12,United Kingdom,-0.772
+2023,13,Belgium,-0.771
+2023,13,Denmark,-0.047
+2023,13,Germany,-0.63
+2023,13,Norway,-0.015
+2023,13,United Kingdom,-0.756
+2023,14,Belgium,-0.68
+2023,14,Denmark,-0.04
+2023,14,Germany,-0.653
+2023,14,Norway,-0.002
+2023,14,United Kingdom,-0.702
+2023,15,Belgium,-0.506
+2023,15,Denmark,0.026
+2023,15,Germany,-0.599
+2023,15,Norway,0.062
+2023,15,United Kingdom,-0.598
+2023,16,Belgium,-0.289
+2023,16,Denmark,0.084
+2023,16,Germany,-0.539
+2023,16,Norway,0.18
+2023,16,United Kingdom,-0.466
+2023,17,Belgium,-0.094
+2023,17,Denmark,0.102
+2023,17,Germany,-0.357
+2023,17,Norway,0.306
+2023,17,United Kingdom,-0.399
+2023,18,Belgium,-0.279
+2023,18,Denmark,0.11
+2023,18,Germany,-0.284
+2023,18,Norway,0.395
+2023,18,United Kingdom,-0.405
+2023,19,Belgium,-0.377
+2023,19,Denmark,0.142
+2023,19,Germany,-0.179
+2023,19,Norway,0.438
+2023,19,United Kingdom,-0.327
+2023,20,Belgium,-0.34
+2023,20,Denmark,0.17
+2023,20,Germany,-0.062
+2023,20,Norway,0.451
+2023,20,United Kingdom,-0.301
+2023,21,Belgium,-0.352
+2023,21,Denmark,0.205
+2023,21,Germany,0.021
+2023,21,Norway,0.439
+2023,21,United Kingdom,-0.307
+2023,22,Belgium,-0.486
+2023,22,Denmark,0.218
+2023,22,Germany,0.072
+2023,22,Norway,0.426
+2023,22,United Kingdom,-0.315
+2023,23,Belgium,-0.585
+2023,23,Denmark,0.241
+2023,23,Germany,0.035
+2023,23,Norway,0.386
+2023,23,United Kingdom,-0.237
+2024,0,Belgium,-0.195
+2024,0,Denmark,0.183
+2024,0,Germany,0.086
+2024,0,Norway,0.442
+2024,0,United Kingdom,-0.095
+2024,1,Belgium,-0.093
+2024,1,Denmark,0.153
+2024,1,Germany,0.061
+2024,1,Norway,0.422
+2024,1,United Kingdom,-0.075
+2024,2,Belgium,-0.083
+2024,2,Denmark,0.139
+2024,2,Germany,0.055
+2024,2,Norway,0.406
+2024,2,United Kingdom,-0.068
+2024,3,Belgium,-0.012
+2024,3,Denmark,0.097
+2024,3,Germany,-0.02
+2024,3,Norway,0.393
+2024,3,United Kingdom,-0.022
+2024,4,Belgium,0.019
+2024,4,Denmark,0.087
+2024,4,Germany,-0.17
+2024,4,Norway,0.394
+2024,4,United Kingdom,0.062
+2024,5,Belgium,-0.055
+2024,5,Denmark,0.084
+2024,5,Germany,-0.33
+2024,5,Norway,0.413
+2024,5,United Kingdom,0.184
+2024,6,Belgium,-0.249
+2024,6,Denmark,0.065
+2024,6,Germany,-0.507
+2024,6,Norway,0.439
+2024,6,United Kingdom,0.363
+2024,7,Belgium,-0.308
+2024,7,Denmark,0.066
+2024,7,Germany,-0.293
+2024,7,Norway,0.431
+2024,7,United Kingdom,0.317
+2024,8,Belgium,-0.374
+2024,8,Denmark,0.11
+2024,8,Germany,-0.003
+2024,8,Norway,0.402
+2024,8,United Kingdom,0.014
+2024,9,Belgium,-0.434
+2024,9,Denmark,0.12
+2024,9,Germany,0.02
+2024,9,Norway,0.339
+2024,9,United Kingdom,-0.387
+2024,10,Belgium,-0.578
+2024,10,Denmark,0.044
+2024,10,Germany,-0.282
+2024,10,Norway,0.256
+2024,10,United Kingdom,-0.559
+2024,11,Belgium,-0.74
+2024,11,Denmark,-0.014
+2024,11,Germany,-0.591
+2024,11,Norway,0.16
+2024,11,United Kingdom,-0.618
+2024,12,Belgium,-0.829
+2024,12,Denmark,-0.056
+2024,12,Germany,-0.764
+2024,12,Norway,0.074
+2024,12,United Kingdom,-0.671
+2024,13,Belgium,-0.698
+2024,13,Denmark,-0.101
+2024,13,Germany,-0.781
+2024,13,Norway,0.025
+2024,13,United Kingdom,-0.667
+2024,14,Belgium,-0.549
+2024,14,Denmark,-0.097
+2024,14,Germany,-0.754
+2024,14,Norway,0.038
+2024,14,United Kingdom,-0.604
+2024,15,Belgium,-0.409
+2024,15,Denmark,-0.035
+2024,15,Germany,-0.733
+2024,15,Norway,0.116
+2024,15,United Kingdom,-0.466
+2024,16,Belgium,-0.295
+2024,16,Denmark,-0.003
+2024,16,Germany,-0.535
+2024,16,Norway,0.238
+2024,16,United Kingdom,-0.287
+2024,17,Belgium,-0.299
+2024,17,Denmark,0.02
+2024,17,Germany,-0.172
+2024,17,Norway,0.363
+2024,17,United Kingdom,-0.145
+2024,18,Belgium,-0.575
+2024,18,Denmark,0.058
+2024,18,Germany,-0.15
+2024,18,Norway,0.449
+2024,18,United Kingdom,-0.118
+2024,19,Belgium,-0.627
+2024,19,Denmark,0.086
+2024,19,Germany,-0.261
+2024,19,Norway,0.502
+2024,19,United Kingdom,-0.085
+2024,20,Belgium,-0.517
+2024,20,Denmark,0.138
+2024,20,Germany,-0.261
+2024,20,Norway,0.512
+2024,20,United Kingdom,-0.121
+2024,21,Belgium,-0.423
+2024,21,Denmark,0.158
+2024,21,Germany,-0.169
+2024,21,Norway,0.505
+2024,21,United Kingdom,-0.16
+2024,22,Belgium,-0.397
+2024,22,Denmark,0.171
+2024,22,Germany,-0.158
+2024,22,Norway,0.491
+2024,22,United Kingdom,-0.171
+2024,23,Belgium,-0.303
+2024,23,Denmark,0.196
+2024,23,Germany,-0.047
+2024,23,Norway,0.469
+2024,23,United Kingdom,-0.122
+2025,0,Belgium,-0.736
+2025,0,Denmark,0.047
+2025,0,Germany,-0.769
+2025,0,Norway,0.364
+2025,0,United Kingdom,0.15
+2025,1,Belgium,-0.639
+2025,1,Denmark,0.03
+2025,1,Germany,-0.764
+2025,1,Norway,0.353
+2025,1,United Kingdom,0.121
+2025,2,Belgium,-0.597
+2025,2,Denmark,0.018
+2025,2,Germany,-0.758
+2025,2,Norway,0.347
+2025,2,United Kingdom,0.131
+2025,3,Belgium,-0.572
+2025,3,Denmark,-0.002
+2025,3,Germany,-0.789
+2025,3,Norway,0.33
+2025,3,United Kingdom,0.18
+2025,4,Belgium,-0.58
+2025,4,Denmark,0.007
+2025,4,Germany,-0.927
+2025,4,Norway,0.327
+2025,4,United Kingdom,0.296
+2025,5,Belgium,-0.624
+2025,5,Denmark,0.011
+2025,5,Germany,-1.155
+2025,5,Norway,0.334
+2025,5,United Kingdom,0.439
+2025,6,Belgium,-0.726
+2025,6,Denmark,0.056
+2025,6,Germany,-1.31
+2025,6,Norway,0.349
+2025,6,United Kingdom,0.577
+2025,7,Belgium,-0.746
+2025,7,Denmark,0.031
+2025,7,Germany,-0.908
+2025,7,Norway,0.331
+2025,7,United Kingdom,0.458
+2025,8,Belgium,-0.747
+2025,8,Denmark,0.066
+2025,8,Germany,-0.521
+2025,8,Norway,0.317
+2025,8,United Kingdom,0.045
+2025,9,Belgium,-0.775
+2025,9,Denmark,0.029
+2025,9,Germany,-0.372
+2025,9,Norway,0.27
+2025,9,United Kingdom,-0.335
+2025,10,Belgium,-0.856
+2025,10,Denmark,-0.016
+2025,10,Germany,-0.603
+2025,10,Norway,0.188
+2025,10,United Kingdom,-0.531
+2025,11,Belgium,-1.002
+2025,11,Denmark,-0.086
+2025,11,Germany,-0.933
+2025,11,Norway,0.114
+2025,11,United Kingdom,-0.57
+2025,12,Belgium,-1.206
+2025,12,Denmark,-0.136
+2025,12,Germany,-1.137
+2025,12,Norway,0.06
+2025,12,United Kingdom,-0.588
+2025,13,Belgium,-1.137
+2025,13,Denmark,-0.167
+2025,13,Germany,-1.184
+2025,13,Norway,0.033
+2025,13,United Kingdom,-0.59
+2025,14,Belgium,-1.025
+2025,14,Denmark,-0.185
+2025,14,Germany,-1.193
+2025,14,Norway,0.036
+2025,14,United Kingdom,-0.538
+2025,15,Belgium,-0.826
+2025,15,Denmark,-0.14
+2025,15,Germany,-1.21
+2025,15,Norway,0.087
+2025,15,United Kingdom,-0.388
+2025,16,Belgium,-0.571
+2025,16,Denmark,-0.102
+2025,16,Germany,-1.201
+2025,16,Norway,0.161
+2025,16,United Kingdom,-0.184
+2025,17,Belgium,-0.636
+2025,17,Denmark,-0.041
+2025,17,Germany,-1.026
+2025,17,Norway,0.278
+2025,17,United Kingdom,-0.066
+2025,18,Belgium,-0.972
+2025,18,Denmark,-0.022
+2025,18,Germany,-1.07
+2025,18,Norway,0.36
+2025,18,United Kingdom,-0.057
+2025,19,Belgium,-1.089
+2025,19,Denmark,0.045
+2025,19,Germany,-1.157
+2025,19,Norway,0.421
+2025,19,United Kingdom,-0.011
+2025,20,Belgium,-0.954
+2025,20,Denmark,0.075
+2025,20,Germany,-1.072
+2025,20,Norway,0.439
+2025,20,United Kingdom,0.036
+2025,21,Belgium,-0.855
+2025,21,Denmark,0.084
+2025,21,Germany,-1.008
+2025,21,Norway,0.433
+2025,21,United Kingdom,0.016
+2025,22,Belgium,-0.882
+2025,22,Denmark,0.096
+2025,22,Germany,-1.022
+2025,22,Norway,0.422
+2025,22,United Kingdom,0.023
+2025,23,Belgium,-0.822
+2025,23,Denmark,0.086
+2025,23,Germany,-0.923
+2025,23,Norway,0.396
+2025,23,United Kingdom,0.069
+2026,0,Belgium,-1.257
+2026,0,Denmark,-0.024
+2026,0,Germany,-0.022
+2026,0,Norway,0.043
+2026,0,United Kingdom,0.032
+2026,1,Belgium,-1.199
+2026,1,Denmark,-0.028
+2026,1,Germany,0.008
+2026,1,Norway,0.026
+2026,1,United Kingdom,-0.034
+2026,2,Belgium,-1.133
+2026,2,Denmark,-0.053
+2026,2,Germany,0.012
+2026,2,Norway,0.015
+2026,2,United Kingdom,-0.047
+2026,3,Belgium,-1.096
+2026,3,Denmark,-0.088
+2026,3,Germany,-0.019
+2026,3,Norway,0.002
+2026,3,United Kingdom,0.001
+2026,4,Belgium,-1.103
+2026,4,Denmark,-0.102
+2026,4,Germany,-0.164
+2026,4,Norway,0.007
+2026,4,United Kingdom,0.118
+2026,5,Belgium,-1.052
+2026,5,Denmark,-0.089
+2026,5,Germany,-0.474
+2026,5,Norway,0.024
+2026,5,United Kingdom,0.297
+2026,6,Belgium,-0.995
+2026,6,Denmark,-0.051
+2026,6,Germany,-0.856
+2026,6,Norway,0.078
+2026,6,United Kingdom,0.454
+2026,7,Belgium,-0.984
+2026,7,Denmark,-0.025
+2026,7,Germany,-0.536
+2026,7,Norway,0.083
+2026,7,United Kingdom,0.264
+2026,8,Belgium,-1.156
+2026,8,Denmark,-0.026
+2026,8,Germany,-0.081
+2026,8,Norway,0.072
+2026,8,United Kingdom,-0.165
+2026,9,Belgium,-1.301
+2026,9,Denmark,-0.051
+2026,9,Germany,0.146
+2026,9,Norway,0.009
+2026,9,United Kingdom,-0.478
+2026,10,Belgium,-1.413
+2026,10,Denmark,-0.122
+2026,10,Germany,-0.048
+2026,10,Norway,-0.06
+2026,10,United Kingdom,-0.65
+2026,11,Belgium,-1.63
+2026,11,Denmark,-0.216
+2026,11,Germany,-0.32
+2026,11,Norway,-0.124
+2026,11,United Kingdom,-0.692
+2026,12,Belgium,-1.796
+2026,12,Denmark,-0.254
+2026,12,Germany,-0.437
+2026,12,Norway,-0.151
+2026,12,United Kingdom,-0.719
+2026,13,Belgium,-1.684
+2026,13,Denmark,-0.286
+2026,13,Germany,-0.489
+2026,13,Norway,-0.163
+2026,13,United Kingdom,-0.721
+2026,14,Belgium,-1.624
+2026,14,Denmark,-0.264
+2026,14,Germany,-0.499
+2026,14,Norway,-0.157
+2026,14,United Kingdom,-0.698
+2026,15,Belgium,-1.32
+2026,15,Denmark,-0.236
+2026,15,Germany,-0.56
+2026,15,Norway,-0.127
+2026,15,United Kingdom,-0.568
+2026,16,Belgium,-1.03
+2026,16,Denmark,-0.213
+2026,16,Germany,-0.465
+2026,16,Norway,-0.066
+2026,16,United Kingdom,-0.388
+2026,17,Belgium,-0.947
+2026,17,Denmark,-0.135
+2026,17,Germany,-0.391
+2026,17,Norway,0.031
+2026,17,United Kingdom,-0.196
+2026,18,Belgium,-1.089
+2026,18,Denmark,-0.097
+2026,18,Germany,-0.665
+2026,18,Norway,0.103
+2026,18,United Kingdom,-0.176
+2026,19,Belgium,-1.09
+2026,19,Denmark,-0.068
+2026,19,Germany,-0.814
+2026,19,Norway,0.152
+2026,19,United Kingdom,-0.068
+2026,20,Belgium,-1.001
+2026,20,Denmark,-0.053
+2026,20,Germany,-0.589
+2026,20,Norway,0.149
+2026,20,United Kingdom,-0.049
+2026,21,Belgium,-0.989
+2026,21,Denmark,-0.043
+2026,21,Germany,-0.359
+2026,21,Norway,0.129
+2026,21,United Kingdom,-0.101
+2026,22,Belgium,-1.177
+2026,22,Denmark,-0.056
+2026,22,Germany,-0.21
+2026,22,Norway,0.116
+2026,22,United Kingdom,-0.16
+2026,23,Belgium,-1.252
+2026,23,Denmark,-0.029
+2026,23,Germany,-0.125
+2026,23,Norway,0.088
+2026,23,United Kingdom,-0.095

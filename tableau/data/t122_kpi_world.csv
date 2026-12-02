@@ -11,3 +11,55 @@ W3,1,Solar WACC Netherlands,2.454,2.5%,capital 16% of LCOE,IRENA cost of capital
 W3,2,Solar WACC India,7.473,7.5%,capital 44% of LCOE,3.0x the Netherlands,bad
 W3,3,Below investment grade,9.7309,9.7%,investment grade: 5.3%,median of 24 and 40 countries,bad
 W3,4,Country risk premium Africa,8.41,8.4%,Netherlands: 0.0%,median of 30 countries · Damodaran 2026,bad
+W4,1,Solar above its cost,11,11 of 26,own model: 20 · old assumption: 7,IRENA 2024 project costs · 2025 prices,neutral
+W4,2,Dutch solar margin,14.2005,+14 EUR/MWh,capture 53 · cost 39,2025,good
+W4,3,Cheapest solar,33.0,33 USD/MWh,China 2024,IRENA country average,good
+W4,4,German solar cost fall,86.0041,-86%,2010: 424 USD/MWh,2024: 59,good
+W5,1,Zones where batteries offset solar,28,28 of 37,both down: 9 (Italy and the Nordics),2023 to 2025,good
+W5,2,Battery MW to offset 1 MW solar,1.2917,1.3 MW,median of the hedge zones,1 000 full-load hours,neutral
+W5,3,Spread explains battery revenue,0.9358,R2 0.94,405 EUR/MW per EUR/MWh,37 zones 2019 to 2025,neutral
+W5,4,Dutch battery revenue,61041.4,61k EUR/MW,2023: 47k,2025 · day-ahead upper bound,good
+W6,1,Net result of 10 makers,-2.7855,-2.8 bn USD,losses -6.5 · profits 3.7,2025 annual results,bad
+W6,2,Chinese makers in loss,7,7 of 7,polysilicon to modules,2025,bad
+W6,3,Best net margin,29.272,29%,First Solar,Modules (thin film),good
+W6,4,Profitable makers,3,3 of 10,First Solar · Enphase · Sungrow,inverters storage and thin film,neutral
+W7,1,Regional queue offtake,9.986,10.0 GW,2025 end: 9.3 GW,2026-06-30 · Netbeheer Nederland,bad
+W7,2,Regional queue feed-in,5.693,5.7 GW,2025 end: 5.0 GW,fewer requests more MW,bad
+W7,3,TenneT queue offtake,34.2,34.2 GW,feed-in: 26.1 GW,high-voltage grid,neutral
+W7,4,Largest queue vs peak demand,12.0,Italy: 12x,Netherlands: 3.9x,definitions differ by country,neutral
+W8,1,Negative-price hours,584.0,584 h,2024: 458 h,2026 to 15 Nov: 399 h,bad
+W8,2,Imbalance price 99th percentile,550.0,550 EUR/MWh,2024: 1838,upward regulation 2025,good
+W8,3,Electric cars Netherlands,1415536.0,1.42 million,3.3 TWh a year,data to 2026-10,good
+W8,4,Smart charging at midday,0.8984,0.9 GW,unmanaged evening peak: 1.1 GW,assumption,neutral
+W9,1,Large solar per tonne CO2,62.0,62 EUR/t,floating solar: 216,SDE++ 2026,good
+W9,2,Hydrogen per tonne CO2,1275.0,1 275 EUR/t,21x large solar,cap 400 EUR/t,bad
+W9,3,Cheapest per tonne,11.0,11 EUR/t,CCS existing capture installation,SDE++ 2026,neutral
+W9,4,Below the ETS price,6,6 of 23,techniques at or under 78 EUR/t,EU ETS 2026 · World Bank,neutral
+W10,1,Dutch household grid cost,11.35,11.3 ct/kWh,2017: 5.8 ct,2025 · Eurostat,bad
+W10,2,Rise since 2017,95.6897,+96%,households 2500 to 4999 kWh,2017 to 2025,bad
+W10,3,Netherlands in Europe,5,5 of 39,highest grid cost per kWh,2025,bad
+W10,4,European median,7.12,7.1 ct/kWh,EU27 average 8.2 ct,2025 · 39 countries,neutral
+W11,1,Dutch solar yield,1046.0,1 046 kWh/kWp,rank 201 of 209,Solargis · per year,bad
+W11,2,Best country,1963.0,1 963 kWh/kWp,Namibia: 1.9x the Netherlands,Solargis · per year,neutral
+W11,3,US solar LCOE,61.0,61 USD/MWh,-76% since 2010,2025 · LBNL without tax credits,good
+W11,4,Since the low,24.4898,+24%,from 49 USD/MWh in 2022,2022 to 2025 · LBNL,bad
+W12,1,Global pipeline,5050.304,5 050 GW,2.1x what operates today,solar and wind · GEM,good
+W12,2,Under construction,783.603,784 GW,16% of the pipeline,solar and wind · GEM,good
+W12,3,China share,30.8502,31%,1 558 GW in the pipeline,solar and wind · GEM,neutral
+W12,4,Netherlands,20.142,20.1 GW,1.1x what operates (18.9 GW),solar and wind · GEM,bad
+W13,1,Netherlands,82.6,83 of 100,rank 8 of 140,RISE renewables 2023,good
+W13,2,Gap rich to poor,53.1,53 points,high income 70 · low income 16,median RISE 2023,bad
+W13,3,Sunniest countries,36,36 of 39,below the advanced policy zone,yield 1 700 kWh/kWp or more,bad
+W13,4,Dutch progress,53.4,+53 points,from 29 in 2010,2010 to 2023,good
+W14,1,Forecast error NL,27.089,27.1 EUR/MWh,yesterday's price: 31.5,2026 · mean absolute error,good
+W14,2,Battery value captured,92.51,93%,yesterday's price: 85%,2026 · share of perfect foresight,good
+W14,3,Zones won,142,142 of 148,zone-years where the model beats yesterday,2023 to 2026,good
+W14,4,Strongest signal,37.9242,Price yesterday,coefficient 38,test year 2026,neutral
+W16,1,Silver since 2019,265.4,+265%,copper +144% · aluminium +65%,Jan 2019 to 2026-10 · World Bank,bad
+W16,2,Electrolysis operating,3.694,3.7 GW,18.5 GW in FID or construction,IEA hydrogen projects,neutral
+W16,3,Electrolysis on paper,828.1713,828 GW,224x what operates,concept or feasibility · IEA,bad
+W16,4,Solar jobs,7.3,7.3 million,44% of 16.6 million renewable jobs,2024 · IRENA and ILO,good
+W17,1,Net export 2025,13.64,13.6 TWh,2019: net import 0.6 TWh,physical flows · Energy-Charts,neutral
+W17,2,Midday export,3.045,3.0 GW,average at 13:00 · 2019: -0.1 GW,2025 · all borders,neutral
+W17,3,Largest buyer,8.4,Germany,8.4 TWh net export,2025,neutral
+W17,4,Norway,2.46,2.5 TWh,still a net import,2025 · hydro,neutral

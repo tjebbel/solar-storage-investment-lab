@@ -1,0 +1,1439 @@
+Technology,Country,Stage,Stage order,Stage group,Projects,Capacity GW,Is NL
+Solar,Afghanistan,Cancelled,6,Stopped,63,2.448,Other
+Solar,Afghanistan,Construction,2,Pipeline,2,0.08,Other
+Solar,Afghanistan,Operating,1,Operating,10,0.085,Other
+Solar,Afghanistan,Shelved,5,Stopped,1,3.0,Other
+Solar,Albania,Announced,4,Pipeline,6,0.324,Other
+Solar,Albania,Cancelled,6,Stopped,2,0.1,Other
+Solar,Albania,Construction,2,Pipeline,1,0.1,Other
+Solar,Albania,Operating,1,Operating,22,0.354,Other
+Solar,Albania,Pre-construction,3,Pipeline,7,0.39,Other
+Solar,Albania,Shelved,5,Stopped,8,0.775,Other
+Solar,Algeria,Announced,4,Pipeline,1,0.05,Other
+Solar,Algeria,Cancelled,6,Stopped,22,4.537,Other
+Solar,Algeria,Construction,2,Pipeline,16,2.512,Other
+Solar,Algeria,Operating,1,Operating,37,0.451,Other
+Solar,Algeria,Pre-construction,3,Pipeline,15,1.882,Other
+Solar,Algeria,Shelved,5,Stopped,2,0.025,Other
+Solar,American Samoa,Construction,2,Pipeline,1,0.02,Other
+Solar,American Samoa,Operating,1,Operating,1,0.001,Other
+Solar,Andorra,Operating,1,Operating,2,0.003,Other
+Solar,Angola,Announced,4,Pipeline,4,0.695,Other
+Solar,Angola,Construction,2,Pipeline,1,0.025,Other
+Solar,Angola,Operating,1,Operating,19,0.558,Other
+Solar,Angola,Pre-construction,3,Pipeline,3,0.09,Other
+Solar,Angola,Shelved,5,Stopped,15,0.128,Other
+Solar,Anguilla,Operating,1,Operating,1,0.001,Other
+Solar,Antigua and Barbuda,Operating,1,Operating,3,0.01,Other
+Solar,Argentina,Announced,4,Pipeline,39,4.621,Other
+Solar,Argentina,Cancelled,6,Stopped,6,0.302,Other
+Solar,Argentina,Construction,2,Pipeline,19,0.455,Other
+Solar,Argentina,Operating,1,Operating,83,2.963,Other
+Solar,Argentina,Pre-construction,3,Pipeline,5,0.287,Other
+Solar,Argentina,Shelved,5,Stopped,4,0.07,Other
+Solar,Armenia,Announced,4,Pipeline,1,0.2,Other
+Solar,Armenia,Construction,2,Pipeline,37,0.246,Other
+Solar,Armenia,Operating,1,Operating,68,0.286,Other
+Solar,Aruba,Operating,1,Operating,2,0.009,Other
+Solar,Australia,Announced,4,Pipeline,70,63.333,Other
+Solar,Australia,Cancelled,6,Stopped,79,17.645,Other
+Solar,Australia,Construction,2,Pipeline,20,3.549,Other
+Solar,Australia,Operating,1,Operating,566,13.913,Other
+Solar,Australia,Pre-construction,3,Pipeline,143,56.805,Other
+Solar,Australia,Retired,7,Stopped,1,0.011,Other
+Solar,Australia,Shelved,5,Stopped,32,13.444,Other
+Solar,Austria,Construction,2,Pipeline,1,0.068,Other
+Solar,Austria,Operating,1,Operating,214,0.858,Other
+Solar,Azerbaijan,Announced,4,Pipeline,6,0.89,Other
+Solar,Azerbaijan,Construction,2,Pipeline,1,0.445,Other
+Solar,Azerbaijan,Operating,1,Operating,14,0.304,Other
+Solar,Azerbaijan,Pre-construction,3,Pipeline,3,0.655,Other
+Solar,Azerbaijan,Shelved,5,Stopped,1,0.25,Other
+Solar,Bahamas,Construction,2,Pipeline,2,0.04,Other
+Solar,Bahamas,Operating,1,Operating,1,0.004,Other
+Solar,Bahrain,Announced,4,Pipeline,2,0.2,Other
+Solar,Bahrain,Construction,2,Pipeline,1,0.095,Other
+Solar,Bahrain,Operating,1,Operating,6,0.012,Other
+Solar,Bahrain,Pre-construction,3,Pipeline,4,0.227,Other
+Solar,Bangladesh,Announced,4,Pipeline,14,1.61,Other
+Solar,Bangladesh,Cancelled,6,Stopped,14,1.097,Other
+Solar,Bangladesh,Construction,2,Pipeline,2,0.052,Other
+Solar,Bangladesh,Operating,1,Operating,33,1.194,Other
+Solar,Bangladesh,Pre-construction,3,Pipeline,12,1.115,Other
+Solar,Bangladesh,Shelved,5,Stopped,22,1.735,Other
+Solar,Barbados,Announced,4,Pipeline,1,0.01,Other
+Solar,Barbados,Operating,1,Operating,9,0.025,Other
+Solar,Barbados,Pre-construction,3,Pipeline,3,0.12,Other
+Solar,Belarus,Cancelled,6,Stopped,2,0.007,Other
+Solar,Belarus,Operating,1,Operating,24,0.277,Other
+Solar,Belarus,Shelved,5,Stopped,1,0.002,Other
+Solar,Belgium,Announced,4,Pipeline,1,0.017,Other
+Solar,Belgium,Construction,2,Pipeline,3,0.07,Other
+Solar,Belgium,Operating,1,Operating,220,0.905,Other
+Solar,Belgium,Pre-construction,3,Pipeline,6,0.058,Other
+Solar,Belize,Announced,4,Pipeline,1,0.06,Other
+Solar,Belize,Operating,1,Operating,3,0.004,Other
+Solar,Benin,Construction,2,Pipeline,2,0.05,Other
+Solar,Benin,Operating,1,Operating,3,0.028,Other
+Solar,Benin,Pre-construction,3,Pipeline,4,0.05,Other
+Solar,Bermuda,Announced,4,Pipeline,1,0.01,Other
+Solar,Bermuda,Operating,1,Operating,1,0.006,Other
+Solar,Bhutan,Announced,4,Pipeline,1,0.5,Other
+Solar,Bhutan,Cancelled,6,Stopped,5,0.255,Other
+Solar,Bhutan,Construction,2,Pipeline,1,0.12,Other
+Solar,Bhutan,Operating,1,Operating,1,0.017,Other
+Solar,Bhutan,Pre-construction,3,Pipeline,2,0.07,Other
+Solar,Bolivia,Announced,4,Pipeline,12,1.14,Other
+Solar,Bolivia,Construction,2,Pipeline,4,0.298,Other
+Solar,Bolivia,Operating,1,Operating,6,0.174,Other
+Solar,Bolivia,Pre-construction,3,Pipeline,2,0.16,Other
+Solar,Bonaire Sint Eustatius and Saba,Operating,1,Operating,1,0.009,Other
+Solar,Bosnia and Herzegovina,Announced,4,Pipeline,5,0.53,Other
+Solar,Bosnia and Herzegovina,Cancelled,6,Stopped,2,0.112,Other
+Solar,Bosnia and Herzegovina,Construction,2,Pipeline,2,0.15,Other
+Solar,Bosnia and Herzegovina,Operating,1,Operating,75,0.539,Other
+Solar,Bosnia and Herzegovina,Pre-construction,3,Pipeline,20,1.632,Other
+Solar,Bosnia and Herzegovina,Shelved,5,Stopped,6,0.474,Other
+Solar,Botswana,Announced,4,Pipeline,4,0.55,Other
+Solar,Botswana,Operating,1,Operating,8,0.134,Other
+Solar,Botswana,Pre-construction,3,Pipeline,11,3.27,Other
+Solar,Brazil,Announced,4,Pipeline,1,7.0,Other
+Solar,Brazil,Cancelled,6,Stopped,507,25.59,Other
+Solar,Brazil,Construction,2,Pipeline,99,4.773,Other
+Solar,Brazil,Operating,1,Operating,3951,24.906,Other
+Solar,Brazil,Pre-construction,3,Pipeline,2653,116.798,Other
+Solar,Brazil,Shelved,5,Stopped,32,2.661,Other
+Solar,British Indian Ocean Territory,Operating,1,Operating,1,0.004,Other
+Solar,Brunei,Construction,2,Pipeline,1,0.03,Other
+Solar,Brunei,Operating,1,Operating,2,0.005,Other
+Solar,Bulgaria,Announced,4,Pipeline,6,0.636,Other
+Solar,Bulgaria,Cancelled,6,Stopped,6,0.741,Other
+Solar,Bulgaria,Construction,2,Pipeline,3,0.392,Other
+Solar,Bulgaria,Operating,1,Operating,442,3.529,Other
+Solar,Bulgaria,Pre-construction,3,Pipeline,4,0.718,Other
+Solar,Bulgaria,Shelved,5,Stopped,3,1.06,Other
+Solar,Burkina Faso,Announced,4,Pipeline,2,0.3,Other
+Solar,Burkina Faso,Operating,1,Operating,10,0.219,Other
+Solar,Burkina Faso,Pre-construction,3,Pipeline,5,0.135,Other
+Solar,Burkina Faso,Shelved,5,Stopped,2,0.15,Other
+Solar,Burundi,Announced,4,Pipeline,1,0.007,Other
+Solar,Burundi,Operating,1,Operating,2,0.014,Other
+Solar,Cabo Verde,Announced,4,Pipeline,2,0.016,Other
+Solar,Cabo Verde,Operating,1,Operating,5,0.014,Other
+Solar,Cambodia,Announced,4,Pipeline,3,0.5,Other
+Solar,Cambodia,Cancelled,6,Stopped,2,0.35,Other
+Solar,Cambodia,Operating,1,Operating,28,0.516,Other
+Solar,Cambodia,Pre-construction,3,Pipeline,1,0.08,Other
+Solar,Cameroon,Announced,4,Pipeline,2,1.02,Other
+Solar,Cameroon,Cancelled,6,Stopped,2,0.122,Other
+Solar,Cameroon,Construction,2,Pipeline,2,0.029,Other
+Solar,Cameroon,Operating,1,Operating,5,0.077,Other
+Solar,Cameroon,Shelved,5,Stopped,1,0.02,Other
+Solar,Canada,Announced,4,Pipeline,9,0.635,Other
+Solar,Canada,Cancelled,6,Stopped,12,1.85,Other
+Solar,Canada,Construction,2,Pipeline,9,0.315,Other
+Solar,Canada,Operating,1,Operating,236,4.128,Other
+Solar,Canada,Pre-construction,3,Pipeline,46,7.153,Other
+Solar,Canada,Retired,7,Stopped,1,0.001,Other
+Solar,Canada,Shelved,5,Stopped,4,0.175,Other
+Solar,Cayman Islands,Operating,1,Operating,1,0.005,Other
+Solar,Central African Republic,Announced,4,Pipeline,1,0.015,Other
+Solar,Central African Republic,Construction,2,Pipeline,1,0.05,Other
+Solar,Central African Republic,Operating,1,Operating,3,0.048,Other
+Solar,Chad,Announced,4,Pipeline,3,0.43,Other
+Solar,Chad,Cancelled,6,Stopped,8,0.51,Other
+Solar,Chad,Construction,2,Pipeline,3,0.06,Other
+Solar,Chad,Operating,1,Operating,8,0.12,Other
+Solar,Chad,Shelved,5,Stopped,4,0.36,Other
+Solar,Chile,Announced,4,Pipeline,20,4.814,Other
+Solar,Chile,Cancelled,6,Stopped,36,3.911,Other
+Solar,Chile,Construction,2,Pipeline,14,1.838,Other
+Solar,Chile,Operating,1,Operating,719,13.479,Other
+Solar,Chile,Pre-construction,3,Pipeline,128,26.186,Other
+Solar,Chile,Retired,7,Stopped,1,0.11,Other
+Solar,Chile,Shelved,5,Stopped,25,5.276,Other
+Solar,China,Announced,4,Pipeline,696,238.193,Other
+Solar,China,Cancelled,6,Stopped,127,12.264,Other
+Solar,China,Construction,2,Pipeline,1087,248.952,Other
+Solar,China,Operating,1,Operating,13618,614.646,Other
+Solar,China,Pre-construction,3,Pipeline,1919,327.298,Other
+Solar,China,Retired,7,Stopped,4,0.19,Other
+Solar,China,Shelved,5,Stopped,305,34.427,Other
+Solar,Colombia,Announced,4,Pipeline,39,4.683,Other
+Solar,Colombia,Cancelled,6,Stopped,3,0.17,Other
+Solar,Colombia,Construction,2,Pipeline,12,1.027,Other
+Solar,Colombia,Operating,1,Operating,88,2.546,Other
+Solar,Colombia,Pre-construction,3,Pipeline,460,16.251,Other
+Solar,Colombia,Shelved,5,Stopped,126,13.849,Other
+Solar,Comoros,Operating,1,Operating,8,0.025,Other
+Solar,Comoros,Shelved,5,Stopped,4,0.01,Other
+Solar,Cook Islands,Operating,1,Operating,1,0.001,Other
+Solar,Costa Rica,Announced,4,Pipeline,7,0.23,Other
+Solar,Costa Rica,Operating,1,Operating,5,0.022,Other
+Solar,Croatia,Announced,4,Pipeline,12,0.845,Other
+Solar,Croatia,Cancelled,6,Stopped,15,0.65,Other
+Solar,Croatia,Construction,2,Pipeline,2,0.12,Other
+Solar,Croatia,Operating,1,Operating,68,0.272,Other
+Solar,Croatia,Pre-construction,3,Pipeline,17,1.092,Other
+Solar,Croatia,Shelved,5,Stopped,10,1.407,Other
+Solar,Cuba,Announced,4,Pipeline,2,0.789,Other
+Solar,Cuba,Cancelled,6,Stopped,1,0.075,Other
+Solar,Cuba,Construction,2,Pipeline,4,0.066,Other
+Solar,Cuba,Operating,1,Operating,91,0.864,Other
+Solar,Cuba,Pre-construction,3,Pipeline,7,0.187,Other
+Solar,Cyprus,Cancelled,6,Stopped,2,0.1,Other
+Solar,Cyprus,Operating,1,Operating,105,0.396,Other
+Solar,Cyprus,Pre-construction,3,Pipeline,2,0.172,Other
+Solar,Czech Republic,Construction,2,Pipeline,2,0.12,Other
+Solar,Czech Republic,Operating,1,Operating,733,2.814,Other
+Solar,Côte d'Ivoire,Announced,4,Pipeline,9,0.487,Other
+Solar,Côte d'Ivoire,Cancelled,6,Stopped,2,0.091,Other
+Solar,Côte d'Ivoire,Construction,2,Pipeline,5,0.224,Other
+Solar,Côte d'Ivoire,Operating,1,Operating,1,0.038,Other
+Solar,Côte d'Ivoire,Pre-construction,3,Pipeline,6,0.296,Other
+Solar,Côte d'Ivoire,Shelved,5,Stopped,1,0.022,Other
+Solar,DR Congo,Announced,4,Pipeline,9,1.746,Other
+Solar,DR Congo,Cancelled,6,Stopped,4,1.4,Other
+Solar,DR Congo,Construction,2,Pipeline,2,0.248,Other
+Solar,DR Congo,Operating,1,Operating,5,0.032,Other
+Solar,DR Congo,Pre-construction,3,Pipeline,2,0.233,Other
+Solar,DR Congo,Shelved,5,Stopped,4,0.34,Other
+Solar,Denmark,Announced,4,Pipeline,4,0.901,Other
+Solar,Denmark,Cancelled,6,Stopped,5,2.18,Other
+Solar,Denmark,Operating,1,Operating,230,3.384,Other
+Solar,Denmark,Pre-construction,3,Pipeline,12,1.472,Other
+Solar,Denmark,Shelved,5,Stopped,4,0.248,Other
+Solar,Djibouti,Announced,4,Pipeline,1,0.025,Other
+Solar,Djibouti,Cancelled,6,Stopped,10,0.5,Other
+Solar,Djibouti,Operating,1,Operating,9,0.165,Other
+Solar,Djibouti,Pre-construction,3,Pipeline,2,10.03,Other
+Solar,Dominican Republic,Announced,4,Pipeline,36,2.07,Other
+Solar,Dominican Republic,Cancelled,6,Stopped,2,0.09,Other
+Solar,Dominican Republic,Construction,2,Pipeline,3,0.234,Other
+Solar,Dominican Republic,Operating,1,Operating,26,1.137,Other
+Solar,Dominican Republic,Pre-construction,3,Pipeline,36,2.212,Other
+Solar,Dominican Republic,Shelved,5,Stopped,7,0.484,Other
+Solar,Ecuador,Announced,4,Pipeline,2,0.3,Other
+Solar,Ecuador,Cancelled,6,Stopped,21,0.689,Other
+Solar,Ecuador,Operating,1,Operating,14,0.024,Other
+Solar,Ecuador,Pre-construction,3,Pipeline,12,1.08,Other
+Solar,Ecuador,Shelved,5,Stopped,3,0.078,Other
+Solar,Egypt,Announced,4,Pipeline,9,30.68,Other
+Solar,Egypt,Cancelled,6,Stopped,8,0.447,Other
+Solar,Egypt,Construction,2,Pipeline,12,5.989,Other
+Solar,Egypt,Operating,1,Operating,92,3.549,Other
+Solar,Egypt,Pre-construction,3,Pipeline,18,14.528,Other
+Solar,Egypt,Shelved,5,Stopped,7,1.504,Other
+Solar,El Salvador,Construction,2,Pipeline,1,0.021,Other
+Solar,El Salvador,Operating,1,Operating,78,0.808,Other
+Solar,El Salvador,Shelved,5,Stopped,2,0.016,Other
+Solar,Equatorial Guinea,Operating,1,Operating,1,0.005,Other
+Solar,Eritrea,Announced,4,Pipeline,3,0.012,Other
+Solar,Eritrea,Operating,1,Operating,6,0.023,Other
+Solar,Eritrea,Pre-construction,3,Pipeline,1,0.03,Other
+Solar,Estonia,Construction,2,Pipeline,2,0.344,Other
+Solar,Estonia,Operating,1,Operating,190,1.046,Other
+Solar,Eswatini,Operating,1,Operating,4,0.015,Other
+Solar,Eswatini,Pre-construction,3,Pipeline,5,0.095,Other
+Solar,Eswatini,Shelved,5,Stopped,1,0.1,Other
+Solar,Ethiopia,Announced,4,Pipeline,3,1.775,Other
+Solar,Ethiopia,Cancelled,6,Stopped,4,0.9,Other
+Solar,Ethiopia,Operating,1,Operating,1,0.002,Other
+Solar,Ethiopia,Pre-construction,3,Pipeline,2,0.6,Other
+Solar,Ethiopia,Shelved,5,Stopped,4,0.45,Other
+Solar,Fiji,Announced,4,Pipeline,5,0.042,Other
+Solar,Fiji,Pre-construction,3,Pipeline,2,0.007,Other
+Solar,Finland,Announced,4,Pipeline,46,2.107,Other
+Solar,Finland,Construction,2,Pipeline,10,0.412,Other
+Solar,Finland,Operating,1,Operating,28,0.219,Other
+Solar,Finland,Pre-construction,3,Pipeline,126,13.044,Other
+Solar,Finland,Shelved,5,Stopped,4,0.145,Other
+Solar,France,Announced,4,Pipeline,18,0.497,Other
+Solar,France,Cancelled,6,Stopped,3,1.066,Other
+Solar,France,Construction,2,Pipeline,12,0.462,Other
+Solar,France,Operating,1,Operating,2125,12.895,Other
+Solar,France,Pre-construction,3,Pipeline,146,4.071,Other
+Solar,France,Shelved,5,Stopped,5,0.122,Other
+Solar,French Guiana,Construction,2,Pipeline,3,0.102,Other
+Solar,French Guiana,Operating,1,Operating,10,0.042,Other
+Solar,French Polynesia,Construction,2,Pipeline,2,0.009,Other
+Solar,French Polynesia,Operating,1,Operating,2,0.019,Other
+Solar,Gabon,Operating,1,Operating,1,0.011,Other
+Solar,Gabon,Pre-construction,3,Pipeline,2,0.069,Other
+Solar,Gabon,Shelved,5,Stopped,3,0.22,Other
+Solar,Georgia,Announced,4,Pipeline,2,0.169,Other
+Solar,Georgia,Operating,1,Operating,6,0.013,Other
+Solar,Germany,Announced,4,Pipeline,4,1.181,Other
+Solar,Germany,Cancelled,6,Stopped,9,0.544,Other
+Solar,Germany,Construction,2,Pipeline,2,0.181,Other
+Solar,Germany,Operating,1,Operating,7825,38.026,Other
+Solar,Germany,Pre-construction,3,Pipeline,739,8.126,Other
+Solar,Germany,Retired,7,Stopped,16,0.06,Other
+Solar,Germany,Shelved,5,Stopped,12,1.151,Other
+Solar,Ghana,Announced,4,Pipeline,22,3.02,Other
+Solar,Ghana,Cancelled,6,Stopped,11,0.665,Other
+Solar,Ghana,Construction,2,Pipeline,3,0.3,Other
+Solar,Ghana,Operating,1,Operating,19,0.381,Other
+Solar,Ghana,Pre-construction,3,Pipeline,3,0.46,Other
+Solar,Ghana,Shelved,5,Stopped,9,0.917,Other
+Solar,Greece,Announced,4,Pipeline,73,16.717,Other
+Solar,Greece,Cancelled,6,Stopped,193,31.206,Other
+Solar,Greece,Construction,2,Pipeline,173,6.119,Other
+Solar,Greece,Operating,1,Operating,3357,5.978,Other
+Solar,Greece,Pre-construction,3,Pipeline,1866,51.139,Other
+Solar,Greece,Shelved,5,Stopped,3,0.164,Other
+Solar,Grenada,Announced,4,Pipeline,3,0.015,Other
+Solar,Guadeloupe,Operating,1,Operating,14,0.037,Other
+Solar,Guam,Announced,4,Pipeline,1,0.132,Other
+Solar,Guam,Cancelled,6,Stopped,1,0.04,Other
+Solar,Guam,Operating,1,Operating,2,0.097,Other
+Solar,Guam,Pre-construction,3,Pipeline,1,0.06,Other
+Solar,Guam,Shelved,5,Stopped,2,0.041,Other
+Solar,Guatemala,Construction,2,Pipeline,3,0.166,Other
+Solar,Guatemala,Operating,1,Operating,19,0.364,Other
+Solar,Guatemala,Pre-construction,3,Pipeline,2,0.113,Other
+Solar,Guernsey,Announced,4,Pipeline,1,0.003,Other
+Solar,Guinea,Announced,4,Pipeline,11,0.672,Other
+Solar,Guinea,Cancelled,6,Stopped,2,0.145,Other
+Solar,Guinea,Shelved,5,Stopped,1,0.02,Other
+Solar,Guinea-Bissau,Announced,4,Pipeline,8,0.079,Other
+Solar,Guinea-Bissau,Cancelled,6,Stopped,2,0.035,Other
+Solar,Guinea-Bissau,Operating,1,Operating,1,0.01,Other
+Solar,Guinea-Bissau,Shelved,5,Stopped,2,0.03,Other
+Solar,Guyana,Announced,4,Pipeline,2,0.019,Other
+Solar,Guyana,Construction,2,Pipeline,1,0.008,Other
+Solar,Guyana,Operating,1,Operating,3,0.005,Other
+Solar,Guyana,Pre-construction,3,Pipeline,3,0.026,Other
+Solar,Guyana,Shelved,5,Stopped,1,0.02,Other
+Solar,Haiti,Cancelled,6,Stopped,3,0.09,Other
+Solar,Haiti,Construction,2,Pipeline,2,0.012,Other
+Solar,Honduras,Announced,4,Pipeline,3,0.347,Other
+Solar,Honduras,Cancelled,6,Stopped,1,0.05,Other
+Solar,Honduras,Operating,1,Operating,43,0.701,Other
+Solar,Honduras,Shelved,5,Stopped,5,0.041,Other
+Solar,Hong Kong,Operating,1,Operating,1,0.001,Other
+Solar,Hong Kong,Shelved,5,Stopped,3,0.23,Other
+Solar,Hungary,Announced,4,Pipeline,6,0.276,Other
+Solar,Hungary,Construction,2,Pipeline,1,0.02,Other
+Solar,Hungary,Operating,1,Operating,795,4.061,Other
+Solar,Hungary,Pre-construction,3,Pipeline,2,0.151,Other
+Solar,Hungary,Shelved,5,Stopped,1,0.025,Other
+Solar,India,Announced,4,Pipeline,149,43.708,Other
+Solar,India,Cancelled,6,Stopped,22,3.583,Other
+Solar,India,Construction,2,Pipeline,401,103.614,Other
+Solar,India,Operating,1,Operating,3743,99.357,Other
+Solar,India,Pre-construction,3,Pipeline,124,45.7,Other
+Solar,India,Shelved,5,Stopped,28,10.92,Other
+Solar,Indonesia,Announced,4,Pipeline,10,7.033,Other
+Solar,Indonesia,Cancelled,6,Stopped,7,1.37,Other
+Solar,Indonesia,Construction,2,Pipeline,2,0.096,Other
+Solar,Indonesia,Operating,1,Operating,76,0.959,Other
+Solar,Indonesia,Pre-construction,3,Pipeline,3,0.82,Other
+Solar,Indonesia,Shelved,5,Stopped,12,13.177,Other
+Solar,Iran,Announced,4,Pipeline,7,2.8,Other
+Solar,Iran,Cancelled,6,Stopped,11,0.95,Other
+Solar,Iran,Construction,2,Pipeline,1,0.1,Other
+Solar,Iran,Operating,1,Operating,109,0.813,Other
+Solar,Iran,Shelved,5,Stopped,2,0.2,Other
+Solar,Iraq,Announced,4,Pipeline,9,1.315,Other
+Solar,Iraq,Cancelled,6,Stopped,5,0.29,Other
+Solar,Iraq,Construction,2,Pipeline,12,2.245,Other
+Solar,Iraq,Operating,1,Operating,8,0.788,Other
+Solar,Iraq,Pre-construction,3,Pipeline,16,6.45,Other
+Solar,Iraq,Shelved,5,Stopped,6,0.58,Other
+Solar,Ireland,Announced,4,Pipeline,83,6.564,Other
+Solar,Ireland,Cancelled,6,Stopped,1,0.02,Other
+Solar,Ireland,Construction,2,Pipeline,7,0.614,Other
+Solar,Ireland,Operating,1,Operating,35,0.927,Other
+Solar,Ireland,Pre-construction,3,Pipeline,113,1.381,Other
+Solar,Ireland,Shelved,5,Stopped,3,0.134,Other
+Solar,Isle of Man,Announced,4,Pipeline,1,0.026,Other
+Solar,Israel,Announced,4,Pipeline,5,0.35,Other
+Solar,Israel,Operating,1,Operating,264,2.742,Other
+Solar,Israel,Pre-construction,3,Pipeline,7,0.746,Other
+Solar,Israel,Retired,7,Stopped,1,0.055,Other
+Solar,Italy,Announced,4,Pipeline,36,1.821,Other
+Solar,Italy,Cancelled,6,Stopped,4,0.189,Other
+Solar,Italy,Construction,2,Pipeline,16,1.101,Other
+Solar,Italy,Operating,1,Operating,1140,5.404,Other
+Solar,Italy,Pre-construction,3,Pipeline,74,4.125,Other
+Solar,Italy,Shelved,5,Stopped,16,0.698,Other
+Solar,Jamaica,Operating,1,Operating,5,0.077,Other
+Solar,Jamaica,Pre-construction,3,Pipeline,2,0.1,Other
+Solar,Jamaica,Shelved,5,Stopped,1,0.072,Other
+Solar,Japan,Announced,4,Pipeline,2,0.18,Other
+Solar,Japan,Cancelled,6,Stopped,18,0.55,Other
+Solar,Japan,Construction,2,Pipeline,4,0.487,Other
+Solar,Japan,Operating,1,Operating,10674,35.101,Other
+Solar,Japan,Pre-construction,3,Pipeline,7,0.488,Other
+Solar,Japan,Retired,7,Stopped,1,0.035,Other
+Solar,Japan,Shelved,5,Stopped,10,0.629,Other
+Solar,Jersey,Announced,4,Pipeline,1,0.003,Other
+Solar,Jersey,Construction,2,Pipeline,1,0.003,Other
+Solar,Jersey,Operating,1,Operating,1,0.004,Other
+Solar,Jersey,Pre-construction,3,Pipeline,1,0.004,Other
+Solar,Jordan,Announced,4,Pipeline,1,0.2,Other
+Solar,Jordan,Cancelled,6,Stopped,1,0.05,Other
+Solar,Jordan,Operating,1,Operating,195,1.804,Other
+Solar,Jordan,Pre-construction,3,Pipeline,1,0.53,Other
+Solar,Jordan,Shelved,5,Stopped,1,0.6,Other
+Solar,Kazakhstan,Announced,4,Pipeline,12,13.603,Other
+Solar,Kazakhstan,Cancelled,6,Stopped,12,0.496,Other
+Solar,Kazakhstan,Operating,1,Operating,44,1.344,Other
+Solar,Kazakhstan,Pre-construction,3,Pipeline,2,0.07,Other
+Solar,Kenya,Announced,4,Pipeline,8,0.626,Other
+Solar,Kenya,Cancelled,6,Stopped,4,0.139,Other
+Solar,Kenya,Construction,2,Pipeline,1,0.04,Other
+Solar,Kenya,Operating,1,Operating,21,0.303,Other
+Solar,Kenya,Pre-construction,3,Pipeline,1,0.043,Other
+Solar,Kenya,Shelved,5,Stopped,3,0.12,Other
+Solar,Kiribati,Announced,4,Pipeline,2,0.009,Other
+Solar,Kiribati,Construction,2,Pipeline,1,0.007,Other
+Solar,Kiribati,Operating,1,Operating,2,0.004,Other
+Solar,Kosovo,Announced,4,Pipeline,1,0.105,Other
+Solar,Kosovo,Cancelled,6,Stopped,1,0.03,Other
+Solar,Kosovo,Construction,2,Pipeline,1,0.15,Other
+Solar,Kosovo,Operating,1,Operating,3,0.017,Other
+Solar,Kosovo,Pre-construction,3,Pipeline,3,0.258,Other
+Solar,Kosovo,Shelved,5,Stopped,2,0.3,Other
+Solar,Kuwait,Announced,4,Pipeline,3,3.2,Other
+Solar,Kuwait,Operating,1,Operating,3,0.031,Other
+Solar,Kuwait,Pre-construction,3,Pipeline,2,1.16,Other
+Solar,Kuwait,Retired,7,Stopped,1,0.05,Other
+Solar,Kuwait,Shelved,5,Stopped,3,5.23,Other
+Solar,Kyrgyzstan,Announced,4,Pipeline,5,2.85,Other
+Solar,Kyrgyzstan,Cancelled,6,Stopped,1,0.03,Other
+Solar,Kyrgyzstan,Pre-construction,3,Pipeline,4,0.75,Other
+Solar,Kyrgyzstan,Shelved,5,Stopped,1,1.0,Other
+Solar,Laos,Announced,4,Pipeline,1,1.5,Other
+Solar,Laos,Cancelled,6,Stopped,1,0.5,Other
+Solar,Laos,Operating,1,Operating,14,1.127,Other
+Solar,Laos,Pre-construction,3,Pipeline,1,1.2,Other
+Solar,Laos,Shelved,5,Stopped,3,1.504,Other
+Solar,Latvia,Announced,4,Pipeline,7,1.558,Other
+Solar,Latvia,Construction,2,Pipeline,3,0.225,Other
+Solar,Latvia,Operating,1,Operating,85,0.585,Other
+Solar,Latvia,Pre-construction,3,Pipeline,2,0.248,Other
+Solar,Lebanon,Operating,1,Operating,4,0.005,Other
+Solar,Lebanon,Shelved,5,Stopped,11,0.165,Other
+Solar,Lesotho,Announced,4,Pipeline,1,0.1,Other
+Solar,Lesotho,Operating,1,Operating,3,0.033,Other
+Solar,Lesotho,Pre-construction,3,Pipeline,1,0.04,Other
+Solar,Lesotho,Shelved,5,Stopped,1,0.02,Other
+Solar,Liberia,Announced,4,Pipeline,4,0.099,Other
+Solar,Liberia,Construction,2,Pipeline,1,0.02,Other
+Solar,Libya,Cancelled,6,Stopped,2,0.3,Other
+Solar,Libya,Construction,2,Pipeline,1,0.115,Other
+Solar,Libya,Operating,1,Operating,1,0.5,Other
+Solar,Libya,Pre-construction,3,Pipeline,8,2.49,Other
+Solar,Libya,Shelved,5,Stopped,2,25.02,Other
+Solar,Lithuania,Announced,4,Pipeline,6,0.444,Other
+Solar,Lithuania,Operating,1,Operating,136,0.872,Other
+Solar,Lithuania,Pre-construction,3,Pipeline,2,0.627,Other
+Solar,Lithuania,Shelved,5,Stopped,1,0.079,Other
+Solar,Luxembourg,Operating,1,Operating,45,0.101,Other
+Solar,Madagascar,Announced,4,Pipeline,3,0.235,Other
+Solar,Madagascar,Construction,2,Pipeline,3,0.12,Other
+Solar,Madagascar,Operating,1,Operating,17,0.097,Other
+Solar,Madagascar,Pre-construction,3,Pipeline,6,0.348,Other
+Solar,Malawi,Announced,4,Pipeline,5,0.105,Other
+Solar,Malawi,Cancelled,6,Stopped,1,0.02,Other
+Solar,Malawi,Construction,2,Pipeline,3,0.07,Other
+Solar,Malawi,Operating,1,Operating,5,0.104,Other
+Solar,Malawi,Pre-construction,3,Pipeline,3,0.08,Other
+Solar,Malawi,Shelved,5,Stopped,2,0.1,Other
+Solar,Malaysia,Announced,4,Pipeline,13,8.33,Other
+Solar,Malaysia,Cancelled,6,Stopped,6,0.709,Other
+Solar,Malaysia,Operating,1,Operating,156,2.654,Other
+Solar,Malaysia,Pre-construction,3,Pipeline,6,2.64,Other
+Solar,Malaysia,Shelved,5,Stopped,9,0.726,Other
+Solar,Maldives,Operating,1,Operating,1,0.002,Other
+Solar,Maldives,Pre-construction,3,Pipeline,3,0.125,Other
+Solar,Mali,Announced,4,Pipeline,8,0.526,Other
+Solar,Mali,Cancelled,6,Stopped,4,0.65,Other
+Solar,Mali,Construction,2,Pipeline,2,0.3,Other
+Solar,Mali,Operating,1,Operating,8,0.173,Other
+Solar,Mali,Pre-construction,3,Pipeline,2,0.083,Other
+Solar,Mali,Shelved,5,Stopped,2,0.045,Other
+Solar,Malta,Operating,1,Operating,6,0.019,Other
+Solar,Marshall Islands,Pre-construction,3,Pipeline,1,0.004,Other
+Solar,Martinique,Operating,1,Operating,9,0.025,Other
+Solar,Mauritania,Announced,4,Pipeline,10,40.699,Other
+Solar,Mauritania,Cancelled,6,Stopped,1,0.03,Other
+Solar,Mauritania,Operating,1,Operating,17,0.13,Other
+Solar,Mauritania,Pre-construction,3,Pipeline,3,12.436,Other
+Solar,Mauritius,Announced,4,Pipeline,8,0.18,Other
+Solar,Mauritius,Operating,1,Operating,8,0.113,Other
+Solar,Mauritius,Pre-construction,3,Pipeline,4,0.06,Other
+Solar,Mauritius,Shelved,5,Stopped,3,0.154,Other
+Solar,Mayotte,Operating,1,Operating,5,0.014,Other
+Solar,Mexico,Announced,4,Pipeline,19,7.783,Other
+Solar,Mexico,Cancelled,6,Stopped,141,7.904,Other
+Solar,Mexico,Construction,2,Pipeline,12,1.204,Other
+Solar,Mexico,Operating,1,Operating,150,13.779,Other
+Solar,Mexico,Pre-construction,3,Pipeline,86,12.945,Other
+Solar,Mexico,Retired,7,Stopped,1,0.117,Other
+Solar,Mexico,Shelved,5,Stopped,74,7.01,Other
+Solar,Micronesia,Operating,1,Operating,2,0.004,Other
+Solar,Micronesia,Pre-construction,3,Pipeline,2,0.003,Other
+Solar,Moldova,Operating,1,Operating,47,0.166,Other
+Solar,Mongolia,Announced,4,Pipeline,1,0.02,Other
+Solar,Mongolia,Cancelled,6,Stopped,2,0.04,Other
+Solar,Mongolia,Construction,2,Pipeline,1,0.02,Other
+Solar,Mongolia,Operating,1,Operating,14,0.189,Other
+Solar,Mongolia,Pre-construction,3,Pipeline,1,0.05,Other
+Solar,Montenegro,Announced,4,Pipeline,4,0.651,Other
+Solar,Montenegro,Construction,2,Pipeline,1,0.009,Other
+Solar,Montenegro,Operating,1,Operating,4,0.017,Other
+Solar,Montenegro,Pre-construction,3,Pipeline,13,2.307,Other
+Solar,Montenegro,Shelved,5,Stopped,4,0.35,Other
+Solar,Montserrat,Pre-construction,3,Pipeline,1,0.001,Other
+Solar,Morocco,Cancelled,6,Stopped,3,7.225,Other
+Solar,Morocco,Construction,2,Pipeline,8,0.318,Other
+Solar,Morocco,Operating,1,Operating,31,1.033,Other
+Solar,Morocco,Pre-construction,3,Pipeline,16,24.409,Other
+Solar,Morocco,Shelved,5,Stopped,5,5.138,Other
+Solar,Mozambique,Announced,4,Pipeline,13,13.088,Other
+Solar,Mozambique,Cancelled,6,Stopped,3,0.15,Other
+Solar,Mozambique,Operating,1,Operating,4,0.111,Other
+Solar,Mozambique,Pre-construction,3,Pipeline,8,0.54,Other
+Solar,Mozambique,Shelved,5,Stopped,5,0.12,Other
+Solar,Myanmar,Announced,4,Pipeline,1,0.107,Other
+Solar,Myanmar,Cancelled,6,Stopped,24,1.29,Other
+Solar,Myanmar,Construction,2,Pipeline,1,0.04,Other
+Solar,Myanmar,Operating,1,Operating,26,0.373,Other
+Solar,Myanmar,Pre-construction,3,Pipeline,3,0.17,Other
+Solar,Myanmar,Shelved,5,Stopped,1,0.03,Other
+Solar,Namibia,Announced,4,Pipeline,8,0.905,Other
+Solar,Namibia,Cancelled,6,Stopped,1,0.08,Other
+Solar,Namibia,Construction,2,Pipeline,6,3.833,Other
+Solar,Namibia,Operating,1,Operating,38,0.327,Other
+Solar,Namibia,Pre-construction,3,Pipeline,25,9.532,Other
+Solar,Nauru,Operating,1,Operating,1,0.006,Other
+Solar,Nepal,Announced,4,Pipeline,30,0.798,Other
+Solar,Nepal,Construction,2,Pipeline,11,0.079,Other
+Solar,Nepal,Operating,1,Operating,26,0.167,Other
+Solar,Nepal,Pre-construction,3,Pipeline,92,1.206,Other
+Solar,Netherlands,Announced,4,Pipeline,3,0.219,Netherlands
+Solar,Netherlands,Cancelled,6,Stopped,4,0.122,Netherlands
+Solar,Netherlands,Construction,2,Pipeline,6,0.355,Netherlands
+Solar,Netherlands,Operating,1,Operating,748,6.897,Netherlands
+Solar,Netherlands,Pre-construction,3,Pipeline,9,0.453,Netherlands
+Solar,Netherlands,Retired,7,Stopped,1,0.149,Netherlands
+Solar,Netherlands,Shelved,5,Stopped,4,0.141,Netherlands
+Solar,New Caledonia,Operating,1,Operating,25,0.11,Other
+Solar,New Caledonia,Shelved,5,Stopped,2,0.16,Other
+Solar,New Zealand,Announced,4,Pipeline,25,2.86,Other
+Solar,New Zealand,Construction,2,Pipeline,2,0.372,Other
+Solar,New Zealand,Operating,1,Operating,15,0.3,Other
+Solar,New Zealand,Pre-construction,3,Pipeline,36,3.299,Other
+Solar,New Zealand,Shelved,5,Stopped,8,0.788,Other
+Solar,Nicaragua,Announced,4,Pipeline,1,0.05,Other
+Solar,Nicaragua,Cancelled,6,Stopped,4,0.151,Other
+Solar,Nicaragua,Construction,2,Pipeline,4,0.175,Other
+Solar,Nicaragua,Operating,1,Operating,15,0.059,Other
+Solar,Nicaragua,Pre-construction,3,Pipeline,3,0.187,Other
+Solar,Niger,Announced,4,Pipeline,6,0.47,Other
+Solar,Niger,Cancelled,6,Stopped,1,0.03,Other
+Solar,Niger,Operating,1,Operating,5,0.057,Other
+Solar,Niger,Pre-construction,3,Pipeline,1,0.01,Other
+Solar,Niger,Shelved,5,Stopped,1,0.05,Other
+Solar,Nigeria,Announced,4,Pipeline,15,1.715,Other
+Solar,Nigeria,Cancelled,6,Stopped,9,0.805,Other
+Solar,Nigeria,Operating,1,Operating,27,0.155,Other
+Solar,Nigeria,Pre-construction,3,Pipeline,5,0.57,Other
+Solar,Nigeria,Shelved,5,Stopped,9,0.827,Other
+Solar,North Korea,Shelved,5,Stopped,1,2.5,Other
+Solar,North Macedonia,Announced,4,Pipeline,5,0.865,Other
+Solar,North Macedonia,Cancelled,6,Stopped,2,0.165,Other
+Solar,North Macedonia,Construction,2,Pipeline,2,0.119,Other
+Solar,North Macedonia,Operating,1,Operating,91,0.44,Other
+Solar,North Macedonia,Pre-construction,3,Pipeline,3,0.153,Other
+Solar,North Macedonia,Shelved,5,Stopped,1,0.1,Other
+Solar,Northern Mariana Islands,Announced,4,Pipeline,3,0.028,Other
+Solar,Norway,Announced,4,Pipeline,7,0.655,Other
+Solar,Norway,Operating,1,Operating,10,0.036,Other
+Solar,Norway,Pre-construction,3,Pipeline,80,3.12,Other
+Solar,Oman,Announced,4,Pipeline,10,7.4,Other
+Solar,Oman,Cancelled,6,Stopped,2,0.9,Other
+Solar,Oman,Construction,2,Pipeline,5,0.783,Other
+Solar,Oman,Operating,1,Operating,22,3.262,Other
+Solar,Oman,Pre-construction,3,Pipeline,19,30.361,Other
+Solar,Oman,Shelved,5,Stopped,4,5.53,Other
+Solar,Pakistan,Announced,4,Pipeline,10,0.47,Other
+Solar,Pakistan,Cancelled,6,Stopped,20,1.35,Other
+Solar,Pakistan,Operating,1,Operating,156,1.375,Other
+Solar,Pakistan,Pre-construction,3,Pipeline,5,2.8,Other
+Solar,Pakistan,Shelved,5,Stopped,17,1.797,Other
+Solar,Palau,Operating,1,Operating,1,0.015,Other
+Solar,Palestine,Cancelled,6,Stopped,2,0.07,Other
+Solar,Palestine,Operating,1,Operating,5,0.038,Other
+Solar,Panama,Announced,4,Pipeline,52,2.013,Other
+Solar,Panama,Construction,2,Pipeline,9,0.233,Other
+Solar,Panama,Operating,1,Operating,72,0.828,Other
+Solar,Panama,Pre-construction,3,Pipeline,19,0.399,Other
+Solar,Panama,Shelved,5,Stopped,4,0.145,Other
+Solar,Papua New Guinea,Announced,4,Pipeline,6,0.021,Other
+Solar,Papua New Guinea,Operating,1,Operating,1,0.001,Other
+Solar,Papua New Guinea,Pre-construction,3,Pipeline,1,0.011,Other
+Solar,Paraguay,Announced,4,Pipeline,1,0.1,Other
+Solar,Paraguay,Operating,1,Operating,3,0.004,Other
+Solar,Peru,Announced,4,Pipeline,62,20.778,Other
+Solar,Peru,Construction,2,Pipeline,3,0.779,Other
+Solar,Peru,Operating,1,Operating,17,1.14,Other
+Solar,Peru,Pre-construction,3,Pipeline,16,2.159,Other
+Solar,Peru,Shelved,5,Stopped,5,1.879,Other
+Solar,Philippines,Announced,4,Pipeline,159,18.745,Other
+Solar,Philippines,Cancelled,6,Stopped,32,2.564,Other
+Solar,Philippines,Construction,2,Pipeline,53,6.058,Other
+Solar,Philippines,Operating,1,Operating,110,3.696,Other
+Solar,Philippines,Pre-construction,3,Pipeline,94,17.79,Other
+Solar,Philippines,Shelved,5,Stopped,24,4.211,Other
+Solar,Poland,Announced,4,Pipeline,4,0.294,Other
+Solar,Poland,Cancelled,6,Stopped,3,0.318,Other
+Solar,Poland,Construction,2,Pipeline,6,0.357,Other
+Solar,Poland,Operating,1,Operating,4744,8.927,Other
+Solar,Poland,Pre-construction,3,Pipeline,16,1.658,Other
+Solar,Poland,Shelved,5,Stopped,5,0.311,Other
+Solar,Portugal,Announced,4,Pipeline,6,0.913,Other
+Solar,Portugal,Cancelled,6,Stopped,4,0.315,Other
+Solar,Portugal,Construction,2,Pipeline,8,0.389,Other
+Solar,Portugal,Operating,1,Operating,174,3.551,Other
+Solar,Portugal,Pre-construction,3,Pipeline,33,5.336,Other
+Solar,Portugal,Shelved,5,Stopped,86,1.761,Other
+Solar,Puerto Rico,Announced,4,Pipeline,1,0.06,Other
+Solar,Puerto Rico,Cancelled,6,Stopped,8,0.2,Other
+Solar,Puerto Rico,Construction,2,Pipeline,2,0.034,Other
+Solar,Puerto Rico,Operating,1,Operating,20,0.184,Other
+Solar,Puerto Rico,Pre-construction,3,Pipeline,7,0.577,Other
+Solar,Puerto Rico,Retired,7,Stopped,2,0.142,Other
+Solar,Puerto Rico,Shelved,5,Stopped,12,0.417,Other
+Solar,Qatar,Announced,4,Pipeline,2,2.0,Other
+Solar,Qatar,Cancelled,6,Stopped,1,0.015,Other
+Solar,Qatar,Operating,1,Operating,9,1.692,Other
+Solar,Republic of the Congo,Cancelled,6,Stopped,3,0.15,Other
+Solar,Republic of the Congo,Construction,2,Pipeline,1,0.05,Other
+Solar,Republic of the Congo,Pre-construction,3,Pipeline,1,0.1,Other
+Solar,Romania,Announced,4,Pipeline,9,1.346,Other
+Solar,Romania,Cancelled,6,Stopped,3,0.138,Other
+Solar,Romania,Construction,2,Pipeline,13,1.191,Other
+Solar,Romania,Operating,1,Operating,475,3.613,Other
+Solar,Romania,Pre-construction,3,Pipeline,20,3.861,Other
+Solar,Romania,Shelved,5,Stopped,5,0.955,Other
+Solar,Russia,Announced,4,Pipeline,24,1.024,Other
+Solar,Russia,Cancelled,6,Stopped,10,0.393,Other
+Solar,Russia,Construction,2,Pipeline,5,0.16,Other
+Solar,Russia,Operating,1,Operating,113,2.318,Other
+Solar,Rwanda,Announced,4,Pipeline,2,0.23,Other
+Solar,Rwanda,Operating,1,Operating,3,0.014,Other
+Solar,Réunion,Operating,1,Operating,33,0.137,Other
+Solar,Saint Kitts and Nevis,Construction,2,Pipeline,1,0.038,Other
+Solar,Saint Vincent and the Grenadines,Operating,1,Operating,1,0.001,Other
+Solar,Samoa,Operating,1,Operating,4,0.008,Other
+Solar,Sao Tome and Principe,Announced,4,Pipeline,3,0.011,Other
+Solar,Sao Tome and Principe,Operating,1,Operating,2,0.012,Other
+Solar,Saudi Arabia,Announced,4,Pipeline,1,0.05,Other
+Solar,Saudi Arabia,Cancelled,6,Stopped,3,0.2,Other
+Solar,Saudi Arabia,Construction,2,Pipeline,7,8.1,Other
+Solar,Saudi Arabia,Operating,1,Operating,64,11.607,Other
+Solar,Saudi Arabia,Pre-construction,3,Pipeline,22,23.632,Other
+Solar,Senegal,Announced,4,Pipeline,6,0.46,Other
+Solar,Senegal,Construction,2,Pipeline,2,0.097,Other
+Solar,Senegal,Operating,1,Operating,15,0.285,Other
+Solar,Senegal,Pre-construction,3,Pipeline,3,0.05,Other
+Solar,Serbia,Announced,4,Pipeline,19,3.04,Other
+Solar,Serbia,Cancelled,6,Stopped,1,1.0,Other
+Solar,Serbia,Operating,1,Operating,38,0.199,Other
+Solar,Serbia,Pre-construction,3,Pipeline,10,1.058,Other
+Solar,Serbia,Shelved,5,Stopped,6,0.614,Other
+Solar,Seychelles,Construction,2,Pipeline,1,0.006,Other
+Solar,Seychelles,Operating,1,Operating,2,0.007,Other
+Solar,Sierra Leone,Announced,4,Pipeline,7,0.245,Other
+Solar,Sierra Leone,Cancelled,6,Stopped,2,0.075,Other
+Solar,Sierra Leone,Construction,2,Pipeline,3,0.047,Other
+Solar,Sierra Leone,Operating,1,Operating,3,0.011,Other
+Solar,Sierra Leone,Pre-construction,3,Pipeline,1,0.004,Other
+Solar,Sierra Leone,Shelved,5,Stopped,1,0.02,Other
+Solar,Singapore,Announced,4,Pipeline,1,0.118,Other
+Solar,Singapore,Operating,1,Operating,87,0.257,Other
+Solar,Singapore,Pre-construction,3,Pipeline,2,0.205,Other
+Solar,Singapore,Shelved,5,Stopped,4,0.23,Other
+Solar,Slovakia,Construction,2,Pipeline,1,0.01,Other
+Solar,Slovakia,Operating,1,Operating,235,0.89,Other
+Solar,Slovenia,Announced,4,Pipeline,2,0.145,Other
+Solar,Slovenia,Operating,1,Operating,39,0.094,Other
+Solar,Slovenia,Pre-construction,3,Pipeline,2,0.038,Other
+Solar,Solomon Islands,Announced,4,Pipeline,1,0.002,Other
+Solar,Solomon Islands,Operating,1,Operating,2,0.003,Other
+Solar,Somalia,Announced,4,Pipeline,1,0.008,Other
+Solar,Somalia,Operating,1,Operating,16,0.064,Other
+Solar,Somalia,Pre-construction,3,Pipeline,4,0.132,Other
+Solar,Somalia,Shelved,5,Stopped,2,0.192,Other
+Solar,South Africa,Announced,4,Pipeline,37,19.619,Other
+Solar,South Africa,Cancelled,6,Stopped,7,1.525,Other
+Solar,South Africa,Construction,2,Pipeline,20,2.349,Other
+Solar,South Africa,Operating,1,Operating,251,5.384,Other
+Solar,South Africa,Pre-construction,3,Pipeline,62,12.344,Other
+Solar,South Africa,Shelved,5,Stopped,3,0.225,Other
+Solar,South Korea,Announced,4,Pipeline,2,1.88,Other
+Solar,South Korea,Cancelled,6,Stopped,4,0.305,Other
+Solar,South Korea,Construction,2,Pipeline,8,0.541,Other
+Solar,South Korea,Operating,1,Operating,3051,11.374,Other
+Solar,South Korea,Pre-construction,3,Pipeline,10,0.854,Other
+Solar,South Korea,Shelved,5,Stopped,14,1.738,Other
+Solar,South Sudan,Operating,1,Operating,4,0.048,Other
+Solar,South Sudan,Shelved,5,Stopped,1,0.02,Other
+Solar,Spain,Announced,4,Pipeline,73,18.183,Other
+Solar,Spain,Cancelled,6,Stopped,27,1.622,Other
+Solar,Spain,Construction,2,Pipeline,103,7.578,Other
+Solar,Spain,Operating,1,Operating,2591,36.231,Other
+Solar,Spain,Pre-construction,3,Pipeline,1082,91.743,Other
+Solar,Spain,Retired,7,Stopped,5,0.099,Other
+Solar,Spain,Shelved,5,Stopped,109,12.426,Other
+Solar,Sri Lanka,Announced,4,Pipeline,18,2.178,Other
+Solar,Sri Lanka,Cancelled,6,Stopped,6,0.445,Other
+Solar,Sri Lanka,Construction,2,Pipeline,1,0.1,Other
+Solar,Sri Lanka,Operating,1,Operating,79,0.164,Other
+Solar,Sri Lanka,Pre-construction,3,Pipeline,47,0.599,Other
+Solar,Sri Lanka,Shelved,5,Stopped,1,0.125,Other
+Solar,Sudan,Operating,1,Operating,4,0.067,Other
+Solar,Sudan,Shelved,5,Stopped,1,0.01,Other
+Solar,Suriname,Announced,4,Pipeline,2,0.075,Other
+Solar,Suriname,Operating,1,Operating,2,0.008,Other
+Solar,Sweden,Announced,4,Pipeline,11,1.05,Other
+Solar,Sweden,Cancelled,6,Stopped,2,0.14,Other
+Solar,Sweden,Construction,2,Pipeline,1,0.022,Other
+Solar,Sweden,Operating,1,Operating,100,0.663,Other
+Solar,Sweden,Pre-construction,3,Pipeline,33,4.248,Other
+Solar,Sweden,Shelved,5,Stopped,4,0.205,Other
+Solar,Switzerland,Announced,4,Pipeline,16,0.158,Other
+Solar,Switzerland,Cancelled,6,Stopped,1,0.03,Other
+Solar,Switzerland,Operating,1,Operating,53,0.097,Other
+Solar,Switzerland,Pre-construction,3,Pipeline,11,0.301,Other
+Solar,Syria,Announced,4,Pipeline,11,1.81,Other
+Solar,Syria,Construction,2,Pipeline,3,0.248,Other
+Solar,Syria,Operating,1,Operating,36,0.196,Other
+Solar,Syria,Pre-construction,3,Pipeline,5,0.158,Other
+Solar,Syria,Shelved,5,Stopped,1,0.3,Other
+Solar,Taiwan,Announced,4,Pipeline,1,0.15,Other
+Solar,Taiwan,Cancelled,6,Stopped,2,0.055,Other
+Solar,Taiwan,Construction,2,Pipeline,15,0.871,Other
+Solar,Taiwan,Operating,1,Operating,418,5.093,Other
+Solar,Taiwan,Pre-construction,3,Pipeline,15,1.24,Other
+Solar,Tajikistan,Announced,4,Pipeline,3,0.9,Other
+Solar,Tajikistan,Operating,1,Operating,1,0.001,Other
+Solar,Tanzania,Announced,4,Pipeline,14,1.975,Other
+Solar,Tanzania,Construction,2,Pipeline,1,0.05,Other
+Solar,Tanzania,Operating,1,Operating,4,0.159,Other
+Solar,Tanzania,Pre-construction,3,Pipeline,2,0.08,Other
+Solar,Thailand,Announced,4,Pipeline,24,3.112,Other
+Solar,Thailand,Cancelled,6,Stopped,2,0.061,Other
+Solar,Thailand,Operating,1,Operating,609,4.725,Other
+Solar,Thailand,Pre-construction,3,Pipeline,4,0.345,Other
+Solar,Thailand,Shelved,5,Stopped,1,0.022,Other
+Solar,The Gambia,Announced,4,Pipeline,2,0.03,Other
+Solar,The Gambia,Operating,1,Operating,1,0.023,Other
+Solar,The Gambia,Pre-construction,3,Pipeline,2,0.15,Other
+Solar,Timor-Leste,Announced,4,Pipeline,1,0.072,Other
+Solar,Togo,Announced,4,Pipeline,3,0.48,Other
+Solar,Togo,Construction,2,Pipeline,1,0.025,Other
+Solar,Togo,Operating,1,Operating,5,0.081,Other
+Solar,Togo,Pre-construction,3,Pipeline,3,0.479,Other
+Solar,Togo,Shelved,5,Stopped,1,0.042,Other
+Solar,Tonga,Operating,1,Operating,1,0.005,Other
+Solar,Trinidad and Tobago,Cancelled,6,Stopped,1,0.02,Other
+Solar,Trinidad and Tobago,Construction,2,Pipeline,1,0.092,Other
+Solar,Tunisia,Announced,4,Pipeline,4,0.4,Other
+Solar,Tunisia,Construction,2,Pipeline,8,5.04,Other
+Solar,Tunisia,Operating,1,Operating,9,0.193,Other
+Solar,Tunisia,Pre-construction,3,Pipeline,10,1.501,Other
+Solar,Tunisia,Shelved,5,Stopped,3,0.217,Other
+Solar,Turkmenistan,Operating,1,Operating,2,0.009,Other
+Solar,Türkiye,Announced,4,Pipeline,31,0.591,Other
+Solar,Türkiye,Cancelled,6,Stopped,6,0.053,Other
+Solar,Türkiye,Construction,2,Pipeline,3,0.525,Other
+Solar,Türkiye,Operating,1,Operating,2682,16.484,Other
+Solar,Türkiye,Pre-construction,3,Pipeline,211,3.653,Other
+Solar,Türkiye,Shelved,5,Stopped,11,0.288,Other
+Solar,Uganda,Announced,4,Pipeline,11,0.51,Other
+Solar,Uganda,Cancelled,6,Stopped,6,1.0,Other
+Solar,Uganda,Construction,2,Pipeline,1,0.024,Other
+Solar,Uganda,Operating,1,Operating,10,0.121,Other
+Solar,Uganda,Pre-construction,3,Pipeline,2,0.15,Other
+Solar,Ukraine,Announced,4,Pipeline,1,0.25,Other
+Solar,Ukraine,Cancelled,6,Stopped,3,0.134,Other
+Solar,Ukraine,Operating,1,Operating,524,5.688,Other
+Solar,United Arab Emirates,Announced,4,Pipeline,7,4.099,Other
+Solar,United Arab Emirates,Construction,2,Pipeline,5,8.96,Other
+Solar,United Arab Emirates,Operating,1,Operating,59,7.339,Other
+Solar,United Arab Emirates,Pre-construction,3,Pipeline,7,6.981,Other
+Solar,United Arab Emirates,Shelved,5,Stopped,5,4.0,Other
+Solar,United Kingdom,Cancelled,6,Stopped,151,4.192,Other
+Solar,United Kingdom,Construction,2,Pipeline,125,2.536,Other
+Solar,United Kingdom,Operating,1,Operating,1300,11.126,Other
+Solar,United Kingdom,Pre-construction,3,Pipeline,1158,31.858,Other
+Solar,United Kingdom,Shelved,5,Stopped,223,2.332,Other
+Solar,United States,Announced,4,Pipeline,227,37.228,Other
+Solar,United States,Cancelled,6,Stopped,421,45.096,Other
+Solar,United States,Construction,2,Pipeline,297,22.939,Other
+Solar,United States,Operating,1,Operating,7217,152.875,Other
+Solar,United States,Pre-construction,3,Pipeline,465,76.834,Other
+Solar,United States,Retired,7,Stopped,29,0.35,Other
+Solar,United States,Shelved,5,Stopped,44,6.619,Other
+Solar,Uruguay,Announced,4,Pipeline,2,0.1,Other
+Solar,Uruguay,Operating,1,Operating,19,0.355,Other
+Solar,Uruguay,Pre-construction,3,Pipeline,5,1.905,Other
+Solar,Uruguay,Shelved,5,Stopped,1,0.157,Other
+Solar,Uzbekistan,Announced,4,Pipeline,9,2.626,Other
+Solar,Uzbekistan,Cancelled,6,Stopped,2,0.209,Other
+Solar,Uzbekistan,Construction,2,Pipeline,2,0.757,Other
+Solar,Uzbekistan,Operating,1,Operating,38,2.524,Other
+Solar,Uzbekistan,Pre-construction,3,Pipeline,3,1.3,Other
+Solar,Uzbekistan,Shelved,5,Stopped,6,1.25,Other
+Solar,Vanuatu,Announced,4,Pipeline,1,0.003,Other
+Solar,Vanuatu,Operating,1,Operating,1,0.001,Other
+Solar,Venezuela,Announced,4,Pipeline,1,0.053,Other
+Solar,Venezuela,Construction,2,Pipeline,1,0.053,Other
+Solar,Venezuela,Operating,1,Operating,3,0.014,Other
+Solar,Vietnam,Announced,4,Pipeline,344,48.623,Other
+Solar,Vietnam,Cancelled,6,Stopped,17,1.529,Other
+Solar,Vietnam,Construction,2,Pipeline,1,0.039,Other
+Solar,Vietnam,Operating,1,Operating,1186,16.364,Other
+Solar,Vietnam,Pre-construction,3,Pipeline,3,0.298,Other
+Solar,Vietnam,Shelved,5,Stopped,22,2.194,Other
+Solar,Virgin Islands (U.S.),Operating,1,Operating,6,0.034,Other
+Solar,Virgin Islands (U.S.),Pre-construction,3,Pipeline,1,0.044,Other
+Solar,Western Sahara,Announced,4,Pipeline,2,7.35,Other
+Solar,Western Sahara,Cancelled,6,Stopped,2,1.0,Other
+Solar,Western Sahara,Operating,1,Operating,3,0.106,Other
+Solar,Yemen,Announced,4,Pipeline,3,0.025,Other
+Solar,Yemen,Cancelled,6,Stopped,2,0.04,Other
+Solar,Yemen,Construction,2,Pipeline,3,0.14,Other
+Solar,Yemen,Operating,1,Operating,19,0.27,Other
+Solar,Yemen,Pre-construction,3,Pipeline,1,0.01,Other
+Solar,Zambia,Announced,4,Pipeline,16,3.31,Other
+Solar,Zambia,Cancelled,6,Stopped,5,0.225,Other
+Solar,Zambia,Construction,2,Pipeline,6,0.57,Other
+Solar,Zambia,Operating,1,Operating,9,0.318,Other
+Solar,Zambia,Pre-construction,3,Pipeline,10,2.903,Other
+Solar,Zambia,Shelved,5,Stopped,3,0.45,Other
+Solar,Zimbabwe,Announced,4,Pipeline,28,2.458,Other
+Solar,Zimbabwe,Cancelled,6,Stopped,6,0.75,Other
+Solar,Zimbabwe,Construction,2,Pipeline,12,0.69,Other
+Solar,Zimbabwe,Operating,1,Operating,21,0.106,Other
+Solar,Zimbabwe,Pre-construction,3,Pipeline,32,0.794,Other
+Solar,Zimbabwe,Shelved,5,Stopped,30,1.431,Other
+Wind,Afghanistan,Announced,4,Pipeline,1,0.157,Other
+Wind,Afghanistan,Construction,2,Pipeline,1,0.043,Other
+Wind,Afghanistan,Shelved,5,Stopped,2,0.05,Other
+Wind,Albania,Announced,4,Pipeline,8,1.21,Other
+Wind,Albania,Cancelled,6,Stopped,7,0.548,Other
+Wind,Albania,Construction,2,Pipeline,1,0.15,Other
+Wind,Albania,Pre-construction,3,Pipeline,1,0.22,Other
+Wind,Albania,Shelved,5,Stopped,6,0.1,Other
+Wind,Algeria,Cancelled,6,Stopped,2,0.07,Other
+Wind,Algeria,Operating,1,Operating,1,0.01,Other
+Wind,American Samoa,Announced,4,Pipeline,1,0.042,Other
+Wind,Angola,Announced,4,Pipeline,5,0.248,Other
+Wind,Angola,Cancelled,6,Stopped,1,0.04,Other
+Wind,Angola,Operating,1,Operating,1,0.05,Other
+Wind,Angola,Pre-construction,3,Pipeline,6,0.27,Other
+Wind,Angola,Shelved,5,Stopped,3,0.154,Other
+Wind,Argentina,Announced,4,Pipeline,15,6.345,Other
+Wind,Argentina,Cancelled,6,Stopped,22,3.097,Other
+Wind,Argentina,Construction,2,Pipeline,4,0.354,Other
+Wind,Argentina,Operating,1,Operating,79,4.97,Other
+Wind,Argentina,Pre-construction,3,Pipeline,13,1.885,Other
+Wind,Argentina,Shelved,5,Stopped,3,0.301,Other
+Wind,Armenia,Cancelled,6,Stopped,6,0.494,Other
+Wind,Aruba,Cancelled,6,Stopped,1,0.024,Other
+Wind,Aruba,Operating,1,Operating,1,0.03,Other
+Wind,Australia,Announced,4,Pipeline,106,156.627,Other
+Wind,Australia,Cancelled,6,Stopped,105,65.639,Other
+Wind,Australia,Construction,2,Pipeline,4,1.629,Other
+Wind,Australia,Operating,1,Operating,121,14.252,Other
+Wind,Australia,Pre-construction,3,Pipeline,119,92.057,Other
+Wind,Australia,Retired,7,Stopped,2,1.008,Other
+Wind,Australia,Shelved,5,Stopped,24,29.008,Other
+Wind,Austria,Announced,4,Pipeline,2,0.152,Other
+Wind,Austria,Cancelled,6,Stopped,2,0.042,Other
+Wind,Austria,Construction,2,Pipeline,4,0.156,Other
+Wind,Austria,Operating,1,Operating,129,3.09,Other
+Wind,Austria,Pre-construction,3,Pipeline,5,0.25,Other
+Wind,Austria,Retired,7,Stopped,8,0.151,Other
+Wind,Austria,Shelved,5,Stopped,1,0.045,Other
+Wind,Azerbaijan,Announced,4,Pipeline,2,2.24,Other
+Wind,Azerbaijan,Cancelled,6,Stopped,5,0.379,Other
+Wind,Azerbaijan,Operating,1,Operating,1,0.05,Other
+Wind,Azerbaijan,Pre-construction,3,Pipeline,3,0.48,Other
+Wind,Azerbaijan,Shelved,5,Stopped,1,0.25,Other
+Wind,Bahrain,Announced,4,Pipeline,1,2.0,Other
+Wind,Bangladesh,Announced,4,Pipeline,5,0.642,Other
+Wind,Bangladesh,Cancelled,6,Stopped,1,0.4,Other
+Wind,Bangladesh,Operating,1,Operating,1,0.06,Other
+Wind,Bangladesh,Pre-construction,3,Pipeline,3,0.375,Other
+Wind,Bangladesh,Shelved,5,Stopped,3,0.18,Other
+Wind,Barbados,Construction,2,Pipeline,1,0.05,Other
+Wind,Belarus,Cancelled,6,Stopped,1,0.025,Other
+Wind,Belgium,Announced,4,Pipeline,7,0.279,Other
+Wind,Belgium,Cancelled,6,Stopped,15,0.455,Other
+Wind,Belgium,Construction,2,Pipeline,2,0.035,Other
+Wind,Belgium,Operating,1,Operating,112,3.966,Other
+Wind,Belgium,Pre-construction,3,Pipeline,66,3.867,Other
+Wind,Belgium,Retired,7,Stopped,1,0.012,Other
+Wind,Belgium,Shelved,5,Stopped,6,1.497,Other
+Wind,Benin,Announced,4,Pipeline,1,0.027,Other
+Wind,Bermuda,Announced,4,Pipeline,1,0.06,Other
+Wind,Bermuda,Pre-construction,3,Pipeline,1,0.06,Other
+Wind,Bhutan,Cancelled,6,Stopped,1,0.023,Other
+Wind,Bolivia,Announced,4,Pipeline,6,0.362,Other
+Wind,Bolivia,Cancelled,6,Stopped,1,0.024,Other
+Wind,Bolivia,Construction,2,Pipeline,1,0.045,Other
+Wind,Bolivia,Operating,1,Operating,4,0.132,Other
+Wind,Bolivia,Pre-construction,3,Pipeline,3,0.264,Other
+Wind,Bonaire Sint Eustatius and Saba,Operating,1,Operating,1,0.011,Other
+Wind,Bosnia and Herzegovina,Announced,4,Pipeline,2,0.325,Other
+Wind,Bosnia and Herzegovina,Cancelled,6,Stopped,11,0.559,Other
+Wind,Bosnia and Herzegovina,Construction,2,Pipeline,2,0.191,Other
+Wind,Bosnia and Herzegovina,Operating,1,Operating,5,0.244,Other
+Wind,Bosnia and Herzegovina,Pre-construction,3,Pipeline,22,2.386,Other
+Wind,Bosnia and Herzegovina,Shelved,5,Stopped,7,0.368,Other
+Wind,Botswana,Announced,4,Pipeline,1,0.05,Other
+Wind,Botswana,Pre-construction,3,Pipeline,1,0.1,Other
+Wind,Brazil,Announced,4,Pipeline,116,254.906,Other
+Wind,Brazil,Cancelled,6,Stopped,134,9.104,Other
+Wind,Brazil,Construction,2,Pipeline,47,1.492,Other
+Wind,Brazil,Operating,1,Operating,1090,35.718,Other
+Wind,Brazil,Pre-construction,3,Pipeline,497,21.468,Other
+Wind,Brazil,Shelved,5,Stopped,20,1.687,Other
+Wind,Bulgaria,Announced,4,Pipeline,3,0.722,Other
+Wind,Bulgaria,Cancelled,6,Stopped,33,2.683,Other
+Wind,Bulgaria,Operating,1,Operating,20,0.608,Other
+Wind,Bulgaria,Pre-construction,3,Pipeline,1,0.056,Other
+Wind,Bulgaria,Shelved,5,Stopped,1,0.592,Other
+Wind,Cabo Verde,Announced,4,Pipeline,1,0.01,Other
+Wind,Cabo Verde,Operating,1,Operating,1,0.013,Other
+Wind,Cambodia,Announced,4,Pipeline,2,0.25,Other
+Wind,Cambodia,Cancelled,6,Stopped,2,0.18,Other
+Wind,Cameroon,Announced,4,Pipeline,2,1.04,Other
+Wind,Cameroon,Operating,1,Operating,1,0.1,Other
+Wind,Canada,Announced,4,Pipeline,13,2.349,Other
+Wind,Canada,Cancelled,6,Stopped,91,17.457,Other
+Wind,Canada,Construction,2,Pipeline,8,1.008,Other
+Wind,Canada,Operating,1,Operating,221,17.709,Other
+Wind,Canada,Pre-construction,3,Pipeline,60,14.495,Other
+Wind,Canada,Retired,7,Stopped,4,0.319,Other
+Wind,Canada,Shelved,5,Stopped,4,0.185,Other
+Wind,Chad,Shelved,5,Stopped,1,0.1,Other
+Wind,Chile,Announced,4,Pipeline,9,13.476,Other
+Wind,Chile,Cancelled,6,Stopped,16,1.492,Other
+Wind,Chile,Construction,2,Pipeline,6,1.22,Other
+Wind,Chile,Operating,1,Operating,64,6.3,Other
+Wind,Chile,Pre-construction,3,Pipeline,48,14.207,Other
+Wind,Chile,Shelved,5,Stopped,5,0.999,Other
+Wind,China,Announced,4,Pipeline,661,164.272,Other
+Wind,China,Cancelled,6,Stopped,174,9.75,Other
+Wind,China,Construction,2,Pipeline,1017,212.786,Other
+Wind,China,Operating,1,Operating,5997,542.758,Other
+Wind,China,Pre-construction,3,Pipeline,2369,366.529,Other
+Wind,China,Retired,7,Stopped,31,1.565,Other
+Wind,China,Shelved,5,Stopped,320,33.897,Other
+Wind,Colombia,Announced,4,Pipeline,17,6.038,Other
+Wind,Colombia,Cancelled,6,Stopped,43,5.125,Other
+Wind,Colombia,Operating,1,Operating,3,0.092,Other
+Wind,Colombia,Pre-construction,3,Pipeline,31,5.714,Other
+Wind,Colombia,Retired,7,Stopped,1,0.02,Other
+Wind,Colombia,Shelved,5,Stopped,7,1.116,Other
+Wind,Costa Rica,Announced,4,Pipeline,1,0.029,Other
+Wind,Costa Rica,Operating,1,Operating,17,0.427,Other
+Wind,Costa Rica,Pre-construction,3,Pipeline,4,0.08,Other
+Wind,Croatia,Announced,4,Pipeline,9,0.425,Other
+Wind,Croatia,Cancelled,6,Stopped,9,1.425,Other
+Wind,Croatia,Construction,2,Pipeline,1,0.045,Other
+Wind,Croatia,Operating,1,Operating,27,1.095,Other
+Wind,Croatia,Pre-construction,3,Pipeline,4,0.624,Other
+Wind,Cuba,Announced,4,Pipeline,11,0.608,Other
+Wind,Cuba,Cancelled,6,Stopped,5,0.16,Other
+Wind,Cuba,Construction,2,Pipeline,3,0.133,Other
+Wind,Cuba,Shelved,5,Stopped,3,0.153,Other
+Wind,Curaçao,Operating,1,Operating,4,0.07,Other
+Wind,Cyprus,Cancelled,6,Stopped,4,0.124,Other
+Wind,Cyprus,Construction,2,Pipeline,1,0.016,Other
+Wind,Cyprus,Operating,1,Operating,5,0.156,Other
+Wind,Czech Republic,Cancelled,6,Stopped,8,0.514,Other
+Wind,Czech Republic,Operating,1,Operating,8,0.151,Other
+Wind,Czech Republic,Pre-construction,3,Pipeline,1,0.012,Other
+Wind,Denmark,Announced,4,Pipeline,9,3.261,Other
+Wind,Denmark,Cancelled,6,Stopped,25,20.332,Other
+Wind,Denmark,Operating,1,Operating,132,5.003,Other
+Wind,Denmark,Pre-construction,3,Pipeline,18,23.071,Other
+Wind,Denmark,Retired,7,Stopped,6,0.133,Other
+Wind,Denmark,Shelved,5,Stopped,18,5.645,Other
+Wind,Djibouti,Announced,4,Pipeline,1,0.045,Other
+Wind,Djibouti,Operating,1,Operating,1,0.059,Other
+Wind,Dominican Republic,Announced,4,Pipeline,7,0.349,Other
+Wind,Dominican Republic,Cancelled,6,Stopped,3,0.15,Other
+Wind,Dominican Republic,Construction,2,Pipeline,1,0.05,Other
+Wind,Dominican Republic,Operating,1,Operating,13,0.603,Other
+Wind,Dominican Republic,Pre-construction,3,Pipeline,1,0.05,Other
+Wind,Dominican Republic,Shelved,5,Stopped,2,0.1,Other
+Wind,Ecuador,Announced,4,Pipeline,3,0.28,Other
+Wind,Ecuador,Operating,1,Operating,2,0.066,Other
+Wind,Ecuador,Pre-construction,3,Pipeline,2,0.155,Other
+Wind,Ecuador,Shelved,5,Stopped,8,0.557,Other
+Wind,Egypt,Announced,4,Pipeline,1,0.317,Other
+Wind,Egypt,Construction,2,Pipeline,5,13.42,Other
+Wind,Egypt,Operating,1,Operating,17,3.045,Other
+Wind,Egypt,Pre-construction,3,Pipeline,20,34.163,Other
+Wind,Egypt,Shelved,5,Stopped,3,6.26,Other
+Wind,El Salvador,Announced,4,Pipeline,1,0.1,Other
+Wind,El Salvador,Operating,1,Operating,1,0.054,Other
+Wind,Estonia,Announced,4,Pipeline,5,4.269,Other
+Wind,Estonia,Cancelled,6,Stopped,22,10.35,Other
+Wind,Estonia,Operating,1,Operating,15,0.688,Other
+Wind,Estonia,Pre-construction,3,Pipeline,10,7.97,Other
+Wind,Ethiopia,Announced,4,Pipeline,4,0.736,Other
+Wind,Ethiopia,Cancelled,6,Stopped,3,0.442,Other
+Wind,Ethiopia,Operating,1,Operating,8,0.664,Other
+Wind,Ethiopia,Shelved,5,Stopped,2,0.3,Other
+Wind,Faroe Islands,Operating,1,Operating,2,0.037,Other
+Wind,Faroe Islands,Shelved,5,Stopped,1,0.12,Other
+Wind,Fiji,Operating,1,Operating,1,0.01,Other
+Wind,Finland,Announced,4,Pipeline,9,4.795,Other
+Wind,Finland,Cancelled,6,Stopped,21,6.45,Other
+Wind,Finland,Construction,2,Pipeline,5,0.689,Other
+Wind,Finland,Operating,1,Operating,155,8.551,Other
+Wind,Finland,Pre-construction,3,Pipeline,110,26.978,Other
+Wind,Finland,Retired,7,Stopped,1,0.027,Other
+Wind,Finland,Shelved,5,Stopped,7,0.423,Other
+Wind,France,Announced,4,Pipeline,59,10.912,Other
+Wind,France,Cancelled,6,Stopped,98,2.774,Other
+Wind,France,Construction,2,Pipeline,27,1.51,Other
+Wind,France,Operating,1,Operating,1326,25.61,Other
+Wind,France,Pre-construction,3,Pipeline,215,9.716,Other
+Wind,France,Retired,7,Stopped,4,0.055,Other
+Wind,France,Shelved,5,Stopped,88,2.423,Other
+Wind,Georgia,Announced,4,Pipeline,4,0.318,Other
+Wind,Georgia,Cancelled,6,Stopped,7,0.367,Other
+Wind,Georgia,Operating,1,Operating,1,0.021,Other
+Wind,Georgia,Pre-construction,3,Pipeline,2,0.256,Other
+Wind,Georgia,Shelved,5,Stopped,1,0.054,Other
+Wind,Germany,Announced,4,Pipeline,238,6.836,Other
+Wind,Germany,Cancelled,6,Stopped,30,4.653,Other
+Wind,Germany,Construction,2,Pipeline,10,2.063,Other
+Wind,Germany,Operating,1,Operating,2158,50.536,Other
+Wind,Germany,Pre-construction,3,Pipeline,159,9.22,Other
+Wind,Germany,Retired,7,Stopped,72,1.234,Other
+Wind,Germany,Shelved,5,Stopped,18,0.726,Other
+Wind,Ghana,Cancelled,6,Stopped,3,0.312,Other
+Wind,Ghana,Pre-construction,3,Pipeline,5,0.905,Other
+Wind,Ghana,Shelved,5,Stopped,3,0.37,Other
+Wind,Greece,Announced,4,Pipeline,64,6.25,Other
+Wind,Greece,Cancelled,6,Stopped,321,13.377,Other
+Wind,Greece,Construction,2,Pipeline,36,1.062,Other
+Wind,Greece,Operating,1,Operating,213,4.706,Other
+Wind,Greece,Pre-construction,3,Pipeline,504,20.423,Other
+Wind,Greece,Shelved,5,Stopped,127,4.489,Other
+Wind,Greenland,Pre-construction,3,Pipeline,1,1.5,Other
+Wind,Grenada,Pre-construction,3,Pipeline,1,0.015,Other
+Wind,Guadeloupe,Operating,1,Operating,3,0.041,Other
+Wind,Guam,Cancelled,6,Stopped,1,0.01,Other
+Wind,Guatemala,Construction,2,Pipeline,1,0.065,Other
+Wind,Guatemala,Operating,1,Operating,3,0.106,Other
+Wind,Guernsey,Announced,4,Pipeline,1,1.27,Other
+Wind,Guinea,Shelved,5,Stopped,1,0.12,Other
+Wind,Guyana,Pre-construction,3,Pipeline,1,0.025,Other
+Wind,Guyana,Shelved,5,Stopped,1,0.025,Other
+Wind,Honduras,Cancelled,6,Stopped,2,0.212,Other
+Wind,Honduras,Operating,1,Operating,5,0.235,Other
+Wind,Honduras,Pre-construction,3,Pipeline,1,0.118,Other
+Wind,Honduras,Shelved,5,Stopped,1,0.04,Other
+Wind,Hong Kong,Announced,4,Pipeline,2,0.4,Other
+Wind,Hong Kong,Cancelled,6,Stopped,2,0.4,Other
+Wind,Hungary,Cancelled,6,Stopped,3,0.123,Other
+Wind,Hungary,Operating,1,Operating,11,0.319,Other
+Wind,Iceland,Announced,4,Pipeline,1,0.35,Other
+Wind,Iceland,Pre-construction,3,Pipeline,2,0.208,Other
+Wind,India,Announced,4,Pipeline,36,15.917,Other
+Wind,India,Cancelled,6,Stopped,19,3.781,Other
+Wind,India,Construction,2,Pipeline,155,26.359,Other
+Wind,India,Operating,1,Operating,679,38.937,Other
+Wind,India,Pre-construction,3,Pipeline,64,8.787,Other
+Wind,India,Shelved,5,Stopped,14,3.255,Other
+Wind,Indonesia,Announced,4,Pipeline,11,0.588,Other
+Wind,Indonesia,Cancelled,6,Stopped,4,0.14,Other
+Wind,Indonesia,Construction,2,Pipeline,1,0.597,Other
+Wind,Indonesia,Operating,1,Operating,3,0.157,Other
+Wind,Indonesia,Pre-construction,3,Pipeline,6,0.716,Other
+Wind,Indonesia,Shelved,5,Stopped,29,1.699,Other
+Wind,Iran,Cancelled,6,Stopped,12,0.26,Other
+Wind,Iran,Construction,2,Pipeline,1,0.05,Other
+Wind,Iran,Operating,1,Operating,11,0.502,Other
+Wind,Iran,Shelved,5,Stopped,2,0.113,Other
+Wind,Iraq,Construction,2,Pipeline,1,0.015,Other
+Wind,Iraq,Pre-construction,3,Pipeline,1,0.5,Other
+Wind,Ireland,Announced,4,Pipeline,23,6.113,Other
+Wind,Ireland,Cancelled,6,Stopped,20,9.117,Other
+Wind,Ireland,Construction,2,Pipeline,8,0.257,Other
+Wind,Ireland,Operating,1,Operating,136,4.381,Other
+Wind,Ireland,Pre-construction,3,Pipeline,78,42.451,Other
+Wind,Ireland,Retired,7,Stopped,2,0.086,Other
+Wind,Ireland,Shelved,5,Stopped,14,16.734,Other
+Wind,Isle of Man,Pre-construction,3,Pipeline,3,1.44,Other
+Wind,Israel,Cancelled,6,Stopped,4,0.655,Other
+Wind,Israel,Operating,1,Operating,5,0.331,Other
+Wind,Israel,Pre-construction,3,Pipeline,2,0.042,Other
+Wind,Israel,Shelved,5,Stopped,2,0.119,Other
+Wind,Italy,Announced,4,Pipeline,20,15.048,Other
+Wind,Italy,Cancelled,6,Stopped,4,0.46,Other
+Wind,Italy,Construction,2,Pipeline,1,0.013,Other
+Wind,Italy,Operating,1,Operating,353,10.44,Other
+Wind,Italy,Pre-construction,3,Pipeline,50,36.956,Other
+Wind,Italy,Retired,7,Stopped,1,0.02,Other
+Wind,Italy,Shelved,5,Stopped,5,0.12,Other
+Wind,Jamaica,Operating,1,Operating,4,0.099,Other
+Wind,Japan,Announced,4,Pipeline,44,31.5,Other
+Wind,Japan,Cancelled,6,Stopped,36,9.854,Other
+Wind,Japan,Construction,2,Pipeline,9,1.427,Other
+Wind,Japan,Operating,1,Operating,184,5.383,Other
+Wind,Japan,Pre-construction,3,Pipeline,44,9.026,Other
+Wind,Japan,Retired,7,Stopped,7,0.169,Other
+Wind,Japan,Shelved,5,Stopped,33,8.925,Other
+Wind,Jersey,Pre-construction,3,Pipeline,1,1.0,Other
+Wind,Jordan,Announced,4,Pipeline,1,1.0,Other
+Wind,Jordan,Cancelled,6,Stopped,1,0.035,Other
+Wind,Jordan,Operating,1,Operating,9,0.621,Other
+Wind,Kazakhstan,Announced,4,Pipeline,17,31.01,Other
+Wind,Kazakhstan,Cancelled,6,Stopped,20,1.012,Other
+Wind,Kazakhstan,Construction,2,Pipeline,1,0.077,Other
+Wind,Kazakhstan,Operating,1,Operating,27,1.418,Other
+Wind,Kazakhstan,Pre-construction,3,Pipeline,2,0.59,Other
+Wind,Kazakhstan,Shelved,5,Stopped,1,0.048,Other
+Wind,Kenya,Announced,4,Pipeline,5,1.44,Other
+Wind,Kenya,Cancelled,6,Stopped,6,1.011,Other
+Wind,Kenya,Operating,1,Operating,9,0.632,Other
+Wind,Kenya,Pre-construction,3,Pipeline,5,0.29,Other
+Wind,Kenya,Shelved,5,Stopped,3,0.39,Other
+Wind,Kosovo,Announced,4,Pipeline,1,0.132,Other
+Wind,Kosovo,Cancelled,6,Stopped,1,0.201,Other
+Wind,Kosovo,Operating,1,Operating,2,0.135,Other
+Wind,Kosovo,Pre-construction,3,Pipeline,5,0.146,Other
+Wind,Kosovo,Shelved,5,Stopped,4,0.204,Other
+Wind,Kuwait,Cancelled,6,Stopped,2,0.1,Other
+Wind,Kuwait,Operating,1,Operating,1,0.01,Other
+Wind,Kyrgyzstan,Announced,4,Pipeline,1,0.1,Other
+Wind,Kyrgyzstan,Pre-construction,3,Pipeline,1,0.1,Other
+Wind,Kyrgyzstan,Shelved,5,Stopped,2,0.28,Other
+Wind,Laos,Announced,4,Pipeline,6,3.75,Other
+Wind,Laos,Construction,2,Pipeline,1,0.35,Other
+Wind,Laos,Operating,1,Operating,2,0.85,Other
+Wind,Laos,Pre-construction,3,Pipeline,2,2.42,Other
+Wind,Laos,Shelved,5,Stopped,1,1.0,Other
+Wind,Latvia,Announced,4,Pipeline,7,2.347,Other
+Wind,Latvia,Cancelled,6,Stopped,4,1.222,Other
+Wind,Latvia,Operating,1,Operating,3,0.1,Other
+Wind,Latvia,Pre-construction,3,Pipeline,10,1.412,Other
+Wind,Latvia,Shelved,5,Stopped,1,1.0,Other
+Wind,Lebanon,Pre-construction,3,Pipeline,3,0.22,Other
+Wind,Lesotho,Announced,4,Pipeline,1,0.048,Other
+Wind,Lesotho,Pre-construction,3,Pipeline,1,0.072,Other
+Wind,Libya,Announced,4,Pipeline,4,0.24,Other
+Wind,Libya,Cancelled,6,Stopped,1,0.026,Other
+Wind,Libya,Shelved,5,Stopped,2,0.6,Other
+Wind,Lithuania,Announced,4,Pipeline,6,1.167,Other
+Wind,Lithuania,Cancelled,6,Stopped,2,0.1,Other
+Wind,Lithuania,Construction,2,Pipeline,3,0.185,Other
+Wind,Lithuania,Operating,1,Operating,27,1.308,Other
+Wind,Lithuania,Pre-construction,3,Pipeline,6,1.574,Other
+Wind,Lithuania,Shelved,5,Stopped,1,0.033,Other
+Wind,Luxembourg,Announced,4,Pipeline,1,0.017,Other
+Wind,Luxembourg,Operating,1,Operating,8,0.132,Other
+Wind,Luxembourg,Pre-construction,3,Pipeline,4,0.07,Other
+Wind,Madagascar,Operating,1,Operating,1,0.016,Other
+Wind,Madagascar,Shelved,5,Stopped,1,0.24,Other
+Wind,Malawi,Announced,4,Pipeline,1,0.05,Other
+Wind,Malawi,Pre-construction,3,Pipeline,1,0.05,Other
+Wind,Malawi,Shelved,5,Stopped,1,0.15,Other
+Wind,Malaysia,Announced,4,Pipeline,1,0.1,Other
+Wind,Maldives,Cancelled,6,Stopped,2,0.125,Other
+Wind,Mali,Pre-construction,3,Pipeline,1,0.151,Other
+Wind,Malta,Cancelled,6,Stopped,3,0.159,Other
+Wind,Malta,Pre-construction,3,Pipeline,1,0.3,Other
+Wind,Martinique,Cancelled,6,Stopped,1,0.011,Other
+Wind,Martinique,Construction,2,Pipeline,1,0.011,Other
+Wind,Martinique,Operating,1,Operating,1,0.014,Other
+Wind,Mauritania,Announced,4,Pipeline,9,40.09,Other
+Wind,Mauritania,Operating,1,Operating,2,0.13,Other
+Wind,Mauritania,Pre-construction,3,Pipeline,6,19.436,Other
+Wind,Mauritius,Announced,4,Pipeline,1,0.1,Other
+Wind,Mauritius,Operating,1,Operating,1,0.03,Other
+Wind,Mauritius,Shelved,5,Stopped,1,0.022,Other
+Wind,Mexico,Announced,4,Pipeline,2,0.905,Other
+Wind,Mexico,Cancelled,6,Stopped,31,5.036,Other
+Wind,Mexico,Construction,2,Pipeline,7,0.535,Other
+Wind,Mexico,Operating,1,Operating,76,8.425,Other
+Wind,Mexico,Pre-construction,3,Pipeline,3,0.547,Other
+Wind,Mexico,Retired,7,Stopped,3,0.349,Other
+Wind,Mexico,Shelved,5,Stopped,10,1.401,Other
+Wind,Moldova,Cancelled,6,Stopped,2,0.255,Other
+Wind,Mongolia,Announced,4,Pipeline,1,2.4,Other
+Wind,Mongolia,Operating,1,Operating,3,0.155,Other
+Wind,Mongolia,Pre-construction,3,Pipeline,1,0.05,Other
+Wind,Mongolia,Shelved,5,Stopped,5,0.652,Other
+Wind,Montenegro,Announced,4,Pipeline,1,0.021,Other
+Wind,Montenegro,Construction,2,Pipeline,1,0.055,Other
+Wind,Montenegro,Operating,1,Operating,2,0.118,Other
+Wind,Montenegro,Pre-construction,3,Pipeline,2,0.218,Other
+Wind,Morocco,Announced,4,Pipeline,1,1.0,Other
+Wind,Morocco,Cancelled,6,Stopped,1,3.5,Other
+Wind,Morocco,Construction,2,Pipeline,4,0.458,Other
+Wind,Morocco,Operating,1,Operating,17,1.627,Other
+Wind,Morocco,Pre-construction,3,Pipeline,14,20.953,Other
+Wind,Morocco,Retired,7,Stopped,1,0.054,Other
+Wind,Morocco,Shelved,5,Stopped,2,5.0,Other
+Wind,Mozambique,Construction,2,Pipeline,2,0.12,Other
+Wind,Mozambique,Pre-construction,3,Pipeline,1,0.03,Other
+Wind,Mozambique,Shelved,5,Stopped,1,0.06,Other
+Wind,Myanmar,Cancelled,6,Stopped,5,0.293,Other
+Wind,Myanmar,Operating,1,Operating,1,0.21,Other
+Wind,Myanmar,Pre-construction,3,Pipeline,1,0.2,Other
+Wind,Myanmar,Shelved,5,Stopped,12,4.562,Other
+Wind,Namibia,Announced,4,Pipeline,2,0.318,Other
+Wind,Namibia,Cancelled,6,Stopped,2,0.09,Other
+Wind,Namibia,Construction,2,Pipeline,2,3.544,Other
+Wind,Namibia,Pre-construction,3,Pipeline,6,3.714,Other
+Wind,Namibia,Shelved,5,Stopped,2,0.096,Other
+Wind,Netherlands,Announced,4,Pipeline,1,0.7,Netherlands
+Wind,Netherlands,Cancelled,6,Stopped,25,5.411,Netherlands
+Wind,Netherlands,Construction,2,Pipeline,1,0.175,Netherlands
+Wind,Netherlands,Operating,1,Operating,185,12.022,Netherlands
+Wind,Netherlands,Pre-construction,3,Pipeline,13,18.24,Netherlands
+Wind,Netherlands,Retired,7,Stopped,27,0.413,Netherlands
+Wind,New Caledonia,Operating,1,Operating,2,0.032,Other
+Wind,New Zealand,Announced,4,Pipeline,25,11.811,Other
+Wind,New Zealand,Cancelled,6,Stopped,12,4.964,Other
+Wind,New Zealand,Construction,2,Pipeline,2,0.23,Other
+Wind,New Zealand,Operating,1,Operating,17,1.233,Other
+Wind,New Zealand,Pre-construction,3,Pipeline,14,1.671,Other
+Wind,New Zealand,Shelved,5,Stopped,1,0.08,Other
+Wind,Nicaragua,Cancelled,6,Stopped,1,0.04,Other
+Wind,Nicaragua,Operating,1,Operating,5,0.189,Other
+Wind,Nicaragua,Pre-construction,3,Pipeline,1,0.055,Other
+Wind,Niger,Announced,4,Pipeline,1,0.25,Other
+Wind,Nigeria,Announced,4,Pipeline,2,0.045,Other
+Wind,Nigeria,Cancelled,6,Stopped,1,0.03,Other
+Wind,Nigeria,Operating,1,Operating,1,0.01,Other
+Wind,Nigeria,Pre-construction,3,Pipeline,1,0.175,Other
+Wind,North Macedonia,Cancelled,6,Stopped,1,0.1,Other
+Wind,North Macedonia,Construction,2,Pipeline,3,0.473,Other
+Wind,North Macedonia,Operating,1,Operating,2,0.073,Other
+Wind,North Macedonia,Pre-construction,3,Pipeline,1,0.014,Other
+Wind,North Macedonia,Shelved,5,Stopped,8,0.588,Other
+Wind,Norway,Announced,4,Pipeline,23,15.625,Other
+Wind,Norway,Cancelled,6,Stopped,160,28.193,Other
+Wind,Norway,Construction,2,Pipeline,1,0.3,Other
+Wind,Norway,Operating,1,Operating,68,5.803,Other
+Wind,Norway,Pre-construction,3,Pipeline,30,9.833,Other
+Wind,Norway,Retired,7,Stopped,3,0.224,Other
+Wind,Norway,Shelved,5,Stopped,6,2.212,Other
+Wind,Oman,Announced,4,Pipeline,2,10.2,Other
+Wind,Oman,Construction,2,Pipeline,3,0.85,Other
+Wind,Oman,Operating,1,Operating,1,0.05,Other
+Wind,Oman,Pre-construction,3,Pipeline,17,22.472,Other
+Wind,Pakistan,Announced,4,Pipeline,4,0.2,Other
+Wind,Pakistan,Cancelled,6,Stopped,14,1.446,Other
+Wind,Pakistan,Operating,1,Operating,36,1.941,Other
+Wind,Pakistan,Pre-construction,3,Pipeline,1,0.5,Other
+Wind,Pakistan,Shelved,5,Stopped,3,0.314,Other
+Wind,Panama,Announced,4,Pipeline,3,0.368,Other
+Wind,Panama,Cancelled,6,Stopped,6,0.766,Other
+Wind,Panama,Construction,2,Pipeline,2,0.044,Other
+Wind,Panama,Operating,1,Operating,6,0.337,Other
+Wind,Panama,Pre-construction,3,Pipeline,3,0.174,Other
+Wind,Peru,Announced,4,Pipeline,46,9.98,Other
+Wind,Peru,Cancelled,6,Stopped,5,0.441,Other
+Wind,Peru,Operating,1,Operating,13,1.448,Other
+Wind,Peru,Pre-construction,3,Pipeline,3,0.751,Other
+Wind,Peru,Shelved,5,Stopped,1,0.112,Other
+Wind,Philippines,Announced,4,Pipeline,80,31.742,Other
+Wind,Philippines,Cancelled,6,Stopped,37,5.853,Other
+Wind,Philippines,Construction,2,Pipeline,4,0.304,Other
+Wind,Philippines,Operating,1,Operating,10,0.592,Other
+Wind,Philippines,Pre-construction,3,Pipeline,231,75.156,Other
+Wind,Philippines,Shelved,5,Stopped,12,4.293,Other
+Wind,Poland,Announced,4,Pipeline,10,8.703,Other
+Wind,Poland,Cancelled,6,Stopped,22,5.697,Other
+Wind,Poland,Construction,2,Pipeline,8,1.513,Other
+Wind,Poland,Operating,1,Operating,260,8.963,Other
+Wind,Poland,Pre-construction,3,Pipeline,17,10.533,Other
+Wind,Poland,Shelved,5,Stopped,9,1.351,Other
+Wind,Portugal,Announced,4,Pipeline,1,0.99,Other
+Wind,Portugal,Cancelled,6,Stopped,2,0.173,Other
+Wind,Portugal,Construction,2,Pipeline,3,0.325,Other
+Wind,Portugal,Operating,1,Operating,204,5.071,Other
+Wind,Portugal,Pre-construction,3,Pipeline,7,5.759,Other
+Wind,Portugal,Retired,7,Stopped,11,0.349,Other
+Wind,Portugal,Shelved,5,Stopped,3,0.055,Other
+Wind,Puerto Rico,Cancelled,6,Stopped,1,0.044,Other
+Wind,Puerto Rico,Operating,1,Operating,2,0.127,Other
+Wind,Romania,Announced,4,Pipeline,1,0.528,Other
+Wind,Romania,Cancelled,6,Stopped,11,0.758,Other
+Wind,Romania,Construction,2,Pipeline,4,0.7,Other
+Wind,Romania,Operating,1,Operating,77,5.484,Other
+Wind,Romania,Pre-construction,3,Pipeline,9,2.043,Other
+Wind,Romania,Retired,7,Stopped,1,0.027,Other
+Wind,Romania,Shelved,5,Stopped,7,2.543,Other
+Wind,Russia,Announced,4,Pipeline,19,1.889,Other
+Wind,Russia,Cancelled,6,Stopped,13,0.884,Other
+Wind,Russia,Construction,2,Pipeline,1,0.1,Other
+Wind,Russia,Operating,1,Operating,33,2.605,Other
+Wind,Russia,Pre-construction,3,Pipeline,4,0.274,Other
+Wind,Russia,Shelved,5,Stopped,3,0.425,Other
+Wind,Réunion,Announced,4,Pipeline,1,0.2,Other
+Wind,Réunion,Operating,1,Operating,1,0.02,Other
+Wind,Réunion,Retired,7,Stopped,1,0.01,Other
+Wind,Saint Lucia,Cancelled,6,Stopped,1,0.012,Other
+Wind,Saudi Arabia,Cancelled,6,Stopped,1,0.5,Other
+Wind,Saudi Arabia,Construction,2,Pipeline,1,1.67,Other
+Wind,Saudi Arabia,Operating,1,Operating,1,0.4,Other
+Wind,Saudi Arabia,Pre-construction,3,Pipeline,8,8.5,Other
+Wind,Senegal,Cancelled,6,Stopped,2,0.05,Other
+Wind,Senegal,Operating,1,Operating,4,0.208,Other
+Wind,Senegal,Pre-construction,3,Pipeline,1,0.1,Other
+Wind,Serbia,Announced,4,Pipeline,12,4.154,Other
+Wind,Serbia,Cancelled,6,Stopped,24,2.084,Other
+Wind,Serbia,Construction,2,Pipeline,1,0.066,Other
+Wind,Serbia,Operating,1,Operating,8,0.604,Other
+Wind,Serbia,Pre-construction,3,Pipeline,20,2.633,Other
+Wind,Serbia,Shelved,5,Stopped,6,1.385,Other
+Wind,Sierra Leone,Announced,4,Pipeline,1,0.267,Other
+Wind,Singapore,Shelved,5,Stopped,1,0.05,Other
+Wind,Slovakia,Announced,4,Pipeline,2,0.083,Other
+Wind,Slovakia,Cancelled,6,Stopped,2,0.124,Other
+Wind,Slovakia,Pre-construction,3,Pipeline,2,0.028,Other
+Wind,Slovakia,Shelved,5,Stopped,5,0.118,Other
+Wind,Slovenia,Announced,4,Pipeline,2,0.11,Other
+Wind,Slovenia,Cancelled,6,Stopped,6,0.345,Other
+Wind,Slovenia,Pre-construction,3,Pipeline,7,0.354,Other
+Wind,South Africa,Announced,4,Pipeline,6,1.23,Other
+Wind,South Africa,Construction,2,Pipeline,16,2.002,Other
+Wind,South Africa,Operating,1,Operating,42,4.263,Other
+Wind,South Africa,Pre-construction,3,Pipeline,16,3.361,Other
+Wind,South Africa,Shelved,5,Stopped,6,0.57,Other
+Wind,South Korea,Announced,4,Pipeline,18,10.999,Other
+Wind,South Korea,Cancelled,6,Stopped,20,4.56,Other
+Wind,South Korea,Construction,2,Pipeline,15,1.799,Other
+Wind,South Korea,Operating,1,Operating,47,1.649,Other
+Wind,South Korea,Pre-construction,3,Pipeline,143,36.694,Other
+Wind,South Korea,Shelved,5,Stopped,60,33.393,Other
+Wind,Spain,Announced,4,Pipeline,30,8.1,Other
+Wind,Spain,Cancelled,6,Stopped,178,7.954,Other
+Wind,Spain,Construction,2,Pipeline,35,1.405,Other
+Wind,Spain,Operating,1,Operating,1012,31.007,Other
+Wind,Spain,Pre-construction,3,Pipeline,663,46.966,Other
+Wind,Spain,Retired,7,Stopped,8,0.176,Other
+Wind,Spain,Shelved,5,Stopped,245,13.677,Other
+Wind,Sri Lanka,Announced,4,Pipeline,5,0.45,Other
+Wind,Sri Lanka,Cancelled,6,Stopped,2,0.484,Other
+Wind,Sri Lanka,Operating,1,Operating,13,0.225,Other
+Wind,Sri Lanka,Pre-construction,3,Pipeline,1,0.21,Other
+Wind,Sri Lanka,Shelved,5,Stopped,1,0.3,Other
+Wind,Sudan,Cancelled,6,Stopped,1,0.02,Other
+Wind,Sudan,Pre-construction,3,Pipeline,2,0.2,Other
+Wind,Sudan,Shelved,5,Stopped,2,0.1,Other
+Wind,Sweden,Announced,4,Pipeline,9,16.419,Other
+Wind,Sweden,Cancelled,6,Stopped,92,43.997,Other
+Wind,Sweden,Construction,2,Pipeline,5,1.117,Other
+Wind,Sweden,Operating,1,Operating,280,16.574,Other
+Wind,Sweden,Pre-construction,3,Pipeline,74,68.062,Other
+Wind,Sweden,Retired,7,Stopped,4,0.042,Other
+Wind,Sweden,Shelved,5,Stopped,13,19.317,Other
+Wind,Switzerland,Operating,1,Operating,4,0.055,Other
+Wind,Switzerland,Pre-construction,3,Pipeline,9,0.255,Other
+Wind,Switzerland,Shelved,5,Stopped,2,0.059,Other
+Wind,Syria,Announced,4,Pipeline,1,0.2,Other
+Wind,Syria,Cancelled,6,Stopped,4,0.2,Other
+Wind,Syria,Shelved,5,Stopped,2,0.11,Other
+Wind,Taiwan,Announced,4,Pipeline,12,10.2,Other
+Wind,Taiwan,Cancelled,6,Stopped,40,35.041,Other
+Wind,Taiwan,Construction,2,Pipeline,4,1.726,Other
+Wind,Taiwan,Operating,1,Operating,45,4.396,Other
+Wind,Taiwan,Pre-construction,3,Pipeline,18,10.539,Other
+Wind,Taiwan,Shelved,5,Stopped,7,3.4,Other
+Wind,Tanzania,Announced,4,Pipeline,16,1.45,Other
+Wind,Tanzania,Cancelled,6,Stopped,1,0.05,Other
+Wind,Tanzania,Pre-construction,3,Pipeline,4,0.62,Other
+Wind,Tanzania,Shelved,5,Stopped,2,0.2,Other
+Wind,Thailand,Announced,4,Pipeline,4,0.286,Other
+Wind,Thailand,Cancelled,6,Stopped,4,0.22,Other
+Wind,Thailand,Operating,1,Operating,29,2.137,Other
+Wind,Thailand,Shelved,5,Stopped,5,0.435,Other
+Wind,The Gambia,Pre-construction,3,Pipeline,2,0.55,Other
+Wind,Timor-Leste,Announced,4,Pipeline,1,0.05,Other
+Wind,Togo,Cancelled,6,Stopped,1,0.024,Other
+Wind,Tunisia,Announced,4,Pipeline,7,0.525,Other
+Wind,Tunisia,Cancelled,6,Stopped,2,0.09,Other
+Wind,Tunisia,Operating,1,Operating,6,0.253,Other
+Wind,Tunisia,Pre-construction,3,Pipeline,2,0.097,Other
+Wind,Tunisia,Shelved,5,Stopped,4,0.12,Other
+Wind,Türkiye,Announced,4,Pipeline,1,0.01,Other
+Wind,Türkiye,Cancelled,6,Stopped,34,1.591,Other
+Wind,Türkiye,Construction,2,Pipeline,1,0.02,Other
+Wind,Türkiye,Operating,1,Operating,359,13.784,Other
+Wind,Türkiye,Pre-construction,3,Pipeline,28,2.032,Other
+Wind,Türkiye,Shelved,5,Stopped,13,0.528,Other
+Wind,Uganda,Announced,4,Pipeline,2,0.13,Other
+Wind,Uganda,Cancelled,6,Stopped,2,0.04,Other
+Wind,Ukraine,Announced,4,Pipeline,6,0.517,Other
+Wind,Ukraine,Cancelled,6,Stopped,20,4.101,Other
+Wind,Ukraine,Operating,1,Operating,17,0.56,Other
+Wind,Ukraine,Pre-construction,3,Pipeline,3,1.181,Other
+Wind,Ukraine,Retired,7,Stopped,18,1.288,Other
+Wind,Ukraine,Shelved,5,Stopped,6,1.932,Other
+Wind,United Arab Emirates,Operating,1,Operating,3,0.099,Other
+Wind,United Arab Emirates,Pre-construction,3,Pipeline,1,0.14,Other
+Wind,United Arab Emirates,Shelved,5,Stopped,1,0.028,Other
+Wind,United Kingdom,Announced,4,Pipeline,7,7.096,Other
+Wind,United Kingdom,Cancelled,6,Stopped,438,46.575,Other
+Wind,United Kingdom,Construction,2,Pipeline,34,8.441,Other
+Wind,United Kingdom,Operating,1,Operating,423,28.965,Other
+Wind,United Kingdom,Pre-construction,3,Pipeline,300,72.899,Other
+Wind,United Kingdom,Retired,7,Stopped,2,0.024,Other
+Wind,United Kingdom,Shelved,5,Stopped,168,13.186,Other
+Wind,United States,Announced,4,Pipeline,47,18.052,Other
+Wind,United States,Cancelled,6,Stopped,234,41.391,Other
+Wind,United States,Construction,2,Pipeline,31,17.041,Other
+Wind,United States,Operating,1,Operating,1202,157.594,Other
+Wind,United States,Pre-construction,3,Pipeline,107,54.348,Other
+Wind,United States,Retired,7,Stopped,162,14.214,Other
+Wind,United States,Shelved,5,Stopped,31,13.123,Other
+Wind,Uruguay,Operating,1,Operating,34,1.526,Other
+Wind,Uruguay,Pre-construction,3,Pipeline,2,1.335,Other
+Wind,Uzbekistan,Announced,4,Pipeline,18,11.852,Other
+Wind,Uzbekistan,Cancelled,6,Stopped,5,3.1,Other
+Wind,Uzbekistan,Construction,2,Pipeline,1,0.02,Other
+Wind,Uzbekistan,Operating,1,Operating,4,1.6,Other
+Wind,Uzbekistan,Pre-construction,3,Pipeline,3,1.5,Other
+Wind,Venezuela,Cancelled,6,Stopped,2,0.079,Other
+Wind,Venezuela,Retired,7,Stopped,2,0.088,Other
+Wind,Vietnam,Announced,4,Pipeline,201,35.752,Other
+Wind,Vietnam,Cancelled,6,Stopped,53,41.992,Other
+Wind,Vietnam,Construction,2,Pipeline,21,1.267,Other
+Wind,Vietnam,Operating,1,Operating,116,7.081,Other
+Wind,Vietnam,Pre-construction,3,Pipeline,37,3.877,Other
+Wind,Vietnam,Shelved,5,Stopped,53,41.164,Other
+Wind,Western Sahara,Construction,2,Pipeline,2,0.44,Other
+Wind,Western Sahara,Operating,1,Operating,5,0.813,Other
+Wind,Western Sahara,Pre-construction,3,Pipeline,2,10.1,Other
+Wind,Western Sahara,Shelved,5,Stopped,3,1.0,Other
+Wind,Yemen,Cancelled,6,Stopped,3,0.137,Other
+Wind,Zambia,Announced,4,Pipeline,6,0.828,Other
+Wind,Zambia,Cancelled,6,Stopped,1,0.1,Other
+Wind,Zambia,Pre-construction,3,Pipeline,1,0.2,Other
+Wind,Zambia,Shelved,5,Stopped,2,0.3,Other
+Wind,Zimbabwe,Announced,4,Pipeline,1,0.2,Other
+Wind,Zimbabwe,Pre-construction,3,Pipeline,1,0.1,Other
+Wind,Åland Islands,Announced,4,Pipeline,2,5.0,Other
+Wind,Åland Islands,Operating,1,Operating,2,0.054,Other
+Wind,Åland Islands,Pre-construction,3,Pipeline,5,11.66,Other
+Wind,Åland Islands,Shelved,5,Stopped,1,0.02,Other

@@ -1,0 +1,141 @@
+ISO3,Country,Income group,Region,Renewables policy score 2023,Renewables policy score 2010,Efficiency policy score 2023,Policy zone,Yield kWh per kWp per year,Is NL
+AFG,Afghanistan,Low income,South Asia,12.1,3.1,19.5,Weak,1831,Other
+ALB,Albania,Upper middle income,Europe and Central Asia,51.0,15.1,46.0,Intermediate,1476,Other
+DZA,Algeria,Lower middle income,Middle East and North Africa,19.3,8.7,58.4,Weak,1795,Other
+AGO,Angola,Lower middle income,Sub-Saharan Africa,28.3,7.5,10.8,Weak,1700,Other
+ARG,Argentina,Upper middle income,Latin America and Caribbean,49.6,19.2,38.2,Intermediate,1679,Other
+ARM,Armenia,Upper middle income,Europe and Central Asia,36.3,10.9,48.7,Intermediate,1499,Other
+AUS,Australia,High income,OECD high income,68.0,41.3,70.0,Advanced,1718,Other
+AUT,Austria,High income,OECD high income,82.4,49.6,80.9,Advanced,1189,Other
+AZE,Azerbaijan,Upper middle income,Europe and Central Asia,11.3,2.5,19.5,Weak,1393,Other
+BHR,Bahrain,High income,Middle East and North Africa,16.0,0.0,36.2,Weak,1777,Other
+BGD,Bangladesh,Lower middle income,South Asia,26.8,6.1,57.3,Weak,1416,Other
+BLR,Belarus,Upper middle income,Europe and Central Asia,22.5,6.8,50.7,Weak,1076,Other
+BEL,Belgium,High income,OECD high income,80.6,48.9,84.5,Advanced,1064,Other
+BEN,Benin,Lower middle income,Sub-Saharan Africa,15.3,4.4,18.3,Weak,1532,Other
+BOL,Bolivia,Lower middle income,Latin America and Caribbean,22.4,5.6,23.9,Weak,1804,Other
+BIH,Bosnia and Herzegovina,Upper middle income,Europe and Central Asia,35.8,0.0,56.4,Intermediate,1303,Other
+BRA,Brazil,Upper middle income,Latin America and Caribbean,65.1,28.8,71.9,Intermediate,1608,Other
+BGR,Bulgaria,Upper middle income,Europe and Central Asia,65.1,33.6,61.4,Intermediate,1352,Other
+BFA,Burkina Faso,Low income,Sub-Saharan Africa,25.8,0.0,22.9,Weak,1668,Other
+BDI,Burundi,Low income,Sub-Saharan Africa,10.5,1.4,2.0,Weak,1523,Other
+KHM,Cambodia,Lower middle income,East Asia and Pacific,16.5,4.2,47.2,Weak,1506,Other
+CMR,Cameroon,Lower middle income,Sub-Saharan Africa,13.9,2.7,16.3,Weak,1561,Other
+CAN,Canada,High income,OECD high income,66.9,34.7,81.8,Intermediate,1393,Other
+CAF,Central African Republic,Low income,Sub-Saharan Africa,8.3,3.3,10.4,Weak,1630,Other
+TCD,Chad,Low income,Sub-Saharan Africa,32.1,0.0,39.9,Weak,1766,Other
+CHL,Chile,High income,OECD high income,67.1,10.6,61.4,Advanced,1958,Other
+CHN,China,Upper middle income,East Asia and Pacific,58.4,20.8,68.7,Intermediate,1417,Other
+COL,Colombia,Upper middle income,Latin America and Caribbean,48.9,16.7,47.8,Intermediate,1478,Other
+COD,Congo Dem. Rep.,Low income,Sub-Saharan Africa,16.4,1.7,14.0,Weak,1553,Other
+COG,Congo Rep.,Lower middle income,Sub-Saharan Africa,3.1,0.8,2.2,Weak,1375,Other
+CRI,Costa Rica,Upper middle income,Latin America and Caribbean,52.2,19.5,59.2,Intermediate,1494,Other
+HRV,Croatia,High income,Europe and Central Asia,59.2,20.0,66.4,Intermediate,1325,Other
+CZE,Czech Republic,High income,OECD high income,77.7,45.5,76.8,Advanced,1113,Other
+CIV,Côte d'Ivoire,Lower middle income,Sub-Saharan Africa,28.4,0.0,56.7,Weak,1460,Other
+DNK,Denmark,High income,OECD high income,89.5,44.5,83.8,Advanced,1038,Other
+DOM,Dominican Republic,Upper middle income,Latin America and Caribbean,31.2,15.5,30.5,Weak,1668,Other
+ECU,Ecuador,Upper middle income,Latin America and Caribbean,40.9,3.3,61.4,Intermediate,1242,Other
+EGY,Egypt,Lower middle income,Middle East and North Africa,44.2,9.5,39.6,Intermediate,1915,Other
+SLV,El Salvador,Lower middle income,Latin America and Caribbean,27.4,4.8,38.3,Weak,1762,Other
+ERI,Eritrea,Low income,Sub-Saharan Africa,7.4,3.5,3.9,Weak,1787,Other
+ETH,Ethiopia,Low income,Sub-Saharan Africa,33.1,0.0,29.2,Weak,1714,Other
+FIN,Finland,High income,OECD high income,81.0,25.0,73.9,Advanced,,Other
+FRA,France,High income,OECD high income,88.1,33.3,70.6,Advanced,1236,Other
+GEO,Georgia,Upper middle income,Europe and Central Asia,47.3,5.0,23.3,Intermediate,1354,Other
+DEU,Germany,High income,OECD high income,85.9,51.8,88.3,Advanced,1081,Other
+GHA,Ghana,Lower middle income,Sub-Saharan Africa,31.0,10.6,46.3,Weak,1467,Other
+GRC,Greece,High income,OECD high income,76.7,22.8,60.8,Advanced,1512,Other
+GTM,Guatemala,Upper middle income,Latin America and Caribbean,22.5,8.5,14.8,Weak,1601,Other
+GIN,Guinea,Low income,Sub-Saharan Africa,9.6,3.6,27.0,Weak,1620,Other
+HTI,Haiti,Low income,Latin America and Caribbean,5.6,0.0,7.7,Weak,1707,Other
+HND,Honduras,Lower middle income,Latin America and Caribbean,22.8,8.1,15.1,Weak,1556,Other
+HUN,Hungary,High income,OECD high income,72.3,43.0,86.1,Advanced,1256,Other
+IND,India,Lower middle income,South Asia,67.8,24.3,80.7,Advanced,1578,Other
+IDN,Indonesia,Upper middle income,East Asia and Pacific,46.7,10.5,49.9,Intermediate,1375,Other
+IRN,Iran,Upper middle income,Middle East and North Africa,38.3,22.9,72.4,Intermediate,1794,Other
+IRL,Ireland,High income,OECD high income,84.6,43.0,78.3,Advanced,917,Other
+ISR,Israel,High income,OECD high income,35.9,15.1,59.6,Intermediate,1853,Other
+ITA,Italy,High income,OECD high income,84.1,24.0,85.1,Advanced,1458,Other
+JAM,Jamaica,Upper middle income,Latin America and Caribbean,32.9,15.3,49.2,Weak,1601,Other
+JPN,Japan,High income,OECD high income,63.5,19.4,85.6,Intermediate,1258,Other
+JOR,Jordan,Upper middle income,Middle East and North Africa,37.8,7.8,71.1,Intermediate,1940,Other
+KAZ,Kazakhstan,Upper middle income,Europe and Central Asia,24.9,7.4,32.7,Weak,1345,Other
+KEN,Kenya,Lower middle income,Sub-Saharan Africa,42.9,1.4,73.9,Intermediate,1644,Other
+KOR,Korea Rep.,High income,OECD high income,61.2,18.9,95.9,Intermediate,1393,Other
+XKO,Kosovo,Upper middle income,Europe and Central Asia,36.2,1.4,50.1,Intermediate,1349,Other
+KWT,Kuwait,High income,Middle East and North Africa,11.8,1.7,34.3,Weak,1758,Other
+KGZ,Kyrgyz Republic,Lower middle income,Europe and Central Asia,17.1,4.2,18.1,Weak,1502,Other
+LAO,Lao PDR,Lower middle income,East Asia and Pacific,23.9,1.5,15.4,Weak,1413,Other
+LBN,Lebanon,Upper middle income,Middle East and North Africa,33.4,4.4,34.6,Weak,1763,Other
+LBR,Liberia,Low income,Sub-Saharan Africa,14.5,0.0,4.8,Weak,1417,Other
+MDG,Madagascar,Low income,Sub-Saharan Africa,9.5,0.7,5.3,Weak,1737,Other
+MWI,Malawi,Low income,Sub-Saharan Africa,38.0,4.0,24.1,Intermediate,1679,Other
+MYS,Malaysia,Upper middle income,East Asia and Pacific,28.0,8.7,65.9,Weak,1365,Other
+MDV,Maldives,Upper middle income,South Asia,18.2,1.4,14.8,Weak,1621,Other
+MLI,Mali,Low income,Sub-Saharan Africa,24.7,3.1,33.0,Weak,1707,Other
+MRT,Mauritania,Lower middle income,Sub-Saharan Africa,14.4,4.2,14.7,Weak,1733,Other
+MEX,Mexico,Upper middle income,Latin America and Caribbean,75.0,14.4,61.7,Advanced,1797,Other
+MDA,Moldova,Lower middle income,Europe and Central Asia,24.7,1.7,57.2,Weak,1259,Other
+MNG,Mongolia,Lower middle income,East Asia and Pacific,9.8,2.5,32.9,Weak,1736,Other
+MNE,Montenegro,Upper middle income,Europe and Central Asia,42.8,13.2,55.2,Intermediate,1393,Other
+MAR,Morocco,Lower middle income,Middle East and North Africa,41.2,19.0,54.4,Intermediate,1827,Other
+MOZ,Mozambique,Low income,Sub-Saharan Africa,33.5,6.8,8.7,Weak,1619,Other
+MMR,Myanmar,Lower middle income,East Asia and Pacific,15.0,1.0,24.1,Weak,1512,Other
+NPL,Nepal,Lower middle income,South Asia,20.3,9.5,33.1,Weak,1459,Other
+NLD,Netherlands,High income,OECD high income,82.6,29.2,78.9,Advanced,1046,Netherlands
+NZL,New Zealand,High income,OECD high income,59.2,39.5,63.6,Intermediate,1342,Other
+NIC,Nicaragua,Lower middle income,Latin America and Caribbean,35.9,14.5,34.7,Intermediate,1500,Other
+NER,Niger,Low income,Sub-Saharan Africa,16.4,1.7,35.0,Weak,1766,Other
+NGA,Nigeria,Lower middle income,Sub-Saharan Africa,32.4,4.3,37.0,Weak,1569,Other
+MKD,North Macedonia,Upper middle income,Europe and Central Asia,39.4,0.8,51.2,Intermediate,1417,Other
+NOR,Norway,High income,OECD high income,69.5,33.7,77.1,Advanced,1008,Other
+OMN,Oman,High income,Middle East and North Africa,35.4,2.0,22.3,Intermediate,1886,Other
+PAK,Pakistan,Lower middle income,South Asia,23.0,5.5,47.6,Weak,1720,Other
+PAN,Panama,High income,Latin America and Caribbean,29.3,8.7,57.3,Weak,1447,Other
+PNG,Papua New Guinea,Lower middle income,East Asia and Pacific,24.6,3.1,25.5,Weak,1348,Other
+PRY,Paraguay,Upper middle income,Latin America and Caribbean,30.8,13.2,25.1,Weak,1563,Other
+PER,Peru,Upper middle income,Latin America and Caribbean,26.1,11.3,23.8,Weak,1789,Other
+PHL,Philippines,Lower middle income,East Asia and Pacific,39.3,20.7,70.4,Intermediate,1435,Other
+POL,Poland,High income,OECD high income,62.9,25.5,46.2,Intermediate,1089,Other
+PRT,Portugal,High income,OECD high income,79.3,53.2,79.6,Advanced,1575,Other
+QAT,Qatar,High income,Middle East and North Africa,24.3,1.1,59.2,Weak,1795,Other
+ROU,Romania,High income,Europe and Central Asia,65.8,45.7,77.8,Intermediate,1286,Other
+RUS,Russian Federation,Upper middle income,Europe and Central Asia,29.6,18.9,46.9,Weak,1225,Other
+RWA,Rwanda,Low income,Sub-Saharan Africa,47.1,3.3,53.5,Intermediate,1497,Other
+SAU,Saudi Arabia,High income,Middle East and North Africa,23.2,0.0,69.8,Weak,1883,Other
+SEN,Senegal,Lower middle income,Sub-Saharan Africa,27.6,2.9,61.5,Weak,1673,Other
+SRB,Serbia,Upper middle income,Europe and Central Asia,50.7,5.9,60.1,Intermediate,1285,Other
+SLE,Sierra Leone,Low income,Sub-Saharan Africa,13.6,0.0,19.7,Weak,1491,Other
+SGP,Singapore,High income,East Asia and Pacific,45.0,10.5,80.8,Intermediate,1296,Other
+SVK,Slovak Republic,High income,OECD high income,73.6,59.5,82.9,Advanced,1192,Other
+SLB,Solomon Islands,Lower middle income,East Asia and Pacific,12.0,3.9,17.6,Weak,1347,Other
+SOM,Somalia,Low income,Sub-Saharan Africa,3.8,0.0,5.3,Weak,1738,Other
+ZAF,South Africa,Upper middle income,Sub-Saharan Africa,54.0,24.1,66.1,Intermediate,1826,Other
+SSD,South Sudan,Low income,Sub-Saharan Africa,3.3,0.0,5.2,Weak,1627,Other
+ESP,Spain,High income,OECD high income,83.3,25.0,79.9,Advanced,1611,Other
+LKA,Sri Lanka,Lower middle income,South Asia,41.1,16.9,60.9,Intermediate,1537,Other
+SDN,Sudan,Low income,Sub-Saharan Africa,10.9,0.8,24.6,Weak,1804,Other
+SWE,Sweden,High income,OECD high income,83.2,30.4,75.1,Advanced,1036,Other
+CHE,Switzerland,High income,OECD high income,76.3,17.4,76.8,Advanced,1228,Other
+TJK,Tajikistan,Low income,Europe and Central Asia,16.5,8.7,32.1,Weak,1584,Other
+TZA,Tanzania,Lower middle income,Sub-Saharan Africa,22.5,3.7,9.7,Weak,1645,Other
+THA,Thailand,Upper middle income,East Asia and Pacific,49.6,18.5,69.5,Intermediate,1484,Other
+TGO,Togo,Low income,Sub-Saharan Africa,30.6,1.6,30.1,Weak,1505,Other
+TUN,Tunisia,Lower middle income,Middle East and North Africa,43.6,24.4,62.4,Intermediate,1732,Other
+TUR,Turkey,Upper middle income,Europe and Central Asia,54.9,7.1,50.4,Intermediate,1578,Other
+TKM,Turkmenistan,Upper middle income,Europe and Central Asia,3.1,0.6,13.8,Weak,1594,Other
+UGA,Uganda,Low income,Sub-Saharan Africa,27.1,17.7,21.3,Weak,1628,Other
+UKR,Ukraine,Lower middle income,Europe and Central Asia,52.3,9.3,42.7,Intermediate,1203,Other
+ARE,United Arab Emirates,High income,Middle East and North Africa,53.9,1.7,70.7,Intermediate,1827,Other
+GBR,United Kingdom,High income,OECD high income,78.6,26.2,83.4,Advanced,954,Other
+USA,United States,High income,OECD high income,76.7,57.1,81.6,Advanced,1591,Other
+URY,Uruguay,High income,Latin America and Caribbean,53.8,24.9,61.8,Intermediate,1571,Other
+UZB,Uzbekistan,Lower middle income,Europe and Central Asia,16.2,4.5,51.6,Weak,1558,Other
+VUT,Vanuatu,Lower middle income,East Asia and Pacific,8.3,0.0,22.4,Weak,1289,Other
+VEN,Venezuela RB,Upper middle income,Latin America and Caribbean,10.6,0.0,18.6,Weak,1589,Other
+VNM,Vietnam,Lower middle income,East Asia and Pacific,39.9,10.7,64.5,Intermediate,1297,Other
+PSE,West Bank and Gaza,Lower middle income,Middle East and North Africa,13.1,2.9,36.0,Weak,1801,Other
+YEM,Yemen Rep.,Low income,Middle East and North Africa,16.9,13.6,4.5,Weak,1903,Other
+ZMB,Zambia,Lower middle income,Sub-Saharan Africa,22.4,0.0,29.8,Weak,1762,Other
+ZWE,Zimbabwe,Lower middle income,Sub-Saharan Africa,32.8,6.3,24.1,Weak,1774,Other
