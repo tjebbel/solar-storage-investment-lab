@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-04 | [Solar earns 61 cents on the euro](posts/2026-12-04-first-findings.md) | [1 First findings](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/Firstfindings) |
 | 2026-12-03 | [Where the Dutch midday surplus goes](posts/2026-12-03-cross-border-flows.md) | [W17 Cross-border flows](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/cross) |
 | 2026-12-02 | [What 40 dashboards taught me about solar and storage](posts/2026-12-02-overview.md) | [Overview: 40 dashboards](https://public.tableau.com/app/profile/tjebbe.lodeizen) |
 <!-- post-app:end -->
