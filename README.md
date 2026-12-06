@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-06 | [The grid now costs Dutch households 11.3 cents per kWh](posts/2026-12-06-grid-costs.md) | [W10 Grid costs](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/grid) |
 | 2026-12-05 | [The duck gets deeper](posts/2026-12-05-duck-curve.md) | [16 Duck curve](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/duckcurve) |
 | 2026-12-04 | [Solar earns 61 cents on the euro](posts/2026-12-04-first-findings.md) | [1 First findings](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/Firstfindings) |
 | 2026-12-03 | [Where the Dutch midday surplus goes](posts/2026-12-03-cross-border-flows.md) | [W17 Cross-border flows](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/cross) |
