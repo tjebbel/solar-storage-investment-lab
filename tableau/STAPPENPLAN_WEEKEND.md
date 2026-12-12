@@ -3,9 +3,10 @@
 Vaste regels: bron verbinden via Verbinding bewerken naar `tableau/data_en/`; KPI-rij dupliceren van dashboard 18 en filteren op
 `Dashboard`; elke titel een ondertitel; geen "Next"-regel; legendatitels verbergen; selectie wissen voor publiceren.
 Kleuren: oranje `E39A2D` (Nederland, teruglevering), batterijblauw `4A5FC1`, magenta `C4457A`, teal `1F9E89`, warmgrijs `A8A29E`,
-lichtgrijs `D6D3D1`, middengrijs `78716C`, donkergrijs `44403C`.
+lichtgrijs `D6D3D1`, middengrijs `78716C`, donkergrijs `44403C`. 
 
 ## Dashboard 36 "After net metering" (tab `netmetering`, 1200 x 1600)
+
 Bronnen: `t101_household_profile`, `t90_feed_in_tariffs_2027`. KPI 36: `74%` · `80%` · `Eneco: 4.4 ct/kWh` · `2.9 ct/kWh`.
 Dashboardtitel: `After net metering: a solar household feeds in when power is worth least`
 Ondertitel: `Dutch standard household profile 2026 (NEDU E1A) and feed-in terms of 13 suppliers. Net metering ends on 1 January 2027.`
@@ -24,10 +25,10 @@ Ondertitel: `Dutch standard household profile 2026 (NEDU E1A) and feed-in terms 
    Titel: `After costs a household keeps 0.3 to 4.4 cents per kWh fed in`
    Ondertitel: `Feed-in payment minus feed-in cost, 13 suppliers, 24 November 2026. Line = median.`
    Controle: Eneco 4,40 · Vattenfall 4,27 · Mega 3,98 · PowerPeers 2,93 · Vandebron 0,25.
-Onderrand: `1. Profile = average household with solar (NEDU E1A, version 1.00); a single home differs. 2. Supplier terms change often;
-check the date. 3. Mega pays 25.2 and charges 21.2 ct/kWh: only the net amount compares. 4. Source: MFFBAS/NEDU profiles 2026; keuze.nl.`
+   Onderrand: `1. Profile = average household with solar (NEDU E1A, version 1.00); a single home differs. 2. Supplier terms change often; check the date. 3. Mega pays 25.2 and charges 21.2 ct/kWh: only the net amount compares. 4. Source: MFFBAS/NEDU profiles 2026; keuze.nl.`
 
 ## Dashboard 28 "Europe's future is in California and South Australia" (tab `worldduck`, 1200 x 1600)
+
 Bronnen: `t68_world_duck_profile`, `t69_world_duck_depth`. KPI 28: `1% of average` · `33% of average` · `55% of average` · `6.7% of hours`.
 Dashboardtitel: `Europe's future is in California and South Australia`
 Ondertitel: `Hourly power prices in seven markets, as an index of the yearly average. Sources: AEMO, CAISO, ERCOT, JEPX, Elexon, Energy-Charts.`
@@ -45,11 +46,12 @@ Ondertitel: `Hourly power prices in seven markets, as an index of the yearly ave
    Titel: `South Australia had negative prices in 30% of all hours`
    Ondertitel: `Share of hours with a price below zero, 2025.`
    Controle: South Australia 29,9 · California 11,1 · Netherlands 6,7 · Germany 6,6 · UK 2,7 · Texas 0,3 · Japan 0.
-Tekstvak: `California's grid batteries grew from 2 GW (2021) to 13 GW in four years (Ember). That is what flattened its evening peak.`
-Onderrand: `1. Index = price divided by the yearly average, so currencies compare. 2. South Australia uses market time (UTC+10).
-3. 2026 is a partial year and is left out of the bars.`
+   Tekstvak: `California's grid batteries grew from 2 GW (2021) to 13 GW in four years (Ember). That is what flattened its evening peak.`
+   Onderrand: `1. Index = price divided by the yearly average, so currencies compare. 2. South Australia uses market time (UTC+10).
+4. 2026 is a partial year and is left out of the bars.`
 
 ## Dashboard 23 "Energy poverty" (tab `energypoverty`, 1200 x 1600)
+
 Bronnen: `t88_energy_poverty`, `t97_energy_poverty_region`. KPI 23: `6.0%` · `Vaals: 14.2%` · `25 of 342` · `624 EUR/yr`.
 Dashboardtitel: `Energy poverty: who pays for the transition`
 Ondertitel: `Share of Dutch households with a low income and high energy cost or a poorly insulated home. Source: CBS and TNO, Monitor Energiearmoede.`
@@ -69,6 +71,6 @@ Ondertitel: `Share of Dutch households with a low income and high energy cost or
    Titel: `Groningen is highest at 8.2%, Utrecht lowest at 4.6%`
    Ondertitel: `Share of households per province, 2024. Line = national share (6.0%).`
    Controle: Groningen 8,2 · Fryslan 7,0 · Limburg 6,7 · Utrecht 4,6.
-Onderrand: `1. Definition: low income combined with high energy cost or low energy quality of the home (LIHE and/or LILEK).
-2. 2023 and 2024 are provisional. 3. The gap of 624 EUR is what a household in energy poverty is short per year (2025).
-4. Source: CBS, Monitor Energiearmoede 2019-2024 (table 3); CBS/TNO, 24 July 2026.`
+   Onderrand: `1. Definition: low income combined with high energy cost or low energy quality of the home (LIHE and/or LILEK).
+4. 2023 and 2024 are provisional. 3. The gap of 624 EUR is what a household in energy poverty is short per year (2025).
+5. Source: CBS, Monitor Energiearmoede 2019-2024 (table 3); CBS/TNO, 24 July 2026.`
