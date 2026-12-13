@@ -53,6 +53,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 | Date | Post | Dashboard |
 |---|---|---|
 | 2026-12-13 | [Europe's future is in California and South Australia](posts/2026-12-13-world-duck-curve.md) | [28 World duck curve](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/world) |
+| 2026-12-12 | [A simple model beats yesterday's price](posts/2026-12-12-forecast.md) | [W14 Forecast](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/forecast) |
 | 2026-12-11 | [Without perfect foresight, a battery earns about 80% of its ceiling](posts/2026-12-11-battery-without-perfect-foresight.md) | [29 Battery without perfect foresight](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/battery) |
 | 2026-12-10 | [Solar and storage hedge each other](posts/2026-12-10-solar-loses-batteries-gain.md) | [W5 Solar loses, batteries gain](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/solarbatt) |
 | 2026-12-09 | [No battery saturation yet](posts/2026-12-09-storage-saturation.md) | [18 Storage saturation](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/batterystorage) |
