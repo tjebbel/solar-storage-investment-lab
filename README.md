@@ -53,6 +53,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 | Date | Post | Dashboard |
 |---|---|---|
 | 2026-12-13 | [Europe's future is in California and South Australia](posts/2026-12-13-world-duck-curve.md) | [28 World duck curve](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/world) |
+| 2026-12-08 | [A grid connection is now the scarcest asset](posts/2026-12-08-grid-queues.md) | [W7 Grid queues](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/gridq) |
 | 2026-12-07 | [Dutch solar growth slowed from 13% to 5%](posts/2026-12-07-netherlands.md) | [8 Netherlands](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/NL) |
 | 2026-12-06 | [The grid now costs Dutch households 11.3 cents per kWh](posts/2026-12-06-grid-costs.md) | [W10 Grid costs](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/grid) |
 | 2026-12-05 | [The duck gets deeper](posts/2026-12-05-duck-curve.md) | [16 Duck curve](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/duckcurve) |
