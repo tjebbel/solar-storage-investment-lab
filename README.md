@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-15 | [The US builds solar and storage together](posts/2026-12-15-united-states.md) | [10 United States](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/usa) |
 | 2026-12-14 | [Batteries took over Australia's evening peak](posts/2026-12-14-australia.md) | [W1 Australia](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/australia) |
 | 2026-12-13 | [Europe's future is in California and South Australia](posts/2026-12-13-world-duck-curve.md) | [28 World duck curve](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/world) |
 | 2026-12-12 | [A simple model beats yesterday's price](posts/2026-12-12-forecast.md) | [W14 Forecast](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/forecast) |
