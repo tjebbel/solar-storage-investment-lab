@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-18 | [35% cheaper with every doubling](posts/2026-12-18-experience-curve.md) | [4 Experience curve](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/Experiencecurve) |
 | 2026-12-17 | [The profit in solar has moved to inverters and storage](posts/2026-12-17-profit-pool.md) | [W6 Profit pool](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/profitpool) |
 | 2026-12-16 | [China sets the price of a solar panel, and it is rising again](posts/2026-12-16-china.md) | [11 China](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/China) |
 | 2026-12-15 | [The US builds solar and storage together](posts/2026-12-15-united-states.md) | [10 United States](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/usa) |
