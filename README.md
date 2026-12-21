@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-21 | [Each point of solar share lowers solar's capture rate by 0.02](posts/2026-12-21-hirth-replication.md) | [19 Hirth replication](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/hirthcurve) |
 | 2026-12-20 | [Meeting the 2030 targets would cost solar a median 22 EUR/MWh](posts/2026-12-20-revenue-at-risk-2030.md) | [26 Revenue at risk 2030](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/lcoe) |
 | 2026-12-19 | [Whether solar pays depends on the cost you assume](posts/2026-12-19-solar-cost-per-country.md) | [W4 Solar cost per country](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/wlcoe) |
 | 2026-12-18 | [35% cheaper with every doubling](posts/2026-12-18-experience-curve.md) | [4 Experience curve](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/Experiencecurve) |
