@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-24 | [503,000 Dutch households live in energy poverty](posts/2026-12-24-energy-poverty.md) | [23 Energy poverty](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/epoverty) |
 | 2026-12-23 | [From 1 January, Dutch solar pays most when it is used at home](posts/2026-12-23-after-net-metering.md) | [36 After net metering](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/netmetering) |
 | 2026-12-22 | [A PPA is a bet on 2030](posts/2026-12-22-ppa-or-merchant.md) | [17 PPA or merchant](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/PPA) |
 | 2026-12-21 | [Each point of solar share lowers solar's capture rate by 0.02](posts/2026-12-21-hirth-replication.md) | [19 Hirth replication](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/hirthcurve) |
