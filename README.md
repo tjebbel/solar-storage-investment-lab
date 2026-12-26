@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-26 | [Dutch panels need storage more than most](posts/2026-12-26-solar-potential.md) | [W11 Solar potential](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/zsolar) |
 | 2026-12-25 | [Solar catches up with nuclear](posts/2026-12-25-nuclear.md) | [3 Nuclear](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/Nuclear) |
 | 2026-12-24 | [503,000 Dutch households live in energy poverty](posts/2026-12-24-energy-poverty.md) | [23 Energy poverty](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/epoverty) |
 | 2026-12-23 | [From 1 January, Dutch solar pays most when it is used at home](posts/2026-12-23-after-net-metering.md) | [36 After net metering](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/netmetering) |
