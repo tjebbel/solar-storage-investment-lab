@@ -141,6 +141,10 @@ The first workbook became slow with more than 40 dashboards, so new dashboards g
 | W14 | [Forecast](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/forecast): a simple model beats yesterday's price: 27 instead of 31 EUR/MWh error in the Netherlands | published |
 | W16 | [Raw materials and hydrogen](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/raw): silver 3.7 times its 2019 price; 3.7 GW of electrolysers run against 828 GW on paper | published |
 | W17 | [Cross-border flows](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/cross): the Netherlands exported a net 13.6 TWh in 2025, 3 GW at 13:00 | published |
+| W18 | Battery payback (tab `bpay`): a 2-hour battery pays back in 21 of 37 European zones at European system prices, the Netherlands in 5.8 years | data ready, see `tableau/BOUWGIDS_W18_W21.md` |
+| W19 | Home battery (tab `hbatt`): after net metering a 5 kWh battery saves about 290 EUR a year and pays back in 11 to 22 years | data ready |
+| W20 | Interconnection 2040 (tab `icon`): Europe needs 2.9 times its 2024 cross-border capacity; planned projects reach 2.5 times | data ready |
+| W21 | Electric cars (tab `evs`): 46% of new Dutch cars are battery electric, ninth of 57 countries; the fleet uses 2.7% of Dutch demand | data ready |
 
 Design scores for all 40 dashboards are logged in `docs/ontwerp_beoordeling.md`; open points per dashboard in `docs/VERBETERINGEN_18PLUS.md`.
 

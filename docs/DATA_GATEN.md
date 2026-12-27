@@ -133,3 +133,14 @@ Let op:
 | t129_rise_2023 | World Bank RISE (t116) + t125 | beleidsscore hernieuwbaar en efficiency 2023 en 2010, zone, opbrengst; Finland zonder Solargis | `eti.wereld_vertaal` |
 
 W15 (NGFS, t99) is vervallen: de licentie beperkt herverspreiding en Tableau Public maakt data downloadbaar.
+
+
+## L. Tabellen voor W18 tot en met W21 (27 december 2026)
+| Tabel | Bron | Inhoud | Script |
+|---|---|---|---|
+| t130_battery_payback | t55, t80, BNEF systeemprijzen | terugverdientijd 2-uursbatterij per zone 2025, drie kostenniveaus; exclusief netaansluiting, nettarieven en onbalansmarkt | `eti.wereld_extra` |
+| t131_home_battery_case, t132_home_battery_month | NEDU E1A 2026, Energy-Charts NL 2025, energiebelasting 2027 | thuisbatterij 2.5, 5 en 10 kWh, vast en dynamisch contract; standaardprofiel middelt veel huishoudens | `eti.wereld_extra` |
+| t133_import_potential, t134_import_capacity_mw, t135_nl_hour_2040 | Ember Europe Interconnection Data Tool (juli 2025, op basis van ENTSO-E TYNDP 2024) | importpotentieel (% van piekvraag), importcapaciteit per land, Nederlands uurprofiel 2024/2030/2040 | `eti.wereld_extra` |
+| t136_ev_share, t137_ev_country | Ember EV-verkoop en wagenpark, Ember jaardata 2025 | aandeel volledig elektrisch in nieuwverkoop, stroomvraag wagenpark als % van de vraag | `eti.wereld_extra` |
+
+Niet gebouwd: India (t117 dekt één handelsdag).

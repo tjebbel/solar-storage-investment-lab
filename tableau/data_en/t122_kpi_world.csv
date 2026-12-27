@@ -63,3 +63,19 @@ W17,1,Net export 2025,13.64,13.6 TWh,2019: net import 0.6 TWh,physical flows · 
 W17,2,Midday export,3.045,3.0 GW,average at 13:00 · 2019: -0.1 GW,2025 · all borders,neutral
 W17,3,Largest buyer,8.4,Germany,8.4 TWh net export,2025,neutral
 W17,4,Norway,2.46,2.5 TWh,still a net import,2025 · hydro,neutral
+W18,1,Zones where it pays back,21,21 of 37,world cost: 29 · China cost: 32,European cost · 2025 prices,good
+W18,2,Payback Netherlands,5.8,5.8 years,world cost: 3.4 years,European cost · 2-hour battery,neutral
+W18,3,Fastest payback,4.3,Hungary,4.3 years,European cost,neutral
+W18,4,Revenue needed,40661.0,40.7k EUR,per MW per year,European cost · 7% · 15 years,neutral
+W19,1,Saving 5 kWh battery,290.0,290 EUR a year,dynamic contract: 265 EUR,fixed contract · from 2027,neutral
+W19,2,Payback 5 kWh battery,16.8,17 years,range 11 to 22 years,975 EUR per kWh installed,bad
+W19,3,Extra from 10 kWh,0.6835,+1% stored,against 5 kWh,standard household profile,bad
+W19,4,Best case 2.5 kWh,7.0,7 years,650 EUR per kWh · fixed contract,smallest battery,good
+W20,1,Dutch import capacity,19.6,19.6 GW needed,2024: 7.7 GW · planned: 17.8 GW,2040 · Ember / ENTSO-E,neutral
+W20,2,Europe needs,2.9224,2.9x today,all planned projects: 2.5x,cross-border capacity 2040,bad
+W20,3,Dutch import potential,55.61,56%,today's grid: 22%,of peak demand · needs 2040,neutral
+W20,4,Midday export 2030,31.92,32%,2040: 1% · 2024: 13%,of Dutch demand · best estimate,neutral
+W21,1,Electric share Netherlands,46.18,46%,EU: 22% · world: 18%,new cars · last 12 months,good
+W21,2,Norway,97.92,98%,almost every new car,new cars · last 12 months,good
+W21,3,Power for Dutch electric cars,2.71,2.7% of demand,1.42 million cars · Denmark: 7.9%,fleet · Ember,neutral
+W21,4,Oil not burned,52.9961,53 bn USD,a year · world fleet,at 6-month Brent average,good

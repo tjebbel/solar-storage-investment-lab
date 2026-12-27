@@ -1,0 +1,60 @@
+Area,Area type,Latest month,Battery electric share of new cars % (12 months),EV fleet (vehicles),EV fleet electricity demand (GWh per year),Value of oil displaced (USD million per year),Demand 2025 TWh,EV demand % of electricity demand 2025,Is NL
+Albania,Country or economy,2026-10-01,12.4,19057,64.1,13.1,,,False
+Australia,Country or economy,2026-10-01,18.33,733028,2541.1,584.1,285.922,0.89,False
+Austria,Country or economy,2026-09-01,24.98,451215,1359.3,234.8,77.349,1.76,False
+Belgium,Country or economy,2026-09-01,39.11,898246,2459.4,464.3,85.48,2.88,False
+Brazil,Country or economy,2026-07-01,5.65,605716,1324.2,247.7,775.261,0.17,False
+Bulgaria,Country or economy,2026-09-01,,34561,103.8,18.2,36.752,0.28,False
+Chile,Country or economy,2026-09-01,3.27,34523,90.5,18.5,88.5,0.1,False
+China,Country or economy,2026-10-01,39.1,52901518,130088,31447.6,10486.3,1.24,False
+Colombia,Country or economy,2026-10-01,14.9,94095,337.9,73.3,90.726,0.37,False
+Croatia,Country or economy,2026-09-01,4.16,25112,59.5,11.1,20.044,0.3,False
+Cyprus,Country or economy,2026-09-01,10.62,10068,25.6,4.4,5.774,0.44,False
+Czechia,Country or economy,2026-10-01,7.22,126974,291.5,52.2,68.096,0.43,False
+Denmark,Country or economy,2026-09-01,79.75,832642,3412.1,663.5,43.023,7.93,False
+EU,Region,2026-09-01,22.13,15097756,37470.9,6832.3,2776.02,1.35,False
+Ecuador,Country or economy,2026-10-01,7.93,19183,65.2,13.3,36.636,0.18,False
+Estonia,Country or economy,2026-09-01,7.42,21995,48.8,8.3,8.849,0.55,False
+Finland,Country or economy,2026-10-01,50.29,429726,987.6,145.5,88.043,1.12,False
+France,Country or economy,2026-10-01,30.82,2887838,7257.5,1287.4,480.572,1.51,False
+Germany,Country or economy,2026-10-01,27.2,3806370,8756.2,1735.5,516.525,1.7,False
+Greece,Country or economy,2026-09-01,7.42,81071,120.1,18.7,54.918,0.22,False
+Hong Kong (SAR of China),Country or economy,2026-08-01,89.7,175797,597.1,122.2,,,False
+Hungary,Country or economy,2026-09-01,9.45,121956,355.1,61.4,49.125,0.72,False
+Iceland,Country or economy,2026-09-01,51.89,72136,183.6,36.6,18.266,1.01,False
+India,Country or economy,2026-09-01,6.06,642644,1760.6,430,2081.39,0.08,False
+Indonesia,Country or economy,2026-09-01,25.06,317921,993.9,306.7,529.171,0.19,False
+Ireland,Country or economy,2026-09-01,27.67,257898,840.8,127.4,37.731,2.23,False
+Israel,Country or economy,2026-10-01,13.49,413190,1064.4,220.2,75.494,1.41,False
+Italy,Country or economy,2026-10-01,8.35,980566,1464,273.2,312.089,0.47,False
+Japan,Country or economy,2026-10-01,3.02,853927,1063.7,233.7,1027.35,0.1,False
+Latvia,Country or economy,2026-09-01,9.7,26459,80.9,14.5,7.627,1.06,False
+Lithuania,Country or economy,2026-09-01,8.7,55488,146.9,27.3,12.446,1.18,False
+Luxembourg,Country or economy,2026-09-01,30.91,66095,228.6,44.5,6.527,3.5,False
+Malaysia,Country or economy,2026-09-01,7.95,167258,539.6,109.8,209.19,0.26,False
+Malta,Country or economy,2026-09-01,33.77,18368,49.5,10.1,3.258,1.52,False
+Mexico,Country or economy,2026-09-01,1.73,200342,500.1,112,389.731,0.13,False
+Nepal,Country or economy,2026-10-01,75.18,66838,226.5,46.4,,,False
+Netherlands,Country or economy,2026-10-01,46.18,1415536,3279.2,556.9,120.987,2.71,True
+New Zealand,Country or economy,2026-10-01,10.53,163762,436.9,89.4,43.988,0.99,False
+Norway,Country or economy,2026-10-01,97.92,1258230,3864,672.7,138.055,2.8,False
+Peru,Country or economy,2026-09-01,0.35,5411,11.9,2.4,60.535,0.02,False
+Poland,Country or economy,2026-09-01,6.56,270491,389,66.6,173.698,0.22,False
+Portugal,Country or economy,2026-10-01,30.17,548591,1339.1,225.4,60.409,2.22,False
+Romania,Country or economy,2026-09-01,7.79,91085,203.4,34.7,53.533,0.38,False
+Singapore,Country or economy,2026-09-01,59.69,72126,231.7,47.4,60.403,0.38,False
+Slovakia,Country or economy,2026-09-01,6.58,41584,52.6,9.6,26.734,0.2,False
+Slovenia,Country or economy,2026-09-01,18.91,43266,160.9,29.5,14.362,1.12,False
+South Korea,Country or economy,2026-09-01,21,1106598,3063.9,706.2,627.835,0.49,False
+Spain,Country or economy,2026-09-01,10.76,907848,1889.3,332.7,275.525,0.69,False
+Sweden,Country or economy,2026-10-01,41.95,910313,2714.4,484.3,136.546,1.99,False
+Switzerland,Country or economy,2026-10-01,27.39,463699,1246.6,266.4,65.173,1.91,False
+Taiwan (China),Country or economy,2026-06-01,10.73,160907,520.6,106.6,288.931,0.18,False
+Thailand,Country or economy,2026-09-01,29.46,550830,1802.9,508.9,237.386,0.76,False
+Türkiye,Country or economy,2026-08-01,16.9,509177,1248,289.3,351.8,0.35,False
+Ukraine,Country or economy,2026-08-01,23.6,227920,774.2,158.5,,,False
+United Kingdom,Country or economy,2026-10-01,26.99,3268554,9267.6,1888,311.584,2.97,False
+United States,Country or economy,2026-09-01,5.99,8845497,29503.2,6357.4,4532.14,0.65,False
+Uruguay,Country or economy,2026-10-01,37.2,46823,159,32.6,14.798,1.07,False
+Viet Nam,Country or economy,2026-09-01,46.93,436843,1483.2,391.4,337.16,0.44,False
+World,Region,2026-09-01,18.42,90583358,235627,52996.1,31925.4,0.74,False

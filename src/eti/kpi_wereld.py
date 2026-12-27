@@ -385,8 +385,65 @@ def grens():
     ]
 
 
+def batterij():
+    b = lees("t130_battery_payback.csv")
+    zones = {x["Zone"] for x in b}
+    tel = {c: sum(1 for x in b if x["Cost case"] == c and x["Pays back"] == "True") for c in ("Europe 2025", "World 2026", "China 2025")}
+    eu = [x for x in b if x["Cost case"] == "Europe 2025"]
+    nl = {x["Cost case"]: x for x in b if x["Zone"] == "NL"}
+    best = min((x for x in eu if x["Payback years"]), key=lambda x: float(x["Payback years"]))
+    return [
+        kpi("W18", 1, "Zones where it pays back", tel["Europe 2025"], f"{tel['Europe 2025']} of {len(zones)}", f"world cost: {tel['World 2026']} · China cost: {tel['China 2025']}", "European cost · 2025 prices", "good"),
+        kpi("W18", 2, "Payback Netherlands", float(nl["Europe 2025"]["Payback years"]), f"{float(nl['Europe 2025']['Payback years']):.1f} years", f"world cost: {float(nl['World 2026']['Payback years']):.1f} years", "European cost · 2-hour battery", "neutral"),
+        kpi("W18", 3, "Fastest payback", float(best["Payback years"]), best["Zone name"], f"{float(best['Payback years']):.1f} years", "European cost", "neutral"),
+        kpi("W18", 4, "Revenue needed", float(eu[0]["Required revenue EUR per MW per year"]), f"{float(eu[0]['Required revenue EUR per MW per year']) / 1000:.1f}k EUR", "per MW per year", "European cost · 7% · 15 years", "neutral"),
+    ]
+
+
+def thuis():
+    c = lees("t131_home_battery_case.csv")
+    k = {(float(x["Battery kWh"]), x["Contract"], x["Price level"]): x for x in c}
+    v5 = k[(5.0, "Fixed", "Mid")]
+    return [
+        kpi("W19", 1, "Saving 5 kWh battery", float(v5["Saving EUR per year"]), f"{float(v5['Saving EUR per year']):.0f} EUR a year", f"dynamic contract: {float(k[(5.0, 'Dynamic', 'Mid')]['Saving EUR per year']):.0f} EUR", "fixed contract · from 2027", "neutral"),
+        kpi("W19", 2, "Payback 5 kWh battery", float(v5["Payback years"]), f"{float(v5['Payback years']):.0f} years", f"range {float(k[(5.0, 'Fixed', 'Low')]['Payback years']):.0f} to {float(k[(5.0, 'Fixed', 'High')]['Payback years']):.0f} years", "975 EUR per kWh installed", "bad"),
+        kpi("W19", 3, "Extra from 10 kWh", float(k[(10.0, "Fixed", "Mid")]["Stored kWh per year"]) / float(v5["Stored kWh per year"]) * 100 - 100, f"+{float(k[(10.0, 'Fixed', 'Mid')]['Stored kWh per year']) / float(v5['Stored kWh per year']) * 100 - 100:.0f}% stored", "against 5 kWh", "standard household profile", "bad"),
+        kpi("W19", 4, "Best case 2.5 kWh", float(k[(2.5, "Fixed", "Low")]["Payback years"]), f"{float(k[(2.5, 'Fixed', 'Low')]['Payback years']):.0f} years", "650 EUR per kWh · fixed contract", "smallest battery", "good"),
+    ]
+
+
+def koppeling():
+    n = {(x["Code"], x["Scenario"], x["Year"]): float(x["MW"]) for x in lees("t134_import_capacity_mw.csv")}
+    tot = {}
+    for (c, s, y), mw in n.items():
+        tot[(s, y)] = tot.get((s, y), 0) + mw
+    ip = {(x["Country"], x["Year"], x["Scenario"]): x for x in lees("t133_import_potential.csv")}
+    nlip = ip[("Netherlands", "2040", "Needs")]
+    u = {(x["Year"], int(x["Hour"])): float(x["Net export % of demand"]) for x in lees("t135_nl_hour_2040.csv")}
+    m30 = max(u[("2030", h)] for h in range(10, 16))
+    m40 = max(u[("2040", h)] for h in range(10, 16))
+    return [
+        kpi("W20", 1, "Dutch import capacity", n[("NL", "Needs", "2040")] / 1000, f"{n[('NL', 'Needs', '2040')] / 1000:.1f} GW needed", f"2024: {n[('NL', '2024', '2024')] / 1000:.1f} GW · planned: {n[('NL', 'Projects', '2040')] / 1000:.1f} GW", "2040 · Ember / ENTSO-E", "neutral"),
+        kpi("W20", 2, "Europe needs", tot[("Needs", "2040")] / tot[("2024", "2024")], f"{tot[('Needs', '2040')] / tot[('2024', '2024')]:.1f}x today", f"all planned projects: {tot[('Projects', '2040')] / tot[('2024', '2024')]:.1f}x", "cross-border capacity 2040", "bad"),
+        kpi("W20", 3, "Dutch import potential", float(nlip["Import potential %"]), f"{float(nlip['Import potential %']):.0f}%", f"today's grid: {float(nlip['Import potential 2024 %']):.0f}%", "of peak demand · needs 2040", "neutral"),
+        kpi("W20", 4, "Midday export 2030", m30, f"{m30:.0f}%", f"2040: {m40:.0f}% · 2024: {max(u[('2024', h)] for h in range(10, 16)):.0f}%", "of Dutch demand · best estimate", "neutral"),
+    ]
+
+
+def autos():
+    l = {x["Area"]: x for x in lees("t137_ev_country.csv")}
+    a = lambda g, k: float(l[g][k])
+    s = "Battery electric share of new cars % (12 months)"
+    return [
+        kpi("W21", 1, "Electric share Netherlands", a("Netherlands", s), f"{a('Netherlands', s):.0f}%", f"EU: {a('EU', s):.0f}% · world: {a('World', s):.0f}%", "new cars · last 12 months", "good"),
+        kpi("W21", 2, "Norway", a("Norway", s), f"{a('Norway', s):.0f}%", "almost every new car", "new cars · last 12 months", "good"),
+        kpi("W21", 3, "Power for Dutch electric cars", a("Netherlands", "EV demand % of electricity demand 2025"), f"{a('Netherlands', 'EV demand % of electricity demand 2025'):.1f}% of demand", f"{a('Netherlands', 'EV fleet (vehicles)') / 1e6:.2f} million cars · Denmark: {a('Denmark', 'EV demand % of electricity demand 2025'):.1f}%", "fleet · Ember", "neutral"),
+        kpi("W21", 4, "Oil not burned", a("World", "Value of oil displaced (USD million per year)") / 1000, f"{a('World', 'Value of oil displaced (USD million per year)') / 1000:.0f} bn USD", "a year · world fleet", "at 6-month Brent average", "good"),
+    ]
+
+
 def main():
-    rijen = australie() + wereld() + kapitaal() + lcoe() + hedge() + winstpool() + wachtrij() + flex() + subsidie() + netkosten() + zon() + pijplijn() + beleid() + prognose() + grondstof() + grens()
+    rijen = australie() + wereld() + kapitaal() + lcoe() + hedge() + winstpool() + wachtrij() + flex() + subsidie() + netkosten() + zon() + pijplijn() + beleid() + prognose() + grondstof() + grens() + batterij() + thuis() + koppeling() + autos()
     for r in rijen:
         assert all("," not in str(v) for v in r), r
     for map_ in UIT:

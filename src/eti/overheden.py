@@ -87,6 +87,7 @@ def main():
     st, vs, ce = gebeurtenisstudie(b), vs_staten(), china_export()
     conv.to_csv(os.path.join(UIT, "t18_convergentie.csv"), index=False)
     b.to_csv(os.path.join(UIT, "t20_bouwgolf.csv"), index=False)
+    vs["Staat"] = vs["Staat"].str.replace(",", "", regex=False)   # geen komma in CSV-waarden (Washington D.C.)
     vs.to_csv(os.path.join(UIT, "t21_vs_staten.csv"), index=False)
     ce.to_csv(os.path.join(UIT, "t22_china_export.csv"), index=False)
     st.to_csv("resultaten/gebeurtenisstudie.csv", index=False)
