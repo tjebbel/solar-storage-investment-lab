@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2026-12-29 | [A euro in Indian solar avoids six times the CO2 of a euro in Dutch solar](posts/2026-12-29-impact-investor.md) | [14 Impact investor](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/impact) |
 | 2026-12-28 | [Where money is cheap, solar is cheap](posts/2026-12-28-cost-of-capital.md) | [W3 Cost of capital](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/costcapital) |
 | 2026-12-27 | [Capital, not sunshine, decides where solar is cheap](posts/2026-12-27-global-south.md) | [15 Global South](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/GlobalSouth) |
 | 2026-12-26 | [Dutch panels need storage more than most](posts/2026-12-26-solar-potential.md) | [W11 Solar potential](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/zsolar) |
