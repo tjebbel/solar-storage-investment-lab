@@ -14,7 +14,7 @@ Between 2023 and 2025 solar's capture price fell while battery revenue rose in 2
 
 That makes a hedge ratio possible. For each zone I divided the fall in solar revenue per MW by the rise in battery revenue per MW. The median is about 1.3: 1.3 MW of battery offsets the revenue lost on 1 MW of solar with 1,000 full-load hours.
 
-The dashboard also asks what drives battery revenue. Negative-price hours, often quoted, explain almost nothing. The daily spread between the cheapest and most expensive hours explains nearly everything: R² of 0.94 across 37 zones and seven years, with each euro of spread adding about 405 EUR per MW a year. For the Netherlands that meant 61k EUR per MW in 2025, up from 47k in 2023.
+The dashboard also asks what drives battery revenue. Negative-price hours, often quoted, explain almost nothing. The daily spread between the cheapest and most expensive hours explains nearly everything: R² of 0.94 across 37 zones and seven years, with each euro of spread adding about 405 EUR per MW a year. For the Netherlands that meant 61k EUR per MW in 2025, up from 47k in 2023. Here the battery does not know prices in advance; yesterday's 71k was the ceiling with perfect foresight.
 
 For a portfolio manager this is the most useful result in the series. A solar fund that adds storage is not just diversifying; it is buying the asset that benefits from its own main risk.
 

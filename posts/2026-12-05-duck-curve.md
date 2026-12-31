@@ -14,7 +14,7 @@ I measured the depth of that belly as the day's average price minus the average 
 
 Negative prices tell the same story. The median zone had 265 hours with a negative day-ahead price in 2025, up from 111 in 2023. The Netherlands, with 584, has the second-most in Europe.
 
-The Dutch line over the years is the clearest part of the dashboard: a dip of zero in 2019, 39 in 2025 and 59 in the first eleven months of 2026.
+The Dutch line over the years is the clearest part of the dashboard: a dip of zero in 2019, 39 in 2025 and 59 in 2026 up to mid-November.
 
 For solar, a deeper duck means lower revenue. For batteries it means opportunity: the spread between noon and evening is exactly what a battery earns. Next week's dashboards look at whether batteries can keep up.
 

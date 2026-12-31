@@ -12,7 +12,7 @@ An impact investor asks a different question than a return investor: per euro in
 
 The first chart answers the first half. A million euro invested in Dutch solar avoids about 246 tonnes of CO2 a year. The same million in Indian solar avoids 1,474 tonnes, six times as much. India's grid runs largely on coal, and its panels produce more.
 
-The second half, additionality, is harder. The dashboard shows two sides of it. In India capital makes up 54% of the cost of solar, so the investor's money is the scarce ingredient. In the Netherlands the margin on solar is -14 EUR/MWh on the PBL reference cost and +14 on IRENA's 2024 project cost: whether Dutch solar needs extra capital at all depends on which cost you believe.
+The second half, additionality, is harder. The dashboard shows two sides of it. In India capital makes up 54% of the cost of solar at the 12% cost of capital I assume here (44% at IRENA's 7.5%, used in yesterday's post), so the investor's money is the scarce ingredient. In the Netherlands the margin on solar is -14 EUR/MWh on the PBL reference cost and +14 on IRENA's 2024 project cost: whether Dutch solar needs extra capital at all depends on which cost you believe.
 
 The last chart puts the Dutch numbers in perspective. Statistics Netherlands estimates that Dutch renewables avoided 40.0 Mt of CO2 in 2025, up from 35.9 Mt, of which solar 11.8 Mt.
 

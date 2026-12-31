@@ -6,7 +6,7 @@
 
 [![1 First findings](img/2026-12-04-first-findings.png)](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/Firstfindings)
 
-**In short:** In 2025 solar earned a median 61 cents for every euro of the average power price in 37 European zones, where in 2019 it was close to the full euro: a business case built on average prices overstates revenue by a third or more.
+**In short:** In 2025 solar earned a median 61 cents for every euro of the average power price in 37 European zones, where in 2019 it was close to the full euro: a business case built on average prices overstates solar's revenue by about 60%.
 
 The capture rate is the single most useful number in solar economics. It divides what solar actually earns, hour by hour, by the average power price of the year. A capture rate of 1.0 means solar earns the average price; 0.61 means it earns 61 cents on every euro of the average.
 
