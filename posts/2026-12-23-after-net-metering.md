@@ -12,7 +12,7 @@ For years Dutch households with solar panels could offset every kWh they fed int
 
 The dashboard shows why that matters. On a typical June day a solar household feeds in heavily around noon and buys from the grid in the evening. Across the year, 74% of what it feeds in falls between 10 and 16h, the hours when the wholesale price is lowest, and the bulk falls between April and September.
 
-Without net metering, that surplus earns only what the supplier pays for it. I compared the offers of Dutch suppliers: after their feed-in costs, a household keeps between 0.3 and 4.4 cents per kWh fed in. Buying the same kWh back in the evening costs many times more.
+Without net metering, the supplier pays for that surplus: until 2030 at least half the supply price before taxes, minus feed-in costs. I compared the offers of Dutch suppliers: after their feed-in costs, a household keeps between 0.3 and 4.4 cents per kWh fed in. Buying the same kWh back in the evening costs many times more.
 
 For households the sums change. Every kWh used at home, at the moment it is produced, saves the full retail price. That makes home batteries, smart charging of an electric car and running a heat pump or boiler at midday financially attractive for the first time.
 
