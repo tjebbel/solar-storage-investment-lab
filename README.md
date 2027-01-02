@@ -52,6 +52,7 @@ One dashboard a day, from 2 December 2026: what it shows, how I measured it and 
 
 | Date | Post | Dashboard |
 |---|---|---|
+| 2027-01-02 | [Announced is not built](posts/2027-01-02-project-pipeline.md) | [W12 Project pipeline](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/sbuild) |
 | 2027-01-01 | [The world invests 2.2 dollars in clean energy for every fossil dollar](posts/2027-01-01-world-investment.md) | [W2 World investment](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/Solarandstorageintheworld/investment) |
 | 2026-12-31 | [Winter evenings are the hardest hours to clean](posts/2026-12-31-hourly-carbon-free.md) | [20 Hourly carbon-free](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/carbonfree) |
 | 2026-12-30 | [One MWh of German solar avoids 0.15 or 0.56 tonnes of CO2](posts/2026-12-30-marginal-emissions.md) | [25 Marginal emissions](https://public.tableau.com/app/profile/tjebbe.lodeizen/viz/SolarandstorageinEurope/marginal) |
